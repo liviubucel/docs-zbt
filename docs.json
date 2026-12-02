@@ -37,8 +37,8 @@
     }
   },
   "logo": {
-    "light": "/images/whmcs.png",
-    "dark": "/images/Portal.png"
+    "light": "/images/zbt-negru.svg",
+    "dark": "/images/whmcs.png"
   },
   "navbar": {
     "links": [
