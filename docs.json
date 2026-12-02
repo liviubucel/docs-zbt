@@ -7,7 +7,10 @@
     "light": "#07C983",
     "dark": "#15803D"
   },
-  "favicon": "/favicon.svg",
+  "favicon": {
+    "light": "/images/iconZebraByte.png",
+    "dark": "/images/iconZebraByte.png"
+  },
   "navigation": {
     "pages": [
       {
@@ -34,8 +37,8 @@
     }
   },
   "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "light": "/images/whmcs.png",
+    "dark": "/images/Portal.png"
   },
   "navbar": {
     "links": [
