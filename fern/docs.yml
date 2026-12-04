@@ -1,0 +1,667 @@
+instances:
+- url: zebrabyte.docs.buildwithfern.com
+title: ZebraByte Documentation
+logo:
+  light: ./assets/zbt-light.svg
+  dark: ./assets/zbt-dark.svg
+  href: https://www.zebrabyte.ro/
+favicon: ./assets/favicon.svg
+colors:
+  accent-primary:
+    light: '#15803D'
+    dark: '#07C983'
+navigation:
+- page: ZebraByte documentation
+  path: ./pages/index.mdx
+- section: Deployment
+  contents:
+  - page: Deploy ZebraByte
+    path: ./pages/deployment/index.mdx
+  - page: ZebraByte Cloud
+    path: ./pages/deployment/cloud.mdx
+  - section: Configuration
+    contents:
+    - page: JSON and YAML Configuration
+      path: ./pages/deployment/configuration/config-file.mdx
+    - page: Configuration file reference
+      path: ./pages/deployment/configuration/config-reference.mdx
+    - page: Environment variable reference
+      path: ./pages/deployment/configuration/environment-reference.mdx
+    - page: Container Environment
+      path: ./pages/deployment/configuration/environment-variables.mdx
+    - page: Configuration
+      path: ./pages/deployment/configuration/overview.mdx
+  - page: ZebraByte Cloud Infrastructure Security
+    path: ./pages/deployment/infrastructure-security.mdx
+  - page: Public egress IP addresses
+    path: ./pages/deployment/ip-ranges.mdx
+  - section: Self Hosting
+    contents:
+    - page: Self-hosting
+      path: ./pages/deployment/self-hosting/index.mdx
+    - page: Docker Compose
+      path: ./pages/deployment/self-hosting/docker-compose.mdx
+    - page: Kubernetes
+      path: ./pages/deployment/self-hosting/kubernetes.mdx
+- section: Developers
+  contents:
+  - page: Developers
+    path: ./pages/developers/index.mdx
+  - section: Api
+    contents:
+    - section: Agent
+      contents:
+      - page: Device Agent Authentication
+        path: ./pages/developers/api/agent/authentication.mdx
+      - page: Contributing
+        path: ./pages/developers/api/agent/contributing.mdx
+      - page: Device Agent Endpoints
+        path: ./pages/developers/api/agent/endpoints.mdx
+      - page: Device Agent API
+        path: ./pages/developers/api/agent/overview.mdx
+    - section: Mcp
+      contents:
+      - page: MCP authentication
+        path: ./pages/developers/api/mcp/authentication.mdx
+      - page: Claude.ai Configuration
+        path: ./pages/developers/api/mcp/claude-ai.mdx
+      - page: Claude Code Configuration
+        path: ./pages/developers/api/mcp/claude-code.mdx
+      - page: Claude Desktop Configuration
+        path: ./pages/developers/api/mcp/claude-desktop.mdx
+      - page: Connect Cursor to ZebraByte MCP
+        path: ./pages/developers/api/mcp/cursor.mdx
+      - page: Dust Configuration
+        path: ./pages/developers/api/mcp/dust.mdx
+      - page: Integrations
+        path: ./pages/developers/api/mcp/integrations.mdx
+      - page: OpenAI API
+        path: ./pages/developers/api/mcp/openai.mdx
+      - page: Opencode AI
+        path: ./pages/developers/api/mcp/opencode.mdx
+      - page: ZebraByte MCP server
+        path: ./pages/developers/api/mcp/overview.mdx
+      - page: Paginate MCP tool results
+        path: ./pages/developers/api/mcp/pagination.mdx
+      - section: Tools
+        contents:
+        - page: MCP tool reference
+          path: ./pages/developers/api/mcp/tools/index.mdx
+        - section: Catalog
+          contents:
+          - page: Access reviews MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/access-reviews.mdx
+          - page: AI systems MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/ai-systems.mdx
+          - page: Assets and data MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/assets-and-data.mdx
+          - page: Audit logs MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/audit-logs.mdx
+          - page: Audits and findings MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/audits-and-findings.mdx
+          - page: Business functions MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/business-functions.mdx
+          - page: Compliance portal MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/compliance-portal.mdx
+          - page: Cookie consent MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/cookie-consent.mdx
+          - page: Devices MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/devices.mdx
+          - page: Documents and approvals MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/documents-and-approvals.mdx
+          - page: Employee portal MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/employee-portal.mdx
+          - page: Frameworks and controls MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/frameworks-and-controls.mdx
+          - page: Identity and provisioning MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/identity-and-provisioning.mdx
+          - page: Internal controls, tasks, and evidence MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/internal-controls-tasks-and-evidence.mdx
+          - page: Measures, tasks, and evidence MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/measures-tasks-and-evidence.mdx
+          - page: Obligations MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/obligations.mdx
+          - page: Organizations MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/organizations.mdx
+          - page: Privacy MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/privacy.mdx
+          - page: Product feedback MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/product-feedback.mdx
+          - page: Risk assessments MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/risk-assessments.mdx
+          - page: Risks MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/risks.mdx
+          - page: Statements of applicability MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/statements-of-applicability.mdx
+          - page: Tags and search MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/tags-and-search.mdx
+          - page: Third parties MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/third-parties.mdx
+          - page: Webhooks MCP tools
+            path: ./pages/developers/api/mcp/tools/catalog/webhooks.mdx
+      - page: Visual Studio Code
+        path: ./pages/developers/api/mcp/vscode.mdx
+      - page: Windsurf
+        path: ./pages/developers/api/mcp/windsurf.mdx
+      - page: Zed
+        path: ./pages/developers/api/mcp/zed.mdx
+    - section: N8N
+      contents:
+      - page: n8n authentication
+        path: ./pages/developers/api/n8n/authentication.mdx
+      - page: Install the ZebraByte n8n nodes
+        path: ./pages/developers/api/n8n/installation.mdx
+      - page: ZebraByte nodes for n8n
+        path: ./pages/developers/api/n8n/overview.mdx
+      - section: Resources
+        contents:
+        - page: n8n resource reference
+          path: ./pages/developers/api/n8n/resources/index.mdx
+        - page: Access Review Source n8n operations
+          path: ./pages/developers/api/n8n/resources/access-review-source.mdx
+        - page: Access Review n8n operations
+          path: ./pages/developers/api/n8n/resources/access-review.mdx
+        - page: AI System n8n operations
+          path: ./pages/developers/api/n8n/resources/ai-system.mdx
+        - page: Asset Change Event n8n operations
+          path: ./pages/developers/api/n8n/resources/asset-change-event.mdx
+        - page: Asset n8n operations
+          path: ./pages/developers/api/n8n/resources/asset.mdx
+        - page: Attachment n8n operations
+          path: ./pages/developers/api/n8n/resources/attachment.mdx
+        - page: Audit Log n8n operations
+          path: ./pages/developers/api/n8n/resources/audit-log.mdx
+        - page: Audit n8n operations
+          path: ./pages/developers/api/n8n/resources/audit.mdx
+        - page: Business Function n8n operations
+          path: ./pages/developers/api/n8n/resources/business-function.mdx
+        - page: Compliance Portal n8n operations
+          path: ./pages/developers/api/n8n/resources/compliance-portal.mdx
+        - page: Connector n8n operations
+          path: ./pages/developers/api/n8n/resources/connector.mdx
+        - page: Control n8n operations
+          path: ./pages/developers/api/n8n/resources/control.mdx
+        - page: Cookie Banner n8n operations
+          path: ./pages/developers/api/n8n/resources/cookie-banner.mdx
+        - page: Cookie Category n8n operations
+          path: ./pages/developers/api/n8n/resources/cookie-category.mdx
+        - page: Cookie Consent Record n8n operations
+          path: ./pages/developers/api/n8n/resources/cookie-consent-record.mdx
+        - page: Data n8n operations
+          path: ./pages/developers/api/n8n/resources/data.mdx
+        - page: Device n8n operations
+          path: ./pages/developers/api/n8n/resources/device.mdx
+        - page: Document Comment n8n operations
+          path: ./pages/developers/api/n8n/resources/document-comment.mdx
+        - page: Document Suggestion n8n operations
+          path: ./pages/developers/api/n8n/resources/document-suggestion.mdx
+        - page: Document n8n operations
+          path: ./pages/developers/api/n8n/resources/document.mdx
+        - page: DPIA n8n operations
+          path: ./pages/developers/api/n8n/resources/dpia.mdx
+        - page: Employee Portal n8n operations
+          path: ./pages/developers/api/n8n/resources/employee-portal.mdx
+        - page: Evidence n8n operations
+          path: ./pages/developers/api/n8n/resources/evidence.mdx
+        - page: Execute n8n operations
+          path: ./pages/developers/api/n8n/resources/execute.mdx
+        - page: Finding n8n operations
+          path: ./pages/developers/api/n8n/resources/finding.mdx
+        - page: Framework n8n operations
+          path: ./pages/developers/api/n8n/resources/framework.mdx
+        - page: Internal Control n8n operations
+          path: ./pages/developers/api/n8n/resources/internal-control.mdx
+        - page: Measure n8n operations
+          path: ./pages/developers/api/n8n/resources/measure.mdx
+        - page: Obligation n8n operations
+          path: ./pages/developers/api/n8n/resources/obligation.mdx
+        - page: Organization Context n8n operations
+          path: ./pages/developers/api/n8n/resources/organization-context.mdx
+        - page: Organization n8n operations
+          path: ./pages/developers/api/n8n/resources/organization.mdx
+        - page: Processing Activity n8n operations
+          path: ./pages/developers/api/n8n/resources/processing-activity.mdx
+        - page: Resource Alias n8n operations
+          path: ./pages/developers/api/n8n/resources/resource-alias.mdx
+        - page: Rights Request n8n operations
+          path: ./pages/developers/api/n8n/resources/rights-request.mdx
+        - page: Risk Analysis n8n operations
+          path: ./pages/developers/api/n8n/resources/risk-analysis.mdx
+        - page: Risk n8n operations
+          path: ./pages/developers/api/n8n/resources/risk.mdx
+        - page: Statement of Applicability n8n operations
+          path: ./pages/developers/api/n8n/resources/statement-of-applicability.mdx
+        - page: Tag n8n operations
+          path: ./pages/developers/api/n8n/resources/tag.mdx
+        - page: Task Activity n8n operations
+          path: ./pages/developers/api/n8n/resources/task-activity.mdx
+        - page: Task Comment n8n operations
+          path: ./pages/developers/api/n8n/resources/task-comment.mdx
+        - page: Task n8n operations
+          path: ./pages/developers/api/n8n/resources/task.mdx
+        - page: Third Party n8n operations
+          path: ./pages/developers/api/n8n/resources/third-party.mdx
+        - page: TIA n8n operations
+          path: ./pages/developers/api/n8n/resources/tia.mdx
+        - page: Tracker Pattern n8n operations
+          path: ./pages/developers/api/n8n/resources/tracker-pattern.mdx
+        - page: Treatment Plan n8n operations
+          path: ./pages/developers/api/n8n/resources/treatment-plan.mdx
+        - page: User n8n operations
+          path: ./pages/developers/api/n8n/resources/user.mdx
+        - page: Webhook n8n operations
+          path: ./pages/developers/api/n8n/resources/webhook.mdx
+      - page: ZebraByte Trigger for n8n
+        path: ./pages/developers/api/n8n/trigger.mdx
+    - section: Webhooks
+      contents:
+      - page: Webhook Delivery and Recovery
+        path: ./pages/developers/api/webhooks/delivery-and-recovery.mdx
+      - page: Webhook Event Types
+        path: ./pages/developers/api/webhooks/event-types.mdx
+      - page: Webhooks Overview
+        path: ./pages/developers/api/webhooks/overview.mdx
+      - page: Webhooks Quickstart
+        path: ./pages/developers/api/webhooks/quickstart.mdx
+      - page: Signature Verification
+        path: ./pages/developers/api/webhooks/signature-verification.mdx
+  - page: API fundamentals
+    path: ./pages/developers/api-overview.mdx
+  - section: Cli
+    contents:
+    - page: CLI authentication
+      path: ./pages/developers/cli/authentication.mdx
+    - page: CLI autocomplete
+      path: ./pages/developers/cli/autocomplete.mdx
+    - section: Commands
+      contents:
+      - page: CLI command reference
+        path: ./pages/developers/cli/commands/index.mdx
+      - page: prb access-review command reference
+        path: ./pages/developers/cli/commands/access-review.mdx
+      - page: prb ai-system command reference
+        path: ./pages/developers/cli/commands/ai-system.mdx
+      - page: prb api command reference
+        path: ./pages/developers/cli/commands/api.mdx
+      - page: prb asset command reference
+        path: ./pages/developers/cli/commands/asset.mdx
+      - page: prb audit-log command reference
+        path: ./pages/developers/cli/commands/audit-log.mdx
+      - page: prb audit command reference
+        path: ./pages/developers/cli/commands/audit.mdx
+      - page: prb auth command reference
+        path: ./pages/developers/cli/commands/auth.mdx
+      - page: prb browse command reference
+        path: ./pages/developers/cli/commands/browse.mdx
+      - page: prb business-function command reference
+        path: ./pages/developers/cli/commands/business-function.mdx
+      - page: prb completion command reference
+        path: ./pages/developers/cli/commands/completion.mdx
+      - page: prb compliance-portal command reference
+        path: ./pages/developers/cli/commands/compliance-portal.mdx
+      - page: prb config command reference
+        path: ./pages/developers/cli/commands/config.mdx
+      - page: prb connector command reference
+        path: ./pages/developers/cli/commands/connector.mdx
+      - page: prb consent-record command reference
+        path: ./pages/developers/cli/commands/consent-record.mdx
+      - page: prb context command reference
+        path: ./pages/developers/cli/commands/context.mdx
+      - page: prb control command reference
+        path: ./pages/developers/cli/commands/control.mdx
+      - page: prb cookie-banner command reference
+        path: ./pages/developers/cli/commands/cookie-banner.mdx
+      - page: prb cookie-category command reference
+        path: ./pages/developers/cli/commands/cookie-category.mdx
+      - page: prb datum command reference
+        path: ./pages/developers/cli/commands/datum.mdx
+      - page: prb device command reference
+        path: ./pages/developers/cli/commands/device.mdx
+      - page: prb document command reference
+        path: ./pages/developers/cli/commands/document.mdx
+      - page: prb dpia command reference
+        path: ./pages/developers/cli/commands/dpia.mdx
+      - page: prb employee-portal command reference
+        path: ./pages/developers/cli/commands/employee-portal.mdx
+      - page: prb evidence command reference
+        path: ./pages/developers/cli/commands/evidence.mdx
+      - page: prb file command reference
+        path: ./pages/developers/cli/commands/file.mdx
+      - page: prb finding command reference
+        path: ./pages/developers/cli/commands/finding.mdx
+      - page: prb framework command reference
+        path: ./pages/developers/cli/commands/framework.mdx
+      - page: prb internal-control command reference
+        path: ./pages/developers/cli/commands/internal-control.mdx
+      - page: prb measure command reference
+        path: ./pages/developers/cli/commands/measure.mdx
+      - page: prb obligation command reference
+        path: ./pages/developers/cli/commands/obligation.mdx
+      - page: prb org command reference
+        path: ./pages/developers/cli/commands/org.mdx
+      - page: prb processing-activity command reference
+        path: ./pages/developers/cli/commands/processing-activity.mdx
+      - page: prb resource-alias command reference
+        path: ./pages/developers/cli/commands/resource-alias.mdx
+      - page: prb rights-request command reference
+        path: ./pages/developers/cli/commands/rights-request.mdx
+      - page: prb risk-analysis command reference
+        path: ./pages/developers/cli/commands/risk-analysis.mdx
+      - page: prb risk command reference
+        path: ./pages/developers/cli/commands/risk.mdx
+      - page: prb scim command reference
+        path: ./pages/developers/cli/commands/scim.mdx
+      - page: prb search command reference
+        path: ./pages/developers/cli/commands/search.mdx
+      - page: prb soa command reference
+        path: ./pages/developers/cli/commands/soa.mdx
+      - page: prb tag command reference
+        path: ./pages/developers/cli/commands/tag.mdx
+      - page: prb task command reference
+        path: ./pages/developers/cli/commands/task.mdx
+      - page: prb third-party command reference
+        path: ./pages/developers/cli/commands/third-party.mdx
+      - page: prb thirdParty command reference
+        path: ./pages/developers/cli/commands/thirdparty.mdx
+      - page: prb tia command reference
+        path: ./pages/developers/cli/commands/tia.mdx
+      - page: prb tracker-pattern command reference
+        path: ./pages/developers/cli/commands/tracker-pattern.mdx
+      - page: prb tracker-resource command reference
+        path: ./pages/developers/cli/commands/tracker-resource.mdx
+      - page: prb treatment-plan command reference
+        path: ./pages/developers/cli/commands/treatment-plan.mdx
+      - page: prb user command reference
+        path: ./pages/developers/cli/commands/user.mdx
+      - page: prb version command reference
+        path: ./pages/developers/cli/commands/version.mdx
+      - page: prb webhook command reference
+        path: ./pages/developers/cli/commands/webhook.mdx
+    - page: CLI configuration
+      path: ./pages/developers/cli/configuration.mdx
+    - page: ZebraByte CLI
+      path: ./pages/developers/cli/overview.mdx
+  - page: GraphQL API
+    path: ./pages/developers/graphql.mdx
+- section: Product
+  contents:
+  - page: Use ZebraByte
+    path: ./pages/product/index.mdx
+  - section: Access Review
+    contents:
+    - page: Anthropic
+      path: ./pages/product/access-review/anthropic.mdx
+    - page: Apollo.io
+      path: ./pages/product/access-review/apollo.mdx
+    - page: Attio
+      path: ./pages/product/access-review/attio.mdx
+    - page: authentik
+      path: ./pages/product/access-review/authentik.mdx
+    - page: Amazon Web Services
+      path: ./pages/product/access-review/aws.mdx
+    - page: Microsoft Azure
+      path: ./pages/product/access-review/azure.mdx
+    - page: Better Stack
+      path: ./pages/product/access-review/better-stack.mdx
+    - page: Brevo
+      path: ./pages/product/access-review/brevo.mdx
+    - page: Brex
+      path: ./pages/product/access-review/brex.mdx
+    - page: Cal.com
+      path: ./pages/product/access-review/calcom.mdx
+    - page: Calendly
+      path: ./pages/product/access-review/calendly.mdx
+    - page: Run an Access Review Campaign
+      path: ./pages/product/access-review/campaigns.mdx
+    - page: ClickHouse Cloud
+      path: ./pages/product/access-review/clickhouse.mdx
+    - page: Cloudflare
+      path: ./pages/product/access-review/cloudflare.mdx
+    - page: Crisp
+      path: ./pages/product/access-review/crisp.mdx
+    - page: Create a CSV Access Source
+      path: ./pages/product/access-review/csv-sources.mdx
+    - page: Review Cursor access in ZebraByte
+      path: ./pages/product/access-review/cursor.mdx
+    - page: Datadog
+      path: ./pages/product/access-review/datadog.mdx
+    - page: Daytona
+      path: ./pages/product/access-review/daytona.mdx
+    - page: Deepgram
+      path: ./pages/product/access-review/deepgram.mdx
+    - page: Connector Directory
+      path: ./pages/product/access-review/directory.mdx
+    - page: Dotfile
+      path: ./pages/product/access-review/dotfile.mdx
+    - page: Elastic Cloud
+      path: ./pages/product/access-review/elastic-cloud.mdx
+    - page: ElevenLabs
+      path: ./pages/product/access-review/elevenlabs.mdx
+    - page: Front
+      path: ./pages/product/access-review/front.mdx
+    - page: Google Cloud
+      path: ./pages/product/access-review/gcp.mdx
+    - page: GitHub
+      path: ./pages/product/access-review/github.mdx
+    - page: Grafana
+      path: ./pages/product/access-review/grafana.mdx
+    - page: HubSpot
+      path: ./pages/product/access-review/hubspot.mdx
+    - page: incident.io
+      path: ./pages/product/access-review/incident-io.mdx
+    - page: How ZebraByte Protects Integration Credentials
+      path: ./pages/product/access-review/integration-security.mdx
+    - page: Langfuse
+      path: ./pages/product/access-review/langfuse.mdx
+    - page: Mercury
+      path: ./pages/product/access-review/mercury.mdx
+    - page: Metabase
+      path: ./pages/product/access-review/metabase.mdx
+    - page: MongoDB Atlas
+      path: ./pages/product/access-review/mongodb-atlas.mdx
+    - page: Neon
+      path: ./pages/product/access-review/neon.mdx
+    - page: New Relic
+      path: ./pages/product/access-review/new-relic.mdx
+    - page: Nuki
+      path: ./pages/product/access-review/nuki.mdx
+    - page: Okta
+      path: ./pages/product/access-review/okta.mdx
+    - page: 1Password
+      path: ./pages/product/access-review/one-password.mdx
+    - page: OpenAI
+      path: ./pages/product/access-review/openai.mdx
+    - page: OpenRouter
+      path: ./pages/product/access-review/openrouter.mdx
+    - page: Access Reviews Overview
+      path: ./pages/product/access-review/overview.mdx
+    - page: OVHcloud
+      path: ./pages/product/access-review/ovhcloud.mdx
+    - page: PlanetScale
+      path: ./pages/product/access-review/planetscale.mdx
+    - page: Pylon
+      path: ./pages/product/access-review/pylon.mdx
+    - page: Qovery
+      path: ./pages/product/access-review/qovery.mdx
+    - page: Railway
+      path: ./pages/product/access-review/railway.mdx
+    - page: Render
+      path: ./pages/product/access-review/render.mdx
+    - page: Resend
+      path: ./pages/product/access-review/resend.mdx
+    - page: Retool
+      path: ./pages/product/access-review/retool.mdx
+    - page: Scaleway
+      path: ./pages/product/access-review/scaleway.mdx
+    - page: Segment
+      path: ./pages/product/access-review/segment.mdx
+    - page: SendGrid
+      path: ./pages/product/access-review/sendgrid.mdx
+    - page: SigNoz
+      path: ./pages/product/access-review/signoz.mdx
+    - page: Slack
+      path: ./pages/product/access-review/slack.mdx
+    - page: Supabase
+      path: ./pages/product/access-review/supabase.mdx
+    - page: Tailscale
+      path: ./pages/product/access-review/tailscale.mdx
+    - page: Tally
+      path: ./pages/product/access-review/tally.mdx
+    - page: Twingate
+      path: ./pages/product/access-review/twingate.mdx
+    - page: UniFi
+      path: ./pages/product/access-review/unifi.mdx
+    - page: UpCloud
+      path: ./pages/product/access-review/upcloud.mdx
+    - page: Yousign
+      path: ./pages/product/access-review/yousign.mdx
+  - page: Assets and obligations
+    path: ./pages/product/assets-and-obligations.mdx
+  - page: Audit log
+    path: ./pages/product/audit-log.mdx
+  - page: Audits and findings
+    path: ./pages/product/audits-and-findings.mdx
+  - section: Compliance Portal
+    contents:
+    - page: Branding
+      path: ./pages/product/compliance-portal/branding-and-domains.mdx
+    - page: Commitments
+      path: ./pages/product/compliance-portal/commitments.mdx
+    - page: Multiple portals
+      path: ./pages/product/compliance-portal/multiple-portals.mdx
+    - page: Permissions and integrations
+      path: ./pages/product/compliance-portal/permissions-and-integrations.mdx
+    - page: Publishing content
+      path: ./pages/product/compliance-portal/publishing-content.mdx
+    - page: Compliance Portal quickstart
+      path: ./pages/product/compliance-portal/quickstart.mdx
+    - page: Rights requests
+      path: ./pages/product/compliance-portal/rights-requests.mdx
+    - page: SEO and discoverability
+      path: ./pages/product/compliance-portal/seo-and-discoverability.mdx
+    - page: Publish subprocessors
+      path: ./pages/product/compliance-portal/subprocessors.mdx
+    - page: Updates and mailing list
+      path: ./pages/product/compliance-portal/updates-and-mailing-list.mdx
+    - page: Visitor access and NDA
+      path: ./pages/product/compliance-portal/visitor-access-and-nda.mdx
+  - page: Compliance Portal
+    path: ./pages/product/compliance-portal.mdx
+  - page: Compliance program
+    path: ./pages/product/compliance-program.mdx
+  - section: Cookie Banner
+    contents:
+    - page: Blocking Third-Party Resources
+      path: ./pages/product/cookie-banner/blocking-resources.mdx
+    - page: Consent Manager API
+      path: ./pages/product/cookie-banner/consent-manager.mdx
+    - page: Geolocation and Regulations
+      path: ./pages/product/cookie-banner/geolocation.mdx
+    - page: JavaScript SDK
+      path: ./pages/product/cookie-banner/javascript-sdk.mdx
+    - page: Cookie consent
+      path: ./pages/product/cookie-banner/overview.mdx
+    - page: Cookie Banner Quickstart
+      path: ./pages/product/cookie-banner/quickstart.mdx
+    - page: React Integration
+      path: ./pages/product/cookie-banner/react.mdx
+    - page: Theming
+      path: ./pages/product/cookie-banner/theming.mdx
+  - section: Device Agent
+    contents:
+    - page: Device Agent Commands
+      path: ./pages/product/device-agent/commands.mdx
+    - page: FreeBSD
+      path: ./pages/product/device-agent/freebsd.mdx
+    - page: Install Device Agent
+      path: ./pages/product/device-agent/install.mdx
+    - page: Linux
+      path: ./pages/product/device-agent/linux.mdx
+    - page: macOS
+      path: ./pages/product/device-agent/macos.mdx
+    - page: Device Agent Overview
+      path: ./pages/product/device-agent/overview.mdx
+    - page: Security
+      path: ./pages/product/device-agent/security.mdx
+    - page: Windows
+      path: ./pages/product/device-agent/windows.mdx
+  - page: Document management
+    path: ./pages/product/document-management.mdx
+  - page: Employee portal
+    path: ./pages/product/employee-portal.mdx
+  - section: Getting Started
+    contents:
+    - page: Get started
+      path: ./pages/product/getting-started/index.mdx
+    - page: Choose a deployment
+      path: ./pages/product/getting-started/choose-deployment.mdx
+    - page: First steps with ZebraByte Cloud
+      path: ./pages/product/getting-started/cloud-first-steps.mdx
+    - page: Core concepts
+      path: ./pages/product/getting-started/core-concepts.mdx
+    - page: Set up your first organization and framework
+      path: ./pages/product/getting-started/first-organization-and-framework.mdx
+    - page: Glossary
+      path: ./pages/product/getting-started/glossary.mdx
+    - page: Product overview
+      path: ./pages/product/getting-started/product-overview.mdx
+    - page: Self-Hosted Quickstart
+      path: ./pages/product/getting-started/quickstart.mdx
+  - page: Identity and access
+    path: ./pages/product/identity-and-access.mdx
+  - page: Notifications
+    path: ./pages/product/notifications.mdx
+  - page: Privacy management
+    path: ./pages/product/privacy-management.mdx
+  - section: Probo Agent
+    contents:
+    - page: ZebraByte Agent Commands
+      path: ./pages/product/probo-agent/commands.mdx
+    - page: FreeBSD
+      path: ./pages/product/probo-agent/freebsd.mdx
+    - page: Install ZebraByte Agent
+      path: ./pages/product/probo-agent/install.mdx
+    - page: Linux
+      path: ./pages/product/probo-agent/linux.mdx
+    - page: macOS
+      path: ./pages/product/probo-agent/macos.mdx
+    - page: ZebraByte Agent Overview
+      path: ./pages/product/probo-agent/overview.mdx
+    - page: Security
+      path: ./pages/product/probo-agent/security.mdx
+    - page: Windows
+      path: ./pages/product/probo-agent/windows.mdx
+  - section: Risk Management
+    contents:
+    - page: Record and review a risk
+      path: ./pages/product/risk-management/first-risk.mdx
+  - page: Risk management in ZebraByte
+    path: ./pages/product/risk-management.mdx
+  - page: Roles and permissions
+    path: ./pages/product/roles-and-permissions.mdx
+  - section: Scim
+    contents:
+    - page: Google Workspace SCIM Bridge
+      path: ./pages/product/scim/google-workspace.mdx
+    - page: Microsoft 365 SCIM
+      path: ./pages/product/scim/microsoft-365.mdx
+    - page: Okta SCIM
+      path: ./pages/product/scim/okta.mdx
+    - page: SCIM provisioning
+      path: ./pages/product/scim/overview.mdx
+  - section: Sso
+    contents:
+    - page: Google Workspace SSO
+      path: ./pages/product/sso/google-workspace.mdx
+    - page: Microsoft Entra ID SSO
+      path: ./pages/product/sso/microsoft-entra-id.mdx
+    - page: Okta SSO
+      path: ./pages/product/sso/okta.mdx
+    - page: Single sign-on
+      path: ./pages/product/sso/overview.mdx
+  - section: Tasks
+    contents:
+    - page: Tasks
+      path: ./pages/product/tasks/overview.mdx
+  - page: Third-party management
+    path: ./pages/product/third-party-management.mdx

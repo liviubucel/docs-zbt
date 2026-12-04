@@ -1,0 +1,44 @@
+---
+title: Qovery
+description: Connect Qovery as an access review source using an organization API token
+  with the Admin role so ZebraByte can list your organization's members.
+slug: product/access-review/qovery
+---
+
+> **Migration review — not a published ZebraByte feature reference.** Adapted from upstream documentation. Product availability, examples, endpoints, screenshots and operational claims must be verified against ZebraByte before publication.
+
+> Screenshot to replace with ZebraByte capture: The Create new API token dialog in Qovery organization settings (source: `/docs/access-review/qovery-create-api-key.webp`).
+
+
+
+
+
+
+1. In the [Qovery Console](https://console.qovery.com), signed in as an **Owner**, **Admin** or **DevOps** user, open the organization you want to review, click the **Settings** tab, then open the **API token** section.
+2. Click **Add new**, enter a **Token name** (e.g. `Probo Access Review`) and a **Description**, then pick **Admin** in the **Role** list.
+3. Click **Create**, then copy the token. Qovery shows it once and you cannot retrieve it later, so store it securely.
+
+
+
+
+## Step 2: Connect in ZebraByte
+
+
+
+
+1. In ZebraByte, go to **Settings** > **Connectors** and click **Add more** to open the **Marketplace**.
+2. Find **Qovery** and open it.
+3. Enter a **Name** for the connection (e.g. `main`), paste the token into **API key**, enter your **Organization ID**, and click **Connect**.
+4. Go to **Access Review** > **Sources**, click **Add sources**, tick **Qovery**, and click **Add**.
+
+
+
+
+ZebraByte names the source after your organization and pulls its members into your campaigns.
+
+## Troubleshooting
+
+- **Token rejected.** Qovery answers a missing or invalid token with a 401. Confirm the value starts with `qov_`, or `sk-qov-` for an API policy token, and is an organization token that is still listed under **Settings** > **API token**, and not a Console session token, which the API accepts only as a `Bearer` credential.
+- **No members appear.** A token carries only the permissions of the role it was created with, and Qovery reserves member management for the Owner and Admin roles. A token created with a narrower role can be refused at the members endpoint. Recreate the token with the **Admin** role, and confirm the **Organization ID** belongs to the same organization as the token.
+- **Organization ID unknown.** Open the organization in the Console and read the UUID that follows `/organization/` in the URL, or call `GET https://api.qovery.com/organization` with the token to list the organizations it can see, each with its `id`.
+- **Token creation is unavailable.** Only the Owner, Admin and DevOps built-in roles can generate API tokens. A custom role cannot, so ask someone holding one of those roles to create the token.

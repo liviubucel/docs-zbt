@@ -1,0 +1,2527 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "repository": "https://github.com/getprobo/probo.com",
+    "commit": "2ce094544a736eebb9db266c63a20fdc21684bee",
+    "path": "src/content/docs/docs"
+  },
+  "historical": {
+    "repository": "liviubucel/zebrabyte-website",
+    "commit": "0299552b30e9749202034b12543093de83acd293",
+    "path": "src/content/docs/docs"
+  },
+  "entries": [
+    {
+      "path": "deployment/cloud.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "6f37eea9fa96d72178dd422c7bd89dbb6d35c247c34d4f0e241842cfee8e0c6a",
+      "review": "required"
+    },
+    {
+      "path": "deployment/configuration/config-file.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "0c98df88818b3b959a630a1efb609d6813b5ea372046e976f6cd7540a205bd2b",
+      "review": "required"
+    },
+    {
+      "path": "deployment/configuration/config-reference.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "d4b4e091cf1290abce1fbf7f9feb20ffbeda1e3e5aca5d59662b263000895339",
+      "review": "required"
+    },
+    {
+      "path": "deployment/configuration/environment-reference.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "7a4d6fe61b37eb75e34b97780213a1515136a04fd8f0358ed7d4fc06a73ffd35",
+      "review": "required"
+    },
+    {
+      "path": "deployment/configuration/environment-variables.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "c1f18f07083650202a7d4d3ca530c1a1646f96c1f45963ced89e98a2d1665114",
+      "review": "required"
+    },
+    {
+      "path": "deployment/configuration/overview.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "a20192a07420555d2cc49e9befa58b2bdad1929da50d78bd2d4d90ce1a9adc56",
+      "review": "required"
+    },
+    {
+      "path": "deployment/configuration/runtime-configuration.mermaid",
+      "kind": "diagram",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "5940401ee672dcbddd8b203a1ac9a6a92c8bf8f878b5de36c121667fabcf3a97",
+      "review": "required"
+    },
+    {
+      "path": "deployment/index.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "a347d75898b7bd9d4d8a6bd20bdfd6ccc56a8c34432035cf1f415a5b9fbf1b04",
+      "review": "required"
+    },
+    {
+      "path": "deployment/infrastructure-security.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "6bddc47261915dbaf52f840c21360ebd838f1d4cac749fc98c860f46f1209530",
+      "review": "required"
+    },
+    {
+      "path": "deployment/ip-ranges.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "fef5a6ba02f0feb91ddefe8edcced813cb823c27b52c946d18f4a5fb3a558570",
+      "review": "required"
+    },
+    {
+      "path": "deployment/self-hosting/docker-compose.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "f324aa28cf057fe406b7dbc05fc0a26848139ee091fb5460beb85a42e16f3b77",
+      "review": "required"
+    },
+    {
+      "path": "deployment/self-hosting/index.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "69cc9937ee68f26f3ec88a5cbb064db9837337e02f4b3c0449d3dda9b98d26cf",
+      "review": "required"
+    },
+    {
+      "path": "deployment/self-hosting/kubernetes.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "a570bd08ae6a6216799060aae8df9d63c62d48908674a65efde5eeb920747a85",
+      "review": "required"
+    },
+    {
+      "path": "developers/api-overview.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "20aa858634f9e0fb87598a7c6bf2e92954fa94dfaf89ebb52b864f79b987b19f",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/agent/authentication.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "a43aa7a826b5fff8fc80f41191ff8316dd001ebc7eb2b41d52637135d1587660",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/agent/contributing.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "a03638385fdc954fbdfd6dd504d59eb0d7fd189a77a87470e2bc0474f5edff41",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/agent/endpoints.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "0e75b7f2661c8360aab97c284ce18fc83452090ed78094b03ea819da082ccab9",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/agent/overview.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "f3f1410bed4e708243dd570bf216a29d6fc43f8b788e5120e76e2f19e4afa02f",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/agent/protocol-lifecycle.mermaid",
+      "kind": "diagram",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "6bb1f8d59f4efdc5c2b1b02513e74c20170c8d44d8a74ea8e8f87e71f71566a1",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/authentication.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "88f303f202666c4b77750d6530d8e5ff0ec1a6e956c08b8e778a55ce24b080b3",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/claude-ai.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "ec965352390a6ed7af9848113fb02c6012215903aaf992f39005adaba2f756a0",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/claude-code.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "8b6ca0d6a4394dd8ced7514c891694b3e8e5408e3c35c4761254d3daef2b0719",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/claude-desktop.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "98e68cc8332e3690429c9814edf74eb8c972ea6669da7d7961d9a0945d82a5ab",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/cursor.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "715b1aef04a3e0d233f6dc66eec1b46ba4c68c181029a30e0f7a419ac5de3e45",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/dust.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "6f7f40cbe3acbe238b3ccb19af1cf388f222b90662cfa4b43189058db15b624a",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/integrations.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "bd3187841e6bb8ddfeb02aa7e3bc10a49c3daf6c45b249242890cc8b7cc8e9ab",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/openai.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "4e3a3a17fe6f71f5a7df367fd15621a02abcee86e4d3d7c136170debe4f6ece7",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/opencode.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "d8dd6cfe43c8480913ca278adaaaceaba965ab611df73d15d85198de46ef730f",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/overview.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "dd22a2f58e63934b2db0be91d855562aa3d65b6f4fadcf7e6b009c535e8df221",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/pagination.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "140c44275f4205a172a618659ab4dbf660d68d634f59b01e7f15ccfc8d228146",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/access-reviews.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "69ae3552469cf2fce28afe7ad3579c60b13427238d4b0c13244777205d09620b",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/ai-systems.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "302b90d7da767d8640f9a2c8e08201f9dff316ac7fd8f14a4b9a3e6ab244268b",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/assets-and-data.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "9ef06784609bbdb8397c3d48b9777bfd0d0d00f7d45d30689ebc209b3af9b78d",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/audit-logs.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "d87d52dfe54242f26108ef400808ea9c3b58ad9e82e66745d7ec807a1bba20dc",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/audits-and-findings.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "976893983167a591f06b36dd4896360da9e99074387cb5e90df2bed04292e383",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/business-functions.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "17bf02ef5640c6e5181acf47ee978e43d9ab47710c96ef94047159bbcc0adbf7",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/compliance-portal.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "97cb892960b46acf238cb66360e90128060f07f73c78517060e9e7153101306b",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/cookie-consent.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "06af0fc8c3a5026ed62f7726b9aa861eac4015fae07fa6ba6657c420ed3396ee",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/devices.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "3cade3b475e8eec494165201c4e51e8cd23c3a629b12ce58fabc6e89f35b6a95",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/documents-and-approvals.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "a7e56540bc8d304e4b75fb798ed2b3adb5afb069aed21025525030a54e1fd903",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/employee-portal.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "8f93b31767ec2369582a5928009debab8e09acf603159a0d090952ed36b05f0c",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/frameworks-and-controls.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "491f1bf24f75a30069a240315a924e3c8aec7adf86ff781543d763d080337c87",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/identity-and-provisioning.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "147e9d107d2cf80c9b55d70775499a33ad84af100d4d3b9449a53aac8efce6df",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/internal-controls-tasks-and-evidence.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "7e955bdfa66952d2680a63155187e4dc1ba1771da45b2c186870f00d38937c6e",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/measures-tasks-and-evidence.mdx",
+      "kind": "page",
+      "source": "historical",
+      "localSnapshot": true,
+      "sha256": "10555ba3596827b42552d4541413207fa6367fc4e05361b90574edde4ed13981",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/obligations.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "31976f62d77781cf568df534cfb7c91b49079f9235eb4880afc08a55bfa57933",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/organizations.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "861885743d9df9f5ec6761085f3c034fe7499b3e2fe5ece9c1695c41bef7bfe7",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/privacy.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "1b8fa06419e05009c4b6c2d7b7fb6125b60e2d6c6d1c7ab33518e871363b4442",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/product-feedback.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": false,
+      "sha256": "e2cb2ad06412426b688a390b2ed85002732de1351069ad846213698753a96b5f",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/risk-assessments.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "623aeda89e0bf2912dd5947b3de7ff63409141856b880ce0cff9cecbd05608dc",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/risks.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "abca85fe6b4b3ff8bb9d8f8bdc098a8b14ba30839ab527fcef220f975b2ab1f5",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/statements-of-applicability.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "85d0c83906b106041df06127390b921ade6dd9ceb6ad86feda17263000fab4c8",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/tags-and-search.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": false,
+      "sha256": "b2edff606f6d9e58184e2da65450075f9347a1d7fbd277e0cd7c724d573c0db0",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/third-parties.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "c8f03b72cf73d42157937da05817f1b032aa4fbcb76fb24a95523ee17f50109b",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/catalog/webhooks.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "384002b2b98400df374caf55a6afd75b00af666322b8a03774f739ca956fca7c",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/tools/index.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "6b47129e35e8041e000d01c309cea38987e7738a1e6d63268222f193416bd341",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/vscode.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "67716783670a013608d92f9db7532895d9c71fd45e9ad2f573ab3eb5252544e9",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/windsurf.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "e08d8b8e4906b3551564839b40c38bf96a6ec0c935a1275dd30836f99cdc525b",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/mcp/zed.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "3a2726fe602fd2c883db5d18afe95c8408526bacf8df5c3321060de2d1b1cfef",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/authentication.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "137b36be3ebce1b5736e245466de6326b4ea0c3d2a8f82498861cf203ba39b7a",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/installation.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "ebbb7cd12b716603ed9426f8c275a41c6398e77ea84ec6091ccf93e0c259ab6a",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/overview.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "e0002d00d1e5916bae80a87cd0b2e0fd9c16abd39c0674a78f1865a56ee2d0d7",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/access-review-source.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "a4b507a8e4044c44ced86c9216adc2d0b3332ecf6f554fa2bf4f2d631d7c2f8e",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/access-review.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "94ed250985226f0e1c0a8cb3601f302923e8f75e89b88ad285ae2fa6c23d8d6b",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/ai-system.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "8e99ceafe26ab95ced5158919421cee8f1c6c213872fc98c138d2616e1a3b5ce",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/asset-change-event.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": false,
+      "sha256": "4cfe80b07947cc94c9e95570fbd8ce14a1f27f1455fd2b527d9edbda395e2603",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/asset.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "0143f483282e818d8e455e5bcdeb7622c1ff727a9c8f0924bcbf189bff80627d",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/attachment.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "6e289ca33610c19cf99f668353e4064bce5bdf6ab83eb7daf6d1dcd487b9d2a0",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/audit-log.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "c73ba2c2425e098f3c49db5218a2a3b7543915c091f85ec9a2416c76a66a086e",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/audit.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "0fb95a29abe07e55c618dbbaccc430c223a308d5b35da3907af979a06546ed13",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/business-function.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "af32cde1794056545d7196bbde00057de6a16ab766ae6f23ee2370e81f2da31b",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/compliance-portal.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "55df59bc1923807e9662a91d2eae89b634a52b2b63b676421e345dd201d826f5",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/connector.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "263b5e9febe7e1cc2a9b627eba48d170b13dccf67bd9001bfb581ffa83c489ca",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/control.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "413f3422d771ba88155c2de08a88bebba63ecd72719d0e341fcf90399fb07110",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/cookie-banner.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "7ae1eb0d561e22097c732247ef42386bcbca17b1c90b569a04829cfba59ebc6d",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/cookie-category.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "083ffad28e5cac73b65cf787755c4533af5d02feb050a69f2a2935239ca0b0d4",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/cookie-consent-record.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "9d390a39b162d382299ef965e1ca3bda39e2165d794592f22bd747c07a555eb5",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/data.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "062710cadb2957ca7451f9c00bf0d6b169c6934353ebbe76f7c0263732ace5f8",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/device.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "a6459c1875e86457985e053866f667925bf542f374645c379553240ba212653e",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/document-comment.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "813338297899846778818e534fa2e22633d18fa380c33c6359bd4113089f6a38",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/document-suggestion.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "b8752503bd9f21ec1b2fe294538638a76217a670a73a8492367ae4f4aba63486",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/document.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "c8cf98ab6d406a4acbc795b12d8c00c4e79e0ca44fda6148a26c46baaf736076",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/dpia.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "da5eaff92072bb2aa8b9d19f4f8d6b0210f1227309a99e33f1d80c6b33cfefc0",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/employee-portal.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "988e9a0518588e6387796af7ec24083532df8025bcec8900094e2b38e4acf30d",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/evidence.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "d013877c432b3aab4ce9a7ecb948d9cfb0ececec39015dd002cde6d568bfe219",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/execute.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "47d558cf0341cf4b3b7cbf59fd8dc1531d4fb83441bf221dd6fdc710dc20ce3b",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/finding.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "7b49c7a5af0dc2f9ef000be33ab5c85c245b779dfb22b53268ad6e8ba7254680",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/framework.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "2076620ab2a16d0f6cfb79742d5bf85c868c0b76d39e9301246df8342e7e8983",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/index.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "87645b07f691d2018cb54dc1133fea040238abeac51c61ebb43ae829b7d8e84c",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/internal-control.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "a7f7282f6ab17807f5c1a6d0a70e9a7df9799a9967226d1da798aaae3d16b669",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/measure.mdx",
+      "kind": "page",
+      "source": "historical",
+      "localSnapshot": true,
+      "sha256": "0fcab8a25e1a1a07feb9cb238d8a76234a98cc07b7f3aca8fae7a43bbe7a5b49",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/obligation.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "832ce9c205627689767bd3da698cdfb36b28747ae6b8c9bdf73687b685d585c9",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/organization-context.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "d61d654b3770aa5a6a48de410d840f6b8f69612e1c08905fcf3a7b4d35f597a5",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/organization.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "e74bbdee3fede1afabec97e6aae185e3cb411f732a9b5308cb61e97ea6cfd134",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/processing-activity.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "7a0afb29457635901e2ac45ed7362f1bfc64f8f91121c92778c661ae92a3e109",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/resource-alias.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "79761d0c94c71d3f5ccc3a466c614fd330040d315e491dd663b1e33df1a3d844",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/rights-request.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "fbb372aae95b92aded1d2dc449b4f64a4eaca9a4398f0a2fa137928d3b856356",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/risk-analysis.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "a4ad4054b772daf859e0927b463dc66f928d6734fa4422a483a3c495d33c3f31",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/risk.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "79c073943b2c5e774404ae8451669ecc80ef65a916744da8e66df1afbc6b0ff9",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/statement-of-applicability.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "81d5708e31563a17d02a13d3172a67d9805e1442894f527ad9ff35244449f475",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/tag.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": false,
+      "sha256": "52781957f08a4212db3ea98d7b58a1c2102c06df500254925f083e03734842af",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/task-activity.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "86d1ce9a966d30e58b191c6e72fae0f2d728f4eddcfb122b72293e0bf3752cbd",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/task-comment.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "ede704c886eb7271e5bdecf8d0dead8853ed3b136b7eb11250c96286e75c5fed",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/task.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "587ec692fc3f0846e1f1ee7d0cea66928c3792a3ae32ccbb709a8e345ed49f51",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/third-party.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "43c55864c2f7121a1644cc7853f54781387a6c8816ab3167e7d7dd0543feb78a",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/tia.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "67c9d4114ce526a6d888753451a8a731f7816fa5dd1889f2bc20f50876b5a806",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/tracker-pattern.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "60df156c987709fa67fe97b1a624d5189722146f9191bf3f7e1721a5a5bdca0f",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/treatment-plan.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "8b1452670e71a5bbc5d622a7daefccb231e8ba8b6231d3652cde4e510b4b7cc5",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/user.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "89da8c1fddaeda56305831a8ff21fcddd283ece1ae8ffeb3989c37d5a8b87ed8",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/resources/webhook.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "662e27e0a1043697d4cab5b9a9a4a184b245f7f74a5b6bf9e0baed85d67c472e",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/n8n/trigger.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "c74dc8c046920e53c89a0178e43ff0a77d835cdb6d7c90794b8d3b386d58e4eb",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/webhooks/delivery-and-recovery.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "e8d4b63ab765972b23f78f93605965e95cd1052b1809ac1058f5c9ffacffc707",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/webhooks/event-types.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "6d7fdbc3c5e5e5c94befa9fce4cdc6714f29cc722ca8c1951ce748b1cccc2654",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/webhooks/overview.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "19761ff114fb3e4dc3d9931d5dddceb0d4e26e7eaffc5b4c54c5b7f805ee2ff1",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/webhooks/quickstart.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "823fa26a77c8270e579067725eba33d7dc43bac6a21cbdf509ba6d12512e9929",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/webhooks/signature-verification.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "5b5429e0a5e3def761ed3dfe3c61f6089766fb868dccf13e576de3a75c822fb5",
+      "review": "required"
+    },
+    {
+      "path": "developers/api/webhooks/webhook-delivery.mermaid",
+      "kind": "diagram",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "9858d51caa9df081d5c34f4bbb0631b6bc4ec7247731ee8a4da017b03c9aa063",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/authentication.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "415d3aabbd9c414992c528dbb03c21e3d933fcb5c014c3706a4c31e0df233536",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/autocomplete.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "b293e314a1928ff9b91b9e8d3db3db394b43a30d5f670dd701c52d59807d3174",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/access-review.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "a0f3c89ad5c6860b6a74f48bb973952f30e56b782b7ce9e1ca49faa013b8dc20",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/ai-system.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "36ff9b09c2cebc46a4e7b0e58c94ce1f9e7e8df9f3b22a0c3fc8d3945a2e1574",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/api.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "54c3441a69c769e281c96f265ef3708113abd67502e81a33913d23a0296c2c7a",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/asset.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "3df3d1fc6e8a603e8c2979c1c5bbf787f2c94845985e14b58aedafa7b94b82f2",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/audit-log.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "3b7a7c50765ed6f53e886605ab8824889cf5cc1642c66008ca2c35f60b0e30c4",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/audit.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "a18274ca72aef8939374178a96b9f1efb8732135b07370416ce76e670d2f7dbd",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/auth.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "fb4b977a5e428c01a4c78f3888ca7698e8b6aff3b58bcfa0702293341aec1156",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/browse.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "152628945d9e765f28a19ed77f50c3a4c88520a7f98693f0a57c99c774d35850",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/business-function.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "802ed28d07fd109249a45ba42c01b159e28511dd9a8d2f1fb9f9d62a7c84d7c4",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/completion.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "64dd793958b5b142a2b91e872aef248f25056b35144834af90d316219d2f3c45",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/compliance-portal.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "1466f730672cc53a1d258c7e225c7519aeb0db6a142b25e16fad790bf840118d",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/config.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "26a6b3912ead6cf602ef1bb117cd40fa838569e84288f4530ba3fb3ccf92a742",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/connector.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "3c61bf6cdabe15c1ffce29d61f79aee634596e34268b0b85fd7901212ba5a872",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/consent-record.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "4c71c644a689886047671c2b1bbf7e22c3844aae2f6461d075e8355c6f1b7165",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/context.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "027b21749e01895e29a55c664c93245ad058a6e7b537a517fbbcff106b625dee",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/control.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "118e37868e231cb941e427aa88ff7d929b376f81ad3a1d16194aa0d45f25ff82",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/cookie-banner.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "56924c276f06c9223a597937ddc987535020ce0e62b1ef3843c9c6544ce4d9d7",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/cookie-category.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "82e8070709deb5a6d54f950511e6a144096b5b9d11b3c1f286e6f83c4eab97f6",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/datum.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "9243953dce4a628b44451e143d19ff1a450072befaa0f4823ce82c1ae28b52c8",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/device.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "001fe1424fae0ca5a970cf26454acf46561a8aa73bdabe903721a07aecb080bf",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/document.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "6e297e2b330c8b37ed6284281f0131e5fde59d6d2a041cdeb8f1d95ccaa1dedb",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/dpia.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "b6a261fe5bf458fd97001667a4ec690b7cd400f4b3594b444fd64702f48dcae5",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/employee-portal.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "fd11126af57f11718936103d956501db727342db2678d7ffa05455152202f7dc",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/evidence.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "6e04d5c59cb7521845f96f28fc5c9bd6f151223ab98cdc54b074cadda1235d0e",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/file.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "3c5ba1582cd70c7a89c3d07f64772d6b851e5f79d7d2f834f078f4c191d46269",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/finding.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "a74a277a836dbe89b3581ce7315fe8ef633842b62c2a5bd4cf2123e6abaa1745",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/framework.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "935106a97bc87cf8fee16abd0b3d39fef9abc0c4202680478dd8dc21d3f80034",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/index.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "fa23d8c8926b1ef35745d4457a26518f05f52f4c25a13aa106da9dcd451c5053",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/internal-control.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "220b86d2655b5152d5d0e24dea0ae4c2e6e3c5b4ab8f4c0b21a761a71d72528f",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/measure.mdx",
+      "kind": "page",
+      "source": "historical",
+      "localSnapshot": true,
+      "sha256": "848dd097004aba45fb5444579c8cbccb2845c2c21096f397e9c435cbab6e4017",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/obligation.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "6988c72646c99d942a4d7774f8df0414d0d1d2c65a64241cb81b6595d66e8bdd",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/org.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "3011f406047cd1dcb6a3e646a2ad6197548d1c45bce12427c2f0d499b8e489b8",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/processing-activity.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "ab3aef8ca9e8bc679ec14065dd77f7dfac30042868bf2c88513ecbfbd58fa021",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/resource-alias.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "3b722f157439e5a91aa8f28217da6edb4c98da50168c15a835ebf6e688370f14",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/rights-request.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "0e628170f1799cad887119218aa1ecce712f8df34840d56abeb4860ae3699a18",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/risk-analysis.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "ec6b268dba790249819ef871accb504cee6021588a1a1d21501ed69870874fad",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/risk.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "81dafabbcb95ec2f9d1ac668d5beeb391bac64afa37abd4aec1bca86c1cb496b",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/scim.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "c2f8603819edbb1879842b3c2dacb84eb4ebedf3dbda66325546fbc11305bf95",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/search.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": false,
+      "sha256": "fca0d4d2a67bd118a83b923e223fa34ef7b0b6c890ad3ddb4366e3eddf13d280",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/soa.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "608baa891fdd4ae6eb0c48ef572c2c2efe5f26be79e6a61a6905eaeebea51c4b",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/tag.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": false,
+      "sha256": "3be0f165fd33efc413767065a9112b5cd10d4e63fe07950f30a9116253a3d33a",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/task.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "1b3d4de78778e248819dc6d5b8a9e6b0ce809da28df1ed114941a493e4dcc0a1",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/third-party.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "9f3bac46a88bdc895c9fe800f34b59186fc62d0ed088072c928452829fb37899",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/thirdparty.mdx",
+      "kind": "page",
+      "source": "historical",
+      "localSnapshot": true,
+      "sha256": "7de6d24a5be615f9ed3a480fea7357dd8cac546b5309393336c97510de786a3d",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/tia.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "abcd6ee49b975c47ffa638884e31cb0cb0cc7c8167d02558650ec41a66b3c3ed",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/tracker-pattern.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "27546ff4e5ea16a3eb87db35dd74b673379286e964366c01e8a18b62a43a360c",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/tracker-resource.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "806f6648c6939aa9046174ca7417c821257daa74f34120cea3764f4aa0fa075a",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/treatment-plan.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "237bbbcd5f79b3124bc9e7ad0fb2434c93cf24fa6a45cd06d66c14e5aeebbed4",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/user.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "ba7b6cf5c94aea37a48f55c23626c2e222f055175a3c2208daa846789d3620e4",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/version.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "dd51158f33c46dbdd8354a83ca2a0ee94587b7e16cf9b89d52129fb36f337e16",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/commands/webhook.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "c5ddd89a9f2e1787e18206f83b6879620e1e254274ccd6f58a2eb2aae4c0f95a",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/configuration.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "193e6875649ea3176340b6c4d1074fc55ee0688b71f71d35a2e6c5cfc7903eba",
+      "review": "required"
+    },
+    {
+      "path": "developers/cli/overview.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "1f2c17070d00e00e6444f570ec902b388e29bb6c25ef145166f553bc5b84056d",
+      "review": "required"
+    },
+    {
+      "path": "developers/graphql.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "aad9392651d8fd598ccf3401bc29e54e437ebc9abc134bdd2281551774f1a038",
+      "review": "required"
+    },
+    {
+      "path": "developers/index.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "c0526307a5a90f2edc47706c5123beb60b485772057bf7a034219afb4d9ab127",
+      "review": "required"
+    },
+    {
+      "path": "index.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "bf7b006632abc68f2de9f37e34c5c28ad25d9edb4fc0874310d198227713bd3f",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/_api-key-template.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "c517cd30bfbe0540d93b0064a0b8fbcfcde4d86d6e21d00c3a9398c34b15318f",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/anthropic.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "3f36e5aada3df39e8117d9329ac79141decf2ff92a45dabb4ce12d8bca28b9ec",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/apollo.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "d67d684f836f6281e84a2c73d7e48254e4b363d85b4a5d30bf1125244b64ac6a",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/attio.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "0ad4bda60fd27940add65e4c734f989384e630457cd5cfbcb8fd8009142ff941",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/authentik.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "7c5eb7ac8d385ee1fd408f559c3c45c1d781b70d1d2eb08489e2c2a622670fdc",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/aws.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "a4393d92847d7d111822218df0db02cb2762aaa28f7ac09524a7bef61108d6c6",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/azure.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "40cf89d8e74df4b1bbcfe5a7396a69293409de571c253de784ad256c69d98299",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/better-stack.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "99c1b9d1ccdfddf96f89648ff991bd3be18238818bf4ec25e2c25dd2885f52d9",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/brevo.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "8e17541e4c7ab49af66d5f5c87d9d43f7b50b42173cd301763b44eebb1db369d",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/brex.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "ff02640b1ae69e2ae1d37100bcc64576a913548116502c29089c6e8659a186be",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/calcom.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "00e14d606caf4c1a3822aab0b77f1e840f95e5f94e3ae92f25da9be1e24fc001",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/calendly.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "789b45b5d019fa62746a0a6fafb864519e45ab72fd8aba9814b2ccb198317924",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/campaign-lifecycle.mermaid",
+      "kind": "diagram",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "98ec7436a1f3468ca15fc580d335a52054ae4465aebfc4795c0d5626a186d857",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/campaigns.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "f33ad7521cb02b647899f090e014f28cf4c9173bebb9bb394261c2aca74707fe",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/clickhouse.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "cc0d4568157c6f083e43a567ea91471c84933394ddad1de23cf455bf0e2f4367",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/cloudflare.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "d6e20c6c768be13ba40c0d79fd164efedc242ff1c30a29ae4744ad9fce6a069a",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/crisp.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "cfbef2c2ae0d550b0d6581319851ba200bb1455c095e459dc566036cde896137",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/csv-sources.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "899c18d4a1be64dc135eef955862d4774018ef846a7288576beea4a621c52700",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/cursor.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "c4dea19bfb0b5b7d68895c6b28bc6a1cf590e8062c2b4e9022a4f0b6ee00741a",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/datadog.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "b05cba4c1e45f99dfb4e328523ec269d3aee26d3b916c76e39aa0d734a9c3d81",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/daytona.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "1031102166a4c15ffc74b79c77351efd467b8ab712347b79f85bb2f60b636aff",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/deepgram.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "380ccbcf3601370168747f6f25e8db47e29e12aedab3ca97fd14769eed861756",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/directory.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "b64c4a44f27e014343f5c8733ba9eb536219afa57cbbe2017c3a071c249fcd04",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/dotfile.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "70230f4766eb5bb002e80b9f779f787a771f1e07b6beb4e5749ad931405e7a0a",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/elastic-cloud.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "17876ac29599f3d37e9cc89133f46f696a729594f21ec40f41924817e743812c",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/elevenlabs.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "1e82f15715268f016b0b85b8c4214b04f55d15c36da3dacc2575e616fbdcad10",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/front.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "45685c927659cd5dadd12948b79195c5b3c3f7c5c458e7a71aade682c203c5a0",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/gcp.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "265ee2ff3c8fe778c4d41e7dd1387d47bb4abb776b639391ed27c0ff93c355f4",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/github.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "1d96d922a93359a940e02eba510c887b6ec1c44157c059d18ca70f9647501a80",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/grafana.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "efe19ea482a46502897b8f9d566cf2b231ccd4ae7f8d5eb20744b188f712481c",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/hubspot.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "d1db82bd2e1fc48695c217221d5e69aa02b78ec460d9a41f8ed63a31ef2c0a0b",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/incident-io.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "b65f062ce8654991550b9e1703e4eac970c83df78a524d2263278acfeab0f37b",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/integration-credential-flow.mermaid",
+      "kind": "diagram",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "e50bdd94b4782b7f3a64a128f6cb2efa6e8061f9b47ae1e0f2722b75f4ec4f18",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/integration-security.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "097a7c88ac64da0f01c3a448166d8aef3165beacbadb3c73cef6f86da2782317",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/langfuse.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "f4903f552ffab8f4f2e5c78e77986778b407d3596ae8ce5823a8d70ced539f19",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/mercury.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "047bbb15b1de6ec2067a641e918cfd3915af647cbd34dc7533ea5bab152c66e1",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/metabase.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "ef0ada7679a70c63cf17db88550b908c09cf47e679ef82b0f287e54e3334f5bc",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/mongodb-atlas.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "44048cb918e917db0c9e52a2dc10dbcbe14e64e9ec8c29ff3bde7f41ec26343b",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/neon.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "e2c3bfc284b3128768cc223121b531817fd6ca4210c53bdbee9473c2a64d1fc3",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/new-relic.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "72dc89b31e4daca1c6b7424f4109381ed945d8d9da8946f839a66827c9620b9c",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/nuki.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "dd19f10c2e651dcc26ef47211de32fc34e2f89113cdcd937de985bb242168adf",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/okta.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "ee183e28311ea50ea9683c67e7e02400a63391a1695f027bead43c7a42f9690b",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/one-password.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "feb2a3e4475f99d647be22f54cc3e57cccdbf541b5691d8c37df8aa4926c9537",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/openai.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "66daa8c54b00ed9aa7468238467dc8f88b0b60ef344f39992176c076c1b2fbeb",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/openrouter.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "38d1f982d4334d38fdb82f946aefcc1d08e57bf2b7c6e8b08fb5c529d8bf608b",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/overview.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "c875350bf337870a31d94b7880a40cfa2f71516cdc73a36de57eaabc91cae0ae",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/ovhcloud.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "0c27b6ef70e96e6edddcab5a5a9f2ab6a9308c3f5bf7505cee3d2c037b358121",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/planetscale.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "a355516d59b4b5171babb17129da04531c5f284a462a78c441a1504586e45163",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/pylon.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "fdaba629be37b40b46ca312ceae4652fbe890af0f7d9f004663dc2f1ca18e0f2",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/qovery.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "42e0dd7684bce2b29a6d5a214963881d2d5f5b47338b92925cc093ac9e64c9e9",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/railway.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "8dafcdc5168df669e015263c0298612607b57e10fe4d6ac310d50f8de81b9799",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/render.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "5b726e81ea55aff6dcefbbb50c9ad9f4d89d283d0d48bf18361c0e85a8db6edb",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/resend.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "401f853a0e436cab1e5901eb8be55bd1dd77608a8da066d4295695b95316d079",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/retool.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "a727b59a5e95a6f5aa52e868859b105ff967871bb0b927ba9dc9d3953daebf06",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/scaleway.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "4ed423255605effd969c86abc7af34374054a3dbed82c66fd89189a95398582e",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/segment.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "da539e0255dac8e8c7f606db3422f85dd2d4e7ad7ac17c8c926c9068b2efc0cd",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/sendgrid.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "f3d4918de72774931bdd7f6bd866e150beb53b64363eb737095c6f5a660c69d7",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/signoz.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "9e0cb3f836337243672ddb7e3bf7c9dd1b2e0ee7598c0eb9cdb7750204811ce5",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/slack.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "76657d7f5138e4e7fa11747e5ddb3717bc1a4d4d23e0542093c503f60e32d059",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/supabase.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "57609f84bc7ad03fa27413888b3c81550eb6354b42bc86a129a75f2ef8063122",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/tailscale.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "db4cc53cdfd1a82cb9ec374d9613c0ac63b88a9063ea45a4735bc1d63c4c0e0e",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/tally.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "5324c4b98da6b4798d0a12ac1e058d0397d4b6ce08f56c44984fec455bc6c1a1",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/twingate.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "099436c1d0e14e2033c4f35fdc2995530ddeed5f0203987eafc919f79cc33c8c",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/unifi.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "fc6e97aef00a48a2ce2fd0a7795a3bc4cf9374e34a360f3073be345ca993a8ef",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/upcloud.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "9b1d359ffbe4b080b8edf578466adce10cad4f856688aef5fe26032f2019ea51",
+      "review": "required"
+    },
+    {
+      "path": "product/access-review/yousign.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "634112fec8ee05c4fef4b419947078eb7c76258543cfc96d0f3facdb9b4791c9",
+      "review": "required"
+    },
+    {
+      "path": "product/assets-and-obligations.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "8b0eb93197fa700ed47b523e4bc67b38cfa587cd6013e84643b7bb016e6affe0",
+      "review": "required"
+    },
+    {
+      "path": "product/audit-log.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "68295e89ef3d72715cc8092d27578da998e8966f21a9c2842682fd8aa117a4ca",
+      "review": "required"
+    },
+    {
+      "path": "product/audits-and-findings.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "39ad2fb82812749454a99d33e89a6a815dd671cacea4d4779ed5fbf4b7fb6993",
+      "review": "required"
+    },
+    {
+      "path": "product/compliance-portal.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "1743da1a6fd7ba6da8ceab1f28d766242791e4652167dac1013da508f02b30c3",
+      "review": "required"
+    },
+    {
+      "path": "product/compliance-portal/branding-and-domains.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "1fd223953c8125fe4152f08944b18aca1e2957275d6f1b8e37fde73e81b30987",
+      "review": "required"
+    },
+    {
+      "path": "product/compliance-portal/commitments.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "acf8ea639e39aaccad66503c0117fe98192271a494a14efd8d84d171dc82239e",
+      "review": "required"
+    },
+    {
+      "path": "product/compliance-portal/multiple-portals.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "9bbb3f495e3d225469047f313e27046cc6063008ae2e9f86a0b3f1b81d502a2e",
+      "review": "required"
+    },
+    {
+      "path": "product/compliance-portal/permissions-and-integrations.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "d7431fa99b44c9c21a908f4b7f3d40adaec43d1f257449a21c5610e3d3f8f687",
+      "review": "required"
+    },
+    {
+      "path": "product/compliance-portal/publishing-content.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "208ccceac5b4f096b1d0376e9c4261000ce0db8c1234d8a0fd2ed13676d88fe4",
+      "review": "required"
+    },
+    {
+      "path": "product/compliance-portal/quickstart.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "60f1fc521eb61559e68f81ce34b88d60620ae5a458c2293d0e65e8697a928a43",
+      "review": "required"
+    },
+    {
+      "path": "product/compliance-portal/rights-requests.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "1c7dc449448eccd077baa7079cfaf8af34cfd5b0fa200d38b5055f770e64e150",
+      "review": "required"
+    },
+    {
+      "path": "product/compliance-portal/seo-and-discoverability.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "31c0037729237204c2ad4ed72da7b648676ee5027d5ec1a372a942bc49ff01b1",
+      "review": "required"
+    },
+    {
+      "path": "product/compliance-portal/subprocessors.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "acb0a4d73f84b8900cc26a8fc4bdd1a466d4aea547eedb8351db016ddb37a643",
+      "review": "required"
+    },
+    {
+      "path": "product/compliance-portal/updates-and-mailing-list.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "d57cc6230a858c8c0ad590f41d6cababeabe34b8f01ccbc58b963331e7b99f1a",
+      "review": "required"
+    },
+    {
+      "path": "product/compliance-portal/visitor-access-and-nda.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "891c74d0b5b2cbbd59a1b67cfcbda75797a0737d23c0c54ef178c840f14d0396",
+      "review": "required"
+    },
+    {
+      "path": "product/compliance-program-chain.mermaid",
+      "kind": "diagram",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "f663f0fe13d2c9325717972450f2dcda6e99ee7694754e1e7a46ab8aa1f14d79",
+      "review": "required"
+    },
+    {
+      "path": "product/compliance-program.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "368c9678d4423528dc699442ca3ae4a71590f0a6712ce8324a2f91e4dfdcbf1a",
+      "review": "required"
+    },
+    {
+      "path": "product/cookie-banner/blocking-resources.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "8b0d74ce421f69ee55405720c28a2f30bef72f015d4c361e315743375933fa5b",
+      "review": "required"
+    },
+    {
+      "path": "product/cookie-banner/consent-manager.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "84292999260d32b2e75b70ef134312f23174a91f699746d078cb342d8e7b69d5",
+      "review": "required"
+    },
+    {
+      "path": "product/cookie-banner/geolocation.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "3fd72fe6077fc899cb21d1931bcbf02985ee5ff779378e915af788e1a84adced",
+      "review": "required"
+    },
+    {
+      "path": "product/cookie-banner/javascript-sdk.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "d56005eeb7c131742d6385895526f087d652f9eed67100889670cc4241268cf5",
+      "review": "required"
+    },
+    {
+      "path": "product/cookie-banner/overview.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "b1086db5e9f299be5d1a79746be8f0771c60a1df7a1d7dacabb9c5e0d2685232",
+      "review": "required"
+    },
+    {
+      "path": "product/cookie-banner/quickstart.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "f25b24ee14d87a0f3b075f8dc7fad60f9ae0eca3aecc5fd90c42682031fbcdde",
+      "review": "required"
+    },
+    {
+      "path": "product/cookie-banner/react.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "dd27d06c13057e1b6a57310349cf4a352ec7b7ee1dcb3a3cbbcdfe8590c423e3",
+      "review": "required"
+    },
+    {
+      "path": "product/cookie-banner/theming.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "3a27e956e7a024c42739ae8fec459fd7450a88445e119a0aa9da04fd6f3ea199",
+      "review": "required"
+    },
+    {
+      "path": "product/device-agent/commands.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "18ffd52b409c2019477de78a09835186f7e65e4eefa8fe187f6903193d79b549",
+      "review": "required"
+    },
+    {
+      "path": "product/device-agent/freebsd.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "e96fda4c54897017ab39c0fd02b134b47d215886b2a9e057ac806943425d1b4c",
+      "review": "required"
+    },
+    {
+      "path": "product/device-agent/install.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "96cd3baf29c6aba794c704158ef53e7062f2d6a80fc1a37435c5d9350df8ab15",
+      "review": "required"
+    },
+    {
+      "path": "product/device-agent/linux.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "fad3e73d3b67ab0d127061db1d5daad9be8ec0219ee80b5268d27ee8ae62e8f3",
+      "review": "required"
+    },
+    {
+      "path": "product/device-agent/macos.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "67200bd4f5b7bc318f9e8d9fec8a8872bddd49a05a46f9c870fcfa9b55682c03",
+      "review": "required"
+    },
+    {
+      "path": "product/device-agent/overview.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "ea28e15f7494b0ff84cacdf87296d22482d793fbb44ac40f5c90703b38403084",
+      "review": "required"
+    },
+    {
+      "path": "product/device-agent/security.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "f2023dd267a8f5e8ee6c911e97db31887495d7f91f06d9b489de2e6396f78cba",
+      "review": "required"
+    },
+    {
+      "path": "product/device-agent/windows.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "5d3b6d1bfa416a9e78e57985f7899d8b6f8ac632558f02cf4582f76ffed927d1",
+      "review": "required"
+    },
+    {
+      "path": "product/document-lifecycle.mermaid",
+      "kind": "diagram",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "2429f8cb38db0f1d56aec324c69c88abdda6c43f569d1261f085182a6248db94",
+      "review": "required"
+    },
+    {
+      "path": "product/document-management.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "b6a1a92b7477579f9e3866d3abc9d52a243c2bf08a8a5c5fa8272c02df63406f",
+      "review": "required"
+    },
+    {
+      "path": "product/employee-portal.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": false,
+      "sha256": "66b513e75f8329fa947716737d9ea02195f503e647e92bdf13c5abd6e35e802b",
+      "review": "required"
+    },
+    {
+      "path": "product/getting-started/choose-deployment.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "c3c053136b53d8c45710e797772f7f33673d08d3d7899b33d560d927a589bc8a",
+      "review": "required"
+    },
+    {
+      "path": "product/getting-started/cloud-first-steps.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "df511394d1b705d763f43ffce70605d285694de7677febf99c82cb2ca43f8c4b",
+      "review": "required"
+    },
+    {
+      "path": "product/getting-started/core-concepts.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "f22be62fef5626a4e9375816dcfbdadde5b60ddf33307cda6662d9ab29dc2fee",
+      "review": "required"
+    },
+    {
+      "path": "product/getting-started/first-organization-and-framework.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "4af037140c493ccaf3ded73a5726d54a2d29889ca93f621ee7983be50fa8b69a",
+      "review": "required"
+    },
+    {
+      "path": "product/getting-started/glossary.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "ec233132f5b491bbf64fc9261a6344ca2c3bc0f629fefd3c694ffcfe6a6f5947",
+      "review": "required"
+    },
+    {
+      "path": "product/getting-started/index.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "f17d782af4a438cd1a040d15232a3d9e9ca1ea5b451df72841461d5592f0143b",
+      "review": "required"
+    },
+    {
+      "path": "product/getting-started/product-overview.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "7bc913c1fa66ed598f16976002d0e18216ce04e770dbde6f289c1e4e01c952c4",
+      "review": "required"
+    },
+    {
+      "path": "product/getting-started/quickstart.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "e6be7286f908625c0fd02657a5f916a8864a46ebb767373149328454ce75efc5",
+      "review": "required"
+    },
+    {
+      "path": "product/getting-started/record-model.mermaid",
+      "kind": "diagram",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "c5c3acad9ab470c4bb4600d984ebdc6809870c12b4157d1757389ad71339e975",
+      "review": "required"
+    },
+    {
+      "path": "product/identity-and-access.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "da56e97cf5afeafbf168e9f879b3b2b3a95677a0b938db7cdb78aeb033cec824",
+      "review": "required"
+    },
+    {
+      "path": "product/identity-responsibilities.mermaid",
+      "kind": "diagram",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "9f6a070c14a1307df9ba4aadbefba0babfe731ababf51b6616fb28c00300b147",
+      "review": "required"
+    },
+    {
+      "path": "product/index.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "c5ac4ee8aecd64c329c34c274796785b08690ce905051877d805dd30428fd1c3",
+      "review": "required"
+    },
+    {
+      "path": "product/notifications.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "c0ff5068fcdee9255bbd1964e04c1f01c921f1946c3020a71abef6c43ce39234",
+      "review": "required"
+    },
+    {
+      "path": "product/privacy-management.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "4ffd0e91a9522ccf802940bd6ce05a77dafb2ff32d4a0382cde8899fe02d5316",
+      "review": "required"
+    },
+    {
+      "path": "product/probo-agent/commands.mdx",
+      "kind": "page",
+      "source": "historical",
+      "localSnapshot": true,
+      "sha256": "3c7a1a57837706796ec0b60e2e3ced248ce3a9752326e615ab2dc81415293bd1",
+      "review": "required"
+    },
+    {
+      "path": "product/probo-agent/freebsd.mdx",
+      "kind": "page",
+      "source": "historical",
+      "localSnapshot": true,
+      "sha256": "0f55463d90fbc6e382dae8dbcd60c5ccf7001069d1c49a76a2070aa6e12c8256",
+      "review": "required"
+    },
+    {
+      "path": "product/probo-agent/install.mdx",
+      "kind": "page",
+      "source": "historical",
+      "localSnapshot": true,
+      "sha256": "89cc50006c67c6841a12f9402900b961b29655d045757844495edf2df7d7e0f6",
+      "review": "required"
+    },
+    {
+      "path": "product/probo-agent/linux.mdx",
+      "kind": "page",
+      "source": "historical",
+      "localSnapshot": true,
+      "sha256": "8c3bf3c01f475db19153af0dfbfb1f20afa59d2ff61c1b8281e0f695811aa317",
+      "review": "required"
+    },
+    {
+      "path": "product/probo-agent/macos.mdx",
+      "kind": "page",
+      "source": "historical",
+      "localSnapshot": true,
+      "sha256": "c0fd45bfeccdb45a3e8f074cc51c235bfcb415751955d404a4daab912b1816b3",
+      "review": "required"
+    },
+    {
+      "path": "product/probo-agent/overview.mdx",
+      "kind": "page",
+      "source": "historical",
+      "localSnapshot": true,
+      "sha256": "83756dff0b523cbaa17bdff78d886d9d3343116af92079fd83bad6e694143026",
+      "review": "required"
+    },
+    {
+      "path": "product/probo-agent/security.mdx",
+      "kind": "page",
+      "source": "historical",
+      "localSnapshot": true,
+      "sha256": "1e7c9de712b4d38c12e4c2c17747ec9f5667a69d5320ff290d823caaf754db14",
+      "review": "required"
+    },
+    {
+      "path": "product/probo-agent/windows.mdx",
+      "kind": "page",
+      "source": "historical",
+      "localSnapshot": true,
+      "sha256": "1513de74357a81cdbd9b1bb6358e38935ba3ed3ac2f20902accad9a764f36108",
+      "review": "required"
+    },
+    {
+      "path": "product/risk-management.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "228c9f635d368a15e67d6d939bfde7b9ffbf5d85d389eaebbab5f1bf4ec0cc6d",
+      "review": "required"
+    },
+    {
+      "path": "product/risk-management/first-risk.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "140c8105349779287557783ffcba76133a1d75ded49d8cfa94b1009d27d3d6e1",
+      "review": "required"
+    },
+    {
+      "path": "product/roles-and-permissions.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "59dac8dd312c7538cb5a4e4daafed01e61a63c0c05852f7f830a63f06425e4c3",
+      "review": "required"
+    },
+    {
+      "path": "product/scim/bridge.mermaid",
+      "kind": "diagram",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "b31c00d3de0ab4693ffce80edbddf9421a72289fe4585bed206c71e8cf949e19",
+      "review": "required"
+    },
+    {
+      "path": "product/scim/google-workspace.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "52408d986f8dafd78e35f07602d23c7ce94532a4383accd57c2da91cc30c09cc",
+      "review": "required"
+    },
+    {
+      "path": "product/scim/microsoft-365.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "1d985d7839985284acd45254f45e71b64b8ef698b920016fa289526cbf5ea8aa",
+      "review": "required"
+    },
+    {
+      "path": "product/scim/native.mermaid",
+      "kind": "diagram",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "995a5ad2353c5df9e3514101629f538c9d71a5f5583617235d2e76efe2e9866c",
+      "review": "required"
+    },
+    {
+      "path": "product/scim/okta.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "d17920c55208a1d10da6a972a12d2d5cd46d51662322fdeb1a814fcc28a27b94",
+      "review": "required"
+    },
+    {
+      "path": "product/scim/overview.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "5f8692c8c9b847b4bb1105caa20634f45fc8af6e02a7ba9fe621e6ec8fbd96b3",
+      "review": "required"
+    },
+    {
+      "path": "product/sso/google-workspace.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "2c2ad62e13bab10694cccf07109dbcd066dd1169b6ea93a78914d40d9be49582",
+      "review": "required"
+    },
+    {
+      "path": "product/sso/microsoft-entra-id.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "1b80038d9f1638a59a9ff185c7f1e79807cd3b92cb8a8424d720b6e3b74d6fba",
+      "review": "required"
+    },
+    {
+      "path": "product/sso/okta.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "720f4073ed5477ade40518a3a08a7815caf4017a7790ed852ddb969f4cff1d3e",
+      "review": "required"
+    },
+    {
+      "path": "product/sso/overview.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "81a9f5825de9e25211995f2311414e045397c10d882790cc5e752d69078be4fc",
+      "review": "required"
+    },
+    {
+      "path": "product/tasks/overview.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "4b5e7692013b15526e7ac4aaa71761b37a1305fc6815f86d42b26bcc8c892bea",
+      "review": "required"
+    },
+    {
+      "path": "product/third-party-management.mdx",
+      "kind": "page",
+      "source": "upstream",
+      "localSnapshot": true,
+      "sha256": "16be5006c0d468cd07cb7040c8163124403d1df79d39f3233c5f1ce1d7b6b399",
+      "review": "required"
+    }
+  ]
+}

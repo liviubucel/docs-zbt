@@ -1,0 +1,55 @@
+---
+title: Google Workspace SCIM Bridge
+description: Set up the ZebraByte Bridge to automatically provision, update, and deactivate
+  ZebraByte accounts from Google Workspace users via SCIM synchronization.
+slug: product/scim/google-workspace
+---
+
+> **Migration review — not a published ZebraByte feature reference.** Adapted from upstream documentation. Product availability, examples, endpoints, screenshots and operational claims must be verified against ZebraByte before publication.
+
+This guide walks you through setting up the ZebraByte Bridge to automatically synchronize users from Google Workspace into ZebraByte via SCIM.
+
+## Prerequisites
+
+- Google Workspace administrator access (to create OAuth credentials)
+- ZebraByte organization administrator access
+- A Google Cloud project with the Admin SDK API enabled
+
+## How It Works
+
+The Google Workspace Bridge connects to Google's Admin Directory API using OAuth2, retrieves your organization's user directory, and synchronizes it with ZebraByte through the SCIM endpoint. The Bridge runs on a regular schedule and handles:
+
+- **New users**: Creates ZebraByte accounts for users found in Google Workspace
+- **Updated users**: Syncs attribute changes (name, title, department, etc.)
+- **Removed users**: Deactivates ZebraByte accounts for users no longer in Google Workspace
+- **Excluded users**: Skips users you've explicitly excluded by email
+
+### Mapped Attributes
+
+| Google Workspace Field | SCIM Attribute              |
+| ---------------------- | --------------------------- |
+| Primary email          | `userName`, `emails`        |
+| Display name           | `displayName`               |
+| First name             | `name.givenName`            |
+| Last name              | `name.familyName`           |
+| Suspended status       | `active`                    |
+| Job title              | `title`                     |
+| Type of employee       | `userType`                  |
+| Department             | `enterprise:department`     |
+| Cost center            | `enterprise:costCenter`     |
+| Employee ID            | `enterprise:employeeNumber` |
+| Manager email          | `enterprise:manager`        |
+| Language               | `preferredLanguage`         |
+
+
+
+
+
+
+
+- [Google Workspace SSO](/product/sso/google-workspace) — Set up SAML SSO alongside SCIM provisioning
+
+
+
+
+- [SCIM Overview](/product/scim/overview) — Compare Native and Bridge synchronization modes

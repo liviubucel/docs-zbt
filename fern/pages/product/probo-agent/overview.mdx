@@ -1,0 +1,81 @@
+---
+title: ZebraByte Agent Overview
+description: Learn what ZebraByte Agent does, from enrolling devices and running as
+  an OS service to collecting posture checks and auto-updating from signed releases.
+slug: product/probo-agent/overview
+---
+
+> **Migration review — not a published ZebraByte feature reference.** Adapted from upstream documentation. Product availability, examples, endpoints, screenshots and operational claims must be verified against ZebraByte before publication.
+
+> **Historical source:** this page no longer appears in the current upstream tree. Determine whether to retain, replace or retire it.
+
+ZebraByte Agent (`probo-agent`) is a lightweight device posture agent. It runs as a managed OS service, enrolls a device against your ZebraByte organization, and periodically reports security posture checks over the [Device Agent API](/developers/api/agent/overview) (`/api/agent/v1`).
+
+## What it does
+
+- **Enrolls devices** with a one-shot enrollment token from the ZebraByte console
+- **Runs as an OS service** on macOS (`launchd`), Linux (`systemd`), FreeBSD (`rc.d`), and Windows (Service Control Manager)
+- **Collects posture checks** such as disk encryption, screen lock, firewall, time sync, OS version, auto-update, password policy, remote login, and malware protection
+- **Heartbeats and reports** posture results to ZebraByte on a server-configured interval
+- **Auto-updates** from signed GitHub Releases (`probo-agent/v*`), with Cosign/Sigstore verification before installing a new binary
+
+It is **not** an MDM. The ZebraByte server cannot push arbitrary checks, shell commands, or device control actions to the agent. See [Security](/product/probo-agent/security).
+
+## Supported platforms
+
+| Platform | Install options           | Enrollment                                                   |
+| -------- | ------------------------- | ------------------------------------------------------------ |
+| macOS    | Signed universal `.pkg`   | Browser / tray via `Probo Agent.app` and `probo://` deeplink |
+| Windows  | Signed `.msi`             | Tray-assisted browser enrollment from the ZebraByte console      |
+| Linux    | `install.sh`, CLI archive | CLI (`install.sh` or `probo-agent install`)                  |
+| FreeBSD  | `install.sh`, CLI archive | CLI (`install.sh` or `probo-agent install`)                  |
+
+See [Install](/product/probo-agent/install) to pick a platform, or go straight to [macOS](/product/probo-agent/macos), [Windows](/product/probo-agent/windows), [Linux](/product/probo-agent/linux), or [FreeBSD](/product/probo-agent/freebsd).
+
+## How enrollment works
+
+1. Create or open a device in the ZebraByte console and generate an enrollment token.
+2. Install the agent — on desktops, prefer the package installer then enroll from [us.probo.com/enroll](https://us.probo.com/enroll) or [eu.probo.com/enroll](https://eu.probo.com/enroll); on servers, pass the server URL and token on the command line.
+3. The agent exchanges the one-shot token for a device API key, configures heartbeat/posture intervals, and starts the OS service.
+4. Posture results appear on the device in the ZebraByte console.
+
+## Posture checks
+
+The agent evaluates this check set on each collection cycle:
+
+| Check key            | What it verifies                                        |
+| -------------------- | ------------------------------------------------------- |
+| `DISK_ENCRYPTION`    | Full-disk encryption is enabled                         |
+| `SCREEN_LOCK`        | Screen lock / idle lock is configured                   |
+| `FIREWALL_ENABLED`   | Host firewall is enabled                                |
+| `TIME_SYNC`          | System clock synchronization is active                  |
+| `OS_VERSION`         | Operating system meets the expected version policy      |
+| `AUTO_UPDATE`        | Automatic updates are enabled                           |
+| `PASSWORD_POLICY`    | Local password policy is present                        |
+| `REMOTE_LOGIN`       | Remote login exposure is assessed                       |
+| `MALWARE_PROTECTION` | Built-in malware protection is enabled where applicable |
+
+Use `probo-agent collect` to run the checks locally without pushing results.
+
+## Next steps
+
+
+
+
+
+- [Install](/product/probo-agent/install) — Choose the install and enrollment path for your OS
+
+
+
+
+- [Security](/product/probo-agent/security) — Push-only design, fixed checks, and why this is not an MDM
+
+
+
+
+- [Contributing](/developers/api/agent/contributing) — Contribute to the official agent; security review takes time
+
+
+
+
+- [Device Agent API](/developers/api/agent/overview) — Build a custom agent with the enrollment and posture protocol

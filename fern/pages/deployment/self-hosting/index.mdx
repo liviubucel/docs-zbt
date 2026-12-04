@@ -1,0 +1,32 @@
+---
+title: Self-hosting
+description: Compares Docker Compose and Kubernetes self-hosting architectures for
+  ZebraByte and lists operator responsibilities for security, backups, and upgrades.
+slug: deployment/self-hosting
+---
+
+> **Migration review — not a published ZebraByte feature reference.** Adapted from upstream documentation. Product availability, examples, endpoints, screenshots and operational claims must be verified against ZebraByte before publication.
+
+ZebraByte is distributed as a containerized application backed by PostgreSQL and S3-compatible object storage. A production deployment must provide durable data services, TLS, secrets, outbound email, backups, monitoring, and an upgrade process.
+
+ZebraByte requires **PostgreSQL 18** or newer. That minimum applies to the database bundled with Docker Compose and to any external database you connect, including managed services used with Kubernetes.
+
+## Deployment models
+
+- **Docker Compose** is intended for a single host and smaller installations. The production compose definition in the ZebraByte repository runs `probod` with PostgreSQL and SeaweedFS.
+- **Kubernetes** uses the ZebraByte Helm chart and is better suited to operators that already manage Kubernetes, ingress, secrets, and persistent services.
+
+The [Docker Compose](/deployment/self-hosting/docker-compose) and [Kubernetes](/deployment/self-hosting/kubernetes) pages contain installation procedures and can be consulted when you are ready to deploy.
+
+## Operator responsibilities
+
+A self-hosted operator is responsible for:
+
+- restricting access to the application, database, and object storage;
+- generating and rotating strong application and integration secrets;
+- backing up PostgreSQL and stored files as one consistent system;
+- monitoring health, capacity, logs, and certificate expiry;
+- testing upgrades and rollback procedures;
+- configuring email and identity services used by the organization.
+
+Review [configuration](/deployment/configuration/overview) and [infrastructure security](/deployment/infrastructure-security) before exposing a deployment to users.

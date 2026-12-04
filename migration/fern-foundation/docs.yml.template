@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=https://schema.buildwithfern.dev/docs-yml.json
+# Draft: replace the placeholder with the verified existing Fern instance.
+# Do not rename to docs.yml or publish before the review gates pass.
+instances:
+  - url: "__VERIFIED_FERN_INSTANCE_URL__"
+title: ZebraByte Documentation
+logo:
+  light: assets/zbt-light.svg
+  dark: assets/zbt-dark.svg
+  href: https://www.zebrabyte.ro/
+favicon: assets/favicon.svg
+colors:
+  accent-primary:
+    light: "#16A34A"
+    dark: "#07C983"
+navigation:
+  - section: Get started
+    contents:
+      - page: ZebraByte documentation
+        path: pages/index.mdx
+      - page: Product documentation
+        path: pages/product.mdx
+      - page: Developer documentation
+        path: pages/developers.mdx
+      - page: Deployment and operations
+        path: pages/deployment.mdx

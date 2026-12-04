@@ -1,0 +1,51 @@
+---
+title: Developers
+description: Choose the ZebraByte interface for your integration, authenticate safely,
+  and automate compliance records with GraphQL, the CLI, MCP, n8n, or webhooks.
+slug: developers
+---
+
+> **Migration review — not a published ZebraByte feature reference.** Adapted from upstream documentation. Product availability, examples, endpoints, screenshots and operational claims must be verified against ZebraByte before publication.
+
+Connect ZebraByte to the tools your team already uses. Query and update organization-scoped records, build workflows, or react to changes with the interface that fits your integration.
+
+
+
+
+- [Start with API fundamentals](/developers/api-overview) — Understand endpoints, authentication, organization identifiers, pagination, and errors.
+
+
+
+
+## Interfaces
+
+| I want to…                                                  | Use              | Start here                                                       |
+| ----------------------------------------------------------- | ---------------- | ---------------------------------------------------------------- |
+| Build an application integration                            | GraphQL          | [GraphQL API](/developers/graphql)                          |
+| Work from a terminal, script, or CI job                     | `prb` CLI        | [CLI overview](/developers/cli/overview)                    |
+| Give an AI assistant access to ZebraByte                        | MCP              | [MCP overview](/developers/api/mcp/overview)                |
+| Build a visual workflow                                     | n8n              | [n8n overview](/developers/api/n8n/overview)                |
+| Receive signed notifications about supported record changes | Webhooks         | [Webhooks overview](/developers/api/webhooks/overview)      |
+| Enroll devices and report endpoint security posture         | Device Agent API | [Device Agent API overview](/developers/api/agent/overview) |
+
+## Before your first request
+
+1. **Choose the organization.** Records are scoped to an organization; use the identifier required by the operation.
+2. **Choose authentication for your client.** Use a supported interactive OAuth flow or a scoped token as described in [API fundamentals](/developers/api-overview).
+3. **Start with a read.** Confirm access to the intended records before adding an operation that changes them.
+
+Keep credentials out of source code and logs. Request only the scopes your integration needs.
+
+## Interface parity
+
+GraphQL, MCP, the CLI, and n8n work with the same product resources, but they differ in transport, workflow, and available operations. Check the reference for the exact operation you need before choosing an interface:
+
+
+
+- [MCP tool reference](/developers/api/mcp/tools) — tool inputs, outputs, and behavior.
+- [n8n resource reference](/developers/api/n8n/resources) — the operations exposed by the ZebraByte node.
+- [CLI command reference](/developers/cli/commands) — command usage and implementation links.
+
+
+
+If you are learning the records rather than integrating them, start with [Core concepts](/product/getting-started/core-concepts).

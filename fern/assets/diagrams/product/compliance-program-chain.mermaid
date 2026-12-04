@@ -1,0 +1,6 @@
+flowchart TB
+  framework["Framework"] --> control["Control"]
+  control <-->|many-to-many| internalControl["Internal control"]
+  control --> soa["Statement of<br/>Applicability"]
+  internalControl --> task["Task"]
+  internalControl --> evidence["Evidence"]

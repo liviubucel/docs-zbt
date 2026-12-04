@@ -1,0 +1,68 @@
+---
+title: Okta SCIM
+description: Configure Native SCIM 2.0 provisioning from Okta so ZebraByte accounts
+  are created, updated, and deactivated automatically as assignments change.
+slug: product/scim/okta
+---
+
+> **Migration review — not a published ZebraByte feature reference.** Adapted from upstream documentation. Product availability, examples, endpoints, screenshots and operational claims must be verified against ZebraByte before publication.
+
+This guide walks you through setting up Native SCIM provisioning from Okta to automatically synchronize users into ZebraByte.
+
+## Prerequisites
+
+- Okta administrator access
+- ZebraByte organization administrator access
+- An Okta plan that supports SCIM provisioning (Okta Lifecycle Management)
+
+## How It Works
+
+In Native mode, Okta pushes user changes to ZebraByte's SCIM 2.0 endpoint in real time. When you assign users or groups to the ZebraByte application in Okta, it automatically:
+
+- **Creates** ZebraByte accounts for newly assigned users
+- **Updates** user attributes when they change in Okta
+- **Deactivates** ZebraByte accounts when users are unassigned or deactivated
+- **Deletes** ZebraByte accounts when users are permanently removed (if configured)
+
+### Mapped Attributes
+
+| Okta User Profile Field | SCIM Attribute                       | Notes            |
+| ----------------------- | ------------------------------------ | ---------------- |
+| userName                | `userName`                           | Required, unique |
+| displayName             | `displayName`                        |                  |
+| givenName               | `name.givenName`                     |                  |
+| familyName              | `name.familyName`                    |                  |
+| nickName                | `nickName`                           |                  |
+| active                  | `active`                             |                  |
+| email                   | `emails[type eq "work"].value`       | Multi-valued     |
+| primaryPhone            | `phoneNumbers[type eq "work"].value` | Multi-valued     |
+| title                   | `title`                              |                  |
+| userType                | `userType`                           |                  |
+| preferredLanguage       | `preferredLanguage`                  |                  |
+| locale                  | `locale`                             |                  |
+| timezone                | `timezone`                           |                  |
+| profileUrl              | `profileUrl`                         |                  |
+
+**Enterprise User Extension attributes:**
+
+| Okta User Profile Field | SCIM Attribute              |
+| ----------------------- | --------------------------- |
+| employeeNumber          | `enterprise:employeeNumber` |
+| organization            | `enterprise:organization`   |
+| department              | `enterprise:department`     |
+| division                | `enterprise:division`       |
+| costCenter              | `enterprise:costCenter`     |
+| manager                 | `enterprise:manager.value`  |
+
+
+
+
+
+
+
+- [Okta SSO](/product/sso/okta) — Set up SAML SSO alongside SCIM provisioning
+
+
+
+
+- [SCIM Overview](/product/scim/overview) — Compare Native and Bridge synchronization modes

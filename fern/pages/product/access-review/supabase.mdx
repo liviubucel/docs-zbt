@@ -1,0 +1,47 @@
+---
+title: Supabase
+description: Connect Supabase as an access review source using a personal access token
+  so ZebraByte can list the members of your Supabase organization.
+slug: product/access-review/supabase
+---
+
+> **Migration review — not a published ZebraByte feature reference.** Adapted from upstream documentation. Product availability, examples, endpoints, screenshots and operational claims must be verified against ZebraByte before publication.
+
+> Screenshot to replace with ZebraByte capture: The Generate token dialog in Supabase with Organization resource access selected (source: `/docs/access-review/supabase-create-api-key.webp`).
+
+
+
+
+
+
+1. In the [Supabase dashboard](https://supabase.com/dashboard/account/tokens), go to **Account Settings** > **Access Tokens** and click **Generate new token**.
+2. Enter a **Name** (e.g. `Probo Access Review`) and set **Expires in**. The dialog defaults to 7 days, so pick **90 days** or a **Custom** date that covers your review cycle.
+3. Under **Resource access**, select **Organization** instead of the default **Project**, then choose the organization ZebraByte should review in **Select organizations**.
+4. Under **Permissions**, open **Account and organization** and set **Organization Members** to **Read**. ZebraByte reads nothing else, so leave the other permissions at **None**.
+5. Click **Review access**, then **Create token**. Copy the token (`sbp_…`) and store it securely. Supabase shows it once and you cannot retrieve it afterwards.
+
+
+
+
+## Step 2: Connect in ZebraByte
+
+
+
+
+1. In ZebraByte, go to **Settings** > **Connectors** and click **Add more** to open the **Marketplace**.
+2. Find **Supabase** and open it.
+3. Enter a **Name** for the connection (e.g. `main`), paste the token into **API key**, enter your **Organization Slug**, and click **Connect**.
+4. Go to **Access Review** > **Sources**, click **Add sources**, tick **Supabase**, and click **Add**.
+
+
+
+
+When you click **Connect**, ZebraByte uses the token to request that organization's members from Supabase. If Supabase has no organization with that slug, or accepts the token but refuses to list that organization's members, ZebraByte shows a **Could not connect** error with the reason and does not save the connection. After you add the source, ZebraByte names it after your organization slug and pulls its members into your campaigns.
+
+## Troubleshooting
+
+- **Token rejected.** The connect form only accepts a key that starts with `sbp_`, so a project API key is refused before it reaches Supabase. An expired or deleted personal access token is not caught when you connect: the source then shows **Supabase credentials are invalid**. Confirm the token is still listed under **Account Settings** > **Access Tokens**.
+- **"This access token cannot read the members of this organization."** Shown in the **Could not connect** error when you click **Connect**. The token has the default **Project** resource access, is scoped to other organizations, or belongs to an account that is not a member of this organization. Generate a token with **Organization** resource access that includes the organization and **Organization Members** set to **Read**.
+- **"Supabase has no organization with this slug."** Open the organization in the Supabase dashboard and copy the **Organization Slug** from the URL: `supabase.com/dashboard/org/<organization-slug>`.
+- **Syncs worked and then stopped.** The token has expired, or the account that created it has left the organization. A token has only its owner's access, so it stops reading the organization once that person leaves. Generate a new token, then click **Update API key** (the key icon) on the Supabase connector in **Settings** > **Connectors**, paste the new token, and click **Save API key**. The connector keeps its name and its source, so existing campaigns keep fetching it.
+- **Using a legacy token.** A legacy token has full access to your account and shows a **LEGACY** badge on the **Access Tokens** page. Tokens created before Supabase introduced scoped tokens are legacy tokens, and so are tokens made with **Create legacy token**. A legacy token works, but it grants far more access than ZebraByte needs. Prefer a token scoped as described in Step 1.
