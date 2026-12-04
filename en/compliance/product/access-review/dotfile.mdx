@@ -1,0 +1,63 @@
+---
+title: Dotfile
+description: Connect Dotfile as an access review source using a workspace admin API
+  key so ZebraByte Compliance can list every member of your Dotfile workspace.
+---
+
+
+> **Documentation migration — early access.** This guide is adapted from the upstream Probo documentation. Feature availability depends on your ZebraByte service and version. Use [ZebraByte Compliance](https://app.zebrabyte.ro/) for your account; upstream example endpoints and service details are not ZebraByte service commitments.
+
+ZebraByte Compliance reads your Dotfile workspace's members through the Dotfile API so you can review who has access.
+
+<Warning>
+Use a workspace API key (`dotkey.…`) created by a workspace **admin**. A Dotfile API key is workspace wide and Dotfile documents no scopes or permissions on it, so any workspace API key can call the users endpoint. Dotfile hashes and encrypts the key, so copy it when you create it. You cannot recover a lost key and will have to generate a new one.
+</Warning>
+## Prerequisites
+
+- ZebraByte Compliance organization administrator access
+- The **admin** role in the Dotfile workspace (Dotfile requires you to be an admin of the workspace to generate API keys)
+
+## Collected Fields
+
+| ZebraByte Compliance field | Dotfile field                                            | Notes                                                         |
+| ----------- | -------------------------------------------------------- | ------------------------------------------------------------- |
+| Name        | `first_name` and `last_name`                             | Falls back to the email address                               |
+| Email       | `email`                                                  |                                                               |
+| Role        | `role`                                                   | `owner`, `admin`, `member`, or the name of a custom role      |
+| Admin       | `role`                                                   | Flagged as an administrator when `role` is `owner` or `admin` |
+| Status      | `suspended_at`                                           | Inactive once a suspension timestamp is set                   |
+| MFA         | Not supported |                                                               |
+| Last login  | Not supported |                                                               |
+| External ID | `id`                                                     | Stable identifier used to track the account across reviews    |
+| Created at  | `created_at`                                             | When the user was created in the workspace                    |
+
+ZebraByte Compliance requests suspended users as well as active ones, so a suspended member still appears in the campaign, marked inactive.
+
+## Step 1: Create an API Key
+
+
+
+
+1. In the [Dotfile console](https://app.dotfile.com), signed in as a workspace **admin**, go to **Workspace settings** > **API keys**.
+2. Create a new key and give it a name (e.g. `Probo Access Review`). Dotfile documents no scope or permission to set on a key.
+3. Copy the key (`dotkey.…`) and store it securely (password manager, secret manager). Dotfile hashes and encrypts it, so you cannot read it again.
+
+
+
+## Step 2: Connect in ZebraByte Compliance
+
+
+
+1. In ZebraByte Compliance, go to **Settings** > **Connectors** and click **Add more** to open the **Marketplace**.
+2. Find **Dotfile** and open it.
+3. Enter a **Name** for the connection (e.g. `main`), paste the key into **API key**, and click **Connect**.
+4. Go to **Access Review** > **Sources**, click **Add sources**, tick **Dotfile**, and click **Add**.
+
+
+
+The Dotfile users endpoint returns no workspace name, so ZebraByte Compliance names the source **Dotfile** and pulls the workspace's members into your campaigns.
+
+## Troubleshooting
+
+- **Key rejected.** Confirm a workspace admin generated the key and that it has not been replaced since. ZebraByte Compliance sends it in the `X-DOTFILE-API-KEY` header, so a key from a different workspace will not authenticate.
+- **No members appear.** An API key is workspace wide, so check that it belongs to the workspace you intend to review.

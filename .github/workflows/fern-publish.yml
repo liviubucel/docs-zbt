@@ -1,11 +1,5 @@
 name: Publish ZebraByte Fern documentation
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'fern/**'
-      - 'images/**'
-      - '.github/workflows/fern-publish.yml'
   workflow_dispatch:
 permissions:
   contents: read

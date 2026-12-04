@@ -1,0 +1,65 @@
+---
+title: Deploy ZebraByte Compliance
+description: Choose managed ZebraByte Compliance Cloud or self-hosting, compare operational
+  responsibilities, and find deployment, configuration, and security guides.
+---
+
+
+> **Upstream technical reference — not an active ZebraByte interface.** This adapted Probo reference describes upstream capabilities, commands and deployment examples. ZebraByte APIs are not currently available; self-hosting is an Enterprise option subject to agreement. Upstream endpoints, infrastructure, regions and security claims do not describe the ZebraByte managed service. Contact [ZebraByte](https://www.zebrabyte.ro/) for service availability.
+
+Use **ZebraByte Compliance Cloud** when you want a managed service. Choose **self-hosting** when your team needs to control the infrastructure and can operate it. Both run the same core product; your choice changes who owns availability, updates, backups, and connector configuration.
+
+If you already have access to an instance, go to [Get started](/en/compliance/product/getting-started/index). You do not need to deploy ZebraByte Compliance to use it.
+
+## ZebraByte Compliance Cloud or self-hosted?
+
+|                              | **ZebraByte Compliance Cloud**                                        | **Self-hosted**                                                        |
+| ---------------------------- | ------------------------------------------------------ | ---------------------------------------------------------------------- |
+| **Infrastructure**           | Hosted and operated by ZebraByte Compliance                           | Hosted and operated by your team                                       |
+| **Data location**            | EU or US region                                        | Any location supported by your infrastructure                          |
+| **Application updates**      | Released and applied by ZebraByte Compliance                          | Scheduled, tested, and applied by your team                            |
+| **Security patches**         | Monitored and deployed by ZebraByte Compliance                        | Monitored and deployed by your team                                    |
+| **Backups and recovery**     | Managed by ZebraByte Compliance                                       | Designed, monitored, and tested by your team                           |
+| **Monitoring and incidents** | Managed by ZebraByte Compliance                                       | Managed by your team                                                   |
+| **Availability and scaling** | Managed as part of the Cloud service                   | Determined by your architecture and operational practices              |
+| **OAuth connectors**         | Provider credentials are managed by ZebraByte Compliance              | You configure and maintain each provider's OAuth client and secret     |
+| **New OAuth connectors**     | Available without deployment-level OAuth configuration | Require deployment configuration before organizations can connect them |
+| **Deployment architecture**  | Managed regional platform                              | Docker Compose or Kubernetes                                           |
+
+Choose **ZebraByte Compliance Cloud** when you want ZebraByte Compliance to handle platform operations, updates, security patches, and connector infrastructure. Choose **self-hosting** when your organization needs direct control over hosting, data location, network boundaries, or infrastructure services—and has the capacity to operate them.
+
+For a more detailed comparison, see [Choose a deployment](/en/compliance/product/getting-started/choose-deployment).
+
+## Explore deployment options
+
+
+  - **[ZebraByte Compliance Cloud](/en/compliance/deployment/cloud)** — Review regions, managed operations, security, and shared responsibilities
+  - **[Self-hosting](/en/compliance/deployment/self-hosting/index)** — Understand operator responsibilities and supported deployment architectures
+
+
+### Configure and operate
+
+- [Configuration](/en/compliance/deployment/configuration/overview) — configure `probod` with YAML and `PROBOD_` environment variables.
+- [Infrastructure security](/en/compliance/deployment/infrastructure-security) — understand encryption, tenant isolation, backups, and security boundaries.
+- [Egress IP addresses](/en/compliance/deployment/ip-ranges) — allowlist the fixed outbound addresses for each Cloud region.
+
+## Understand the responsibility boundary
+
+With **ZebraByte Compliance Cloud**, ZebraByte Compliance operates the application, platform updates, backups, monitoring, and the underlying infrastructure. Your organization manages its users, access settings, integrations, and compliance data.
+
+With a **self-hosted deployment**, your team also owns:
+
+- availability and capacity planning;
+- application and infrastructure upgrades;
+- PostgreSQL and object-storage backups;
+- TLS, secrets, and network access;
+- monitoring, logging, and incident response.
+
+Review these responsibilities before exposing a self-hosted deployment to production users.
+
+## Next steps
+
+- For a local evaluation, follow the [self-hosted quickstart](/en/compliance/product/getting-started/quickstart).
+- For a single-host installation, use the [Docker Compose guide](/en/compliance/deployment/self-hosting/docker-compose).
+- For an orchestrated production environment, use the [Kubernetes guide](/en/compliance/deployment/self-hosting/kubernetes).
+- To discuss ZebraByte Compliance Cloud onboarding and region selection, [contact ZebraByte Compliance](https://www.zebrabyte.ro/).

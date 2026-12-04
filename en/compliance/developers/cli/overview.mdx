@@ -1,0 +1,113 @@
+---
+title: ZebraByte Compliance CLI
+description: Install the prb CLI, sign in with OAuth device authorization, and run
+  ZebraByte Compliance commands from a terminal, shell script, or CI pipeline.
+---
+
+
+> **Upstream technical reference — not an active ZebraByte interface.** This adapted Probo reference describes upstream capabilities, commands and deployment examples. ZebraByte APIs are not currently available; self-hosting is an Enterprise option subject to agreement. Upstream endpoints, infrastructure, regions and security claims do not describe the ZebraByte managed service. Contact [ZebraByte](https://www.zebrabyte.ro/) for service availability.
+
+The ZebraByte Compliance CLI, `prb`, lets you work with ZebraByte Compliance from a terminal, shell script, or
+CI job. It covers organizations, frameworks, controls, risks, audits,
+documents, access reviews, privacy records, webhooks, devices, and
+administration.
+
+## Installation
+
+
+  
+### Homebrew
+
+
+```bash
+brew install getprobo/tap/prb
+```
+
+  
+  
+### Go
+
+
+```bash
+go install github.com/getprobo/probo/cmd/prb@latest
+```
+
+  
+
+
+Verify the installation:
+
+```bash
+prb version
+```
+
+## Sign in and run a command
+
+
+
+1. **Sign in**
+
+   ```bash
+   prb auth login
+   ```
+
+   Choose ZebraByte Compliance EU, ZebraByte Compliance US, or a self-hosted deployment. The CLI starts an
+   OAuth device authorization flow and can save a default organization.
+
+2. **Check the active host**
+
+   ```bash
+   prb auth status
+   ```
+
+3. **List a resource**
+
+   ```bash
+   prb framework list
+   ```
+
+
+
+Run `prb <command> --help` to inspect flags and examples for your installed
+version.
+
+## Global flags
+
+| Flag               | Environment equivalents                                                            | Effect                      |
+| ------------------ | ---------------------------------------------------------------------------------- | --------------------------- |
+| `--no-interactive` | `PROBO_NO_INTERACTIVE=1`, `CI=true`, `DEBIAN_FRONTEND=noninteractive`, `TERM=dumb` | Disable interactive prompts |
+| `--no-color`       | `NO_COLOR`, `TERM=dumb`                                                            | Disable ANSI color output   |
+
+The CLI also becomes non-interactive when standard input or output is not a
+terminal. Commands that require confirmation then need their explicit
+confirmation flag, such as `--yes`.
+
+## Use the CLI in automation
+
+Use the flags exposed by the specific command. Common patterns include:
+
+- `--json` or `--output json` for machine-readable output on commands that
+  support it.
+- `--org <organization-id>` to override the default organization.
+- `--limit`, `--order-by`, and `--order-direction` on list commands that expose
+  pagination and sorting.
+- `--no-interactive --no-color` for deterministic CI output.
+
+For temporary credentials, set `PROBO_HOST` and `PROBO_TOKEN`. Avoid printing
+the token, passing it as a command-line argument, or writing it into a
+repository. See [Configuration](/en/compliance/developers/cli/configuration) for
+precedence and behavior.
+
+<Warning>
+CLI commands can create, publish, archive, and delete ZebraByte Compliance records. Use a
+purpose-specific identity for automation, test write scripts against
+non-production data, and require an explicit condition before destructive
+steps.
+</Warning>
+## Explore the CLI
+
+
+  - **[Authentication](/en/compliance/developers/cli/authentication)** — Sign in, switch deployments, and manage stored credentials
+  - **[Configuration](/en/compliance/developers/cli/configuration)** — Configure tools, timeouts, prompts, hosts, and environment overrides
+  - **[Autocomplete](/en/compliance/developers/cli/autocomplete)** — Complete prb commands and flags in your shell
+  - **[Command reference](/en/compliance/developers/cli/commands/index)** — Browse every command generated from the current CLI source

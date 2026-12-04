@@ -1,0 +1,43 @@
+---
+title: Privacy management
+description: Learn how ZebraByte Compliance tracks data records, processing activities,
+  DPIAs, transfer impact assessments, and data subject rights requests for privacy
+  programs.
+---
+
+
+> **Documentation migration — early access.** This guide is adapted from the upstream Probo documentation. Feature availability depends on your ZebraByte service and version. Use [ZebraByte Compliance](https://app.zebrabyte.ro/) for your account; upstream example endpoints and service details are not ZebraByte service commitments.
+
+ZebraByte Compliance keeps privacy records connected to the same controls, internal controls, risks, vendors, and evidence used by the wider compliance program.
+
+## Data and processing activities
+
+A data record describes information handled by the organization, including its sensitivity and business impact. A processing activity explains why and how data is processed, the parties involved, and the safeguards that apply.
+
+Publish processing activities only after the purpose, scope, legal context, recipients, and retention assumptions have been reviewed. Update the record when the actual processing changes.
+
+## Impact assessments
+
+- A **Data Protection Impact Assessment (DPIA)** evaluates processing that may create a high risk to individuals.
+- A **Transfer Impact Assessment (TIA)** evaluates an international transfer and the legal and practical safeguards around it.
+
+These assessments are first-class records rather than attachments. Link them to the relevant processing, data, vendors, risks, and internal controls so reviewers can follow the decision.
+
+## Rights requests
+
+Rights requests track requests such as access or erasure through their operational lifecycle. Limit access to the people who need to process the request, avoid placing unnecessary personal data in free-text fields, and use tasks to coordinate work with accountable owners.
+
+To let visitors submit a request from your public site, see [Rights requests in the Compliance Portal](/en/compliance/product/compliance-portal/rights-requests).
+
+ZebraByte Compliance organizes privacy work; it does not determine which law applies or replace legal advice.
+
+## Automation
+
+
+  - **[CLI processing activity](/en/compliance/developers/cli/commands/processing-activity)** — Manage processing activities from the command line
+  - **[CLI DPIA](/en/compliance/developers/cli/commands/dpia)** — Work with data protection impact assessments
+  - **[CLI TIA](/en/compliance/developers/cli/commands/tia)** — Work with transfer impact assessments
+  - **[CLI rights request](/en/compliance/developers/cli/commands/rights-request)** — Track data subject rights requests
+  - **[MCP privacy](/en/compliance/developers/api/mcp/tools/catalog/privacy)** — Operate privacy records from supported AI tools
+  - **[n8n Processing Activity](/en/compliance/developers/api/n8n/resources/processing-activity)** — Automate processing-activity workflows in n8n
+  - **[n8n Rights Request](/en/compliance/developers/api/n8n/resources/rights-request)** — Automate rights-request workflows in n8n
