@@ -1,48 +1,53 @@
 ---
 title: "ZebraByte Documentation"
-description: "Product guides, resources and assistance for ZebraByte services."
-mode: wide
+description: "Official product guides for ZebraByte compliance, cybersecurity, managed hosting and platform integrations."
+mode: custom
 hideFooterPagination: true
+keywords: ["ZebraByte", "documentation", "compliance", "cybersecurity", "hosting"]
 ---
 
-<Frame>
-  <img src="/images/docs-hero.svg" alt="ZebraByte — Compliance, Cybersecurity and Hosting" />
-</Frame>
-
-## Explore products
-
-<Columns cols={3}>
-  <Card title="Compliance" icon="shield-check" href="/en/compliance/index" arrow>
-    Manage risks, controls, evidence and audits in one platform.
-  </Card>
-  <Card title="Cybersecurity" icon="lock-keyhole" href="/en/cybersecurity" arrow>
-    Security assessments, vulnerabilities and incident response.
-  </Card>
-  <Card title="Hosting" icon="server" href="/en/hosting" arrow>
-    Manage web services, migrations and recovery.
-  </Card>
-</Columns>
-
-## Get started
-
-<Columns cols={2}>
-  <Card title="Compliance product overview" icon="book-open" href="/en/compliance/product/getting-started/product-overview" horizontal>
-    Explore the platform's capabilities.
-  </Card>
-  <Card title="Product guides" icon="library" href="/en/compliance/product/index" horizontal>
-    Browse the detailed upstream-derived reference.
-  </Card>
-  <Card title="Account and access" icon="user-round" href="/en/account-support" horizontal>
-    Access your services and secure your account.
-  </Card>
-  <Card title="Technical support" icon="headphones" href="https://help.zebrabyte.ro/" horizontal>
-    Contact the ZebraByte support team.
-  </Card>
-</Columns>
-
-## Resources
-
-<Columns cols={2}>
-  <Card title="Service status" icon="activity" href="https://zbtstatus.com/">Availability and incidents.</Card>
-  <Card title="Updates" icon="history" href="/en/releases">Product release information.</Card>
-</Columns>
+<div className="zbt-docs-home">
+  <section className="zbt-docs-hero">
+    <div>
+      <span className="zbt-docs-eyebrow"><span className="zbt-docs-dot" /> Documentation centre</span>
+      <h1>ZebraByte<br />Documentation</h1>
+      <p>Explore ZebraByte products. Find guides, technical documentation and resources to manage your services with confidence.</p>
+      <div className="zbt-docs-actions">
+        <a className="zbt-docs-primary" href="/en/compliance">Explore Compliance <span aria-hidden="true">↗</span></a>
+        <a className="zbt-docs-secondary" href="/en/account-support">Access and support</a>
+      </div>
+    </div>
+    <div className="zbt-docs-map" aria-label="ZebraByte products">
+      <div className="zbt-docs-map-top"><span>ZEBRABYTE</span><span>QUICK ACCESS</span></div>
+      <a href="/en/compliance/product/getting-started/product-overview"><span className="zbt-docs-map-number">01</span><span><strong>Platform overview</strong><small>Get started with Compliance</small></span><span aria-hidden="true">↗</span></a>
+      <a href="/en/developers"><span className="zbt-docs-map-number">02</span><span><strong>API and integrations</strong><small>Developer reference</small></span><span aria-hidden="true">↗</span></a>
+      <a href="/en/account-support"><span className="zbt-docs-map-number">03</span><span><strong>Account and support</strong><small>Access your services</small></span><span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+  <section className="zbt-docs-section">
+    <div className="zbt-docs-section-head"><span>01 / PRODUCTS</span><h2>Service documentation</h2></div>
+    <Columns cols={3}>
+      <Card title="Managed Compliance" icon="shield-check" href="/en/compliance" cta="Product guides">Manage risks, controls, evidence and audits.</Card>
+      <Card title="Managed Cybersecurity" icon="lock-keyhole" href="/en/cybersecurity" cta="Read the docs">Security assessments, vulnerabilities and incident response.</Card>
+      <Card title="Managed Hosting" icon="server" href="/en/hosting" cta="Read the docs">Web services, migrations and recovery.</Card>
+    </Columns>
+  </section>
+  <section className="zbt-docs-section">
+    <div className="zbt-docs-section-head"><span>02 / PLATFORM</span><h2>Build and integrate</h2></div>
+    <Columns cols={2}>
+      <Card title="API reference" icon="code-2" href="/en/developers">Original technical reference for the upstream Probo platform, adapted for ZebraByte.</Card>
+      <Card title="Compliance guides" icon="book-open" href="/en/compliance/product">Explore the detailed product reference.</Card>
+      <Card title="Connect your tools" icon="plug" href="/en/compliance/product/access-review/overview">Explore integrations described in the platform documentation.</Card>
+      <Card title="Enterprise" icon="building-2" href="/en/enterprise">Deployment and self-hosting options, subject to commercial agreement.</Card>
+    </Columns>
+  </section>
+  <section className="zbt-docs-section">
+    <div className="zbt-docs-section-head"><span>03 / RESOURCES</span><h2>Here to help</h2></div>
+    <Columns cols={3}>
+      <Card title="Technical support" icon="headphones" href="https://help.zebrabyte.ro/">Request assistance.</Card>
+      <Card title="Service status" icon="activity" href="https://zbtstatus.com/">Availability and incidents.</Card>
+      <Card title="Updates" icon="history" href="/en/releases">Product release information.</Card>
+    </Columns>
+  </section>
+  <div className="zbt-docs-footer"><span>© ZebraByte Limited</span><a href="/en/legal-notices">Legal notices</a><a href="https://www.zebrabyte.ro/en">Official website</a></div>
+</div>

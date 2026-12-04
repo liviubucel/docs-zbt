@@ -1,0 +1,37 @@
+---
+title: Fundamente API
+description: Referință Probo pentru endpoint-uri, autentificare OAuth, acces la nivel de organizație, paginare și erori.
+---
+
+<Note>Referință tehnică upstream Probo. Disponibilitatea interfețelor pe serviciul ZebraByte trebuie confirmată separat.</Note>
+
+Interfețele publice Probo operează asupra acelorași înregistrări, delimitate la nivel de organizație. Consola web utilizează GraphQL, MCP expune instrumente specializate, `prb` furnizează comenzi de terminal, n8n grupează operațiunile comune pentru fluxuri vizuale, iar API-ul Device Agent acceptă înrolarea și rapoartele privind postura de securitate a dispozitivelor.
+
+## Endpoint-uri
+
+Pentru o instanță Probo, de exemplu `https://probo.example.com`, rutele API sunt disponibile sub `/api`:
+
+- GraphQL pentru consolă: `/api/console/v1/graphql`
+- MCP: `/api/mcp/v1`
+- Banner cookies: `/api/cookie-banner/v1`
+- [Device Agent](/en/compliance/developers/api/agent/overview): `/api/agent/v1`
+
+Anumite servicii, inclusiv descoperirea OAuth, utilizează rute `/.well-known` pe aceeași origine.
+
+## Autentificare
+
+Creează un token de acces cu permisiuni delimitate din meniul contului, la **OAuth tokens**, pentru clienții care utilizează autentificarea statică Bearer. Selectează doar permisiunile necesare pentru resurse, stochează tokenul într-un manager de secrete și rotește-l dacă suspectezi divulgarea.
+
+Clienții interactivi pot utiliza fluxurile OAuth de autorizare acceptate. Sesiunile SSO și tokenurile SCIM au scopuri diferite și nu trebuie utilizate în locul unui token OAuth.
+
+## Organizații și identificatori
+
+Majoritatea înregistrărilor aparțin unei organizații. Furnizează identificatorul organizației cerut de operațiune și nu presupune că un utilizator autentificat are acces la toate organizațiile. Probo utilizează identificatori unici global care codifică tipul entității; clienții trebuie totuși să îi trateze ca șiruri opace.
+
+## Paginare
+
+Operațiunile de listare utilizează frecvent paginarea pe bază de cursor. Solicită o pagină cu dimensiune limitată, procesează elementele acesteia și continuă cu cursorul final returnat atât timp cât mai există o pagină. Nu deriva cursoarele și nu te baza pe ordinea din baza de date.
+
+## Erori
+
+API-urile publice disting între lipsa autentificării, accesul interzis, resursa negăsită, datele invalide și conflicte. Erorile neașteptate returnează o eroare internă generică; detaliile de implementare nu sunt expuse intenționat. Înregistrează contextul solicitării pe client, fără a înregistra credențiale sau conținut sensibil.

@@ -1,20 +1,20 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "maple",
-  "name": "ZebraByte Documentation",
-  "description": "Product documentation for ZebraByte Compliance, Cybersecurity and Hosting.",
+  "theme": "mint",
+  "name": "ZebraByte",
+  "description": "Documentație oficială ZebraByte: Compliance, Cybersecurity și Hosting. Ghiduri de produs și referințe tehnice.",
   "colors": {
-    "primary": "#000000",
-    "light": "#C4C4C4",
-    "dark": "#000100"
+    "primary": "#141e12",
+    "light": "#eceeec",
+    "dark": "#3b755b"
   },
   "logo": {
-    "light": "/images/zbt-negru.svg",
-    "dark": "/images/zbt-alb.svg"
+    "light": "/images/zbt-logo-full.svg",
+    "dark": "/images/zbt-logo-white.svg"
   },
   "favicon": "/images/iconZebraByte.png",
   "fonts": {
-    "family": "Inter"
+    "family": "Geist"
   },
   "icons": {
     "library": "lucide"
@@ -25,8 +25,8 @@
   },
   "background": {
     "color": {
-      "light": "#FFFFFF",
-      "dark": "#101114"
+      "light": "#fffffb",
+      "dark": "#151715"
     }
   },
   "navigation": {
@@ -40,11 +40,11 @@
               {
                 "group": "Începe aici",
                 "pages": [
-                  "ro/index",
-                  "ro/account-support"
+                  "ro/index"
                 ]
               }
-            ]
+            ],
+            "icon": "house"
           },
           {
             "tab": "Compliance",
@@ -68,7 +68,8 @@
                   }
                 ]
               }
-            ]
+            ],
+            "icon": "shield-check"
           },
           {
             "tab": "Cybersecurity",
@@ -79,7 +80,8 @@
                   "ro/cybersecurity"
                 ]
               }
-            ]
+            ],
+            "icon": "lock-keyhole"
           },
           {
             "tab": "Hosting",
@@ -90,6 +92,20 @@
                   "ro/hosting"
                 ]
               }
+            ],
+            "icon": "server"
+          },
+          {
+            "tab": "API & integrări",
+            "icon": "code-2",
+            "groups": [
+              {
+                "group": "Referință API",
+                "pages": [
+                  "ro/developers",
+                  "ro/compliance/developers/api-overview"
+                ]
+              }
             ]
           },
           {
@@ -98,15 +114,73 @@
               {
                 "group": "Informații",
                 "pages": [
-                  "ro/developers",
+                  "ro/account-support",
                   "ro/enterprise",
                   "ro/releases",
                   "ro/legal-notices"
                 ]
               }
-            ]
+            ],
+            "icon": "book-open"
           }
-        ]
+        ],
+        "default": true,
+        "navbar": {
+          "links": [
+            {
+              "label": "Website",
+              "href": "https://www.zebrabyte.ro/"
+            },
+            {
+              "label": "Suport",
+              "href": "https://help.zebrabyte.ro/"
+            }
+          ],
+          "primary": {
+            "type": "button",
+            "label": "Portal clienți",
+            "href": "https://portal.zebrabyte.ro/"
+          }
+        },
+        "footer": {
+          "links": [
+            {
+              "header": "ZebraByte",
+              "items": [
+                {
+                  "label": "Website",
+                  "href": "https://www.zebrabyte.ro/"
+                },
+                {
+                  "label": "Compliance",
+                  "href": "https://app.zebrabyte.ro/"
+                }
+              ]
+            },
+            {
+              "header": "Suport",
+              "items": [
+                {
+                  "label": "Centru de suport",
+                  "href": "https://help.zebrabyte.ro/"
+                },
+                {
+                  "label": "Starea serviciilor",
+                  "href": "https://zbtstatus.com/"
+                }
+              ]
+            },
+            {
+              "header": "Legal",
+              "items": [
+                {
+                  "label": "Notificări legale",
+                  "href": "/ro/legal-notices"
+                }
+              ]
+            }
+          ]
+        }
       },
       {
         "language": "en",
@@ -117,11 +191,11 @@
               {
                 "group": "Start here",
                 "pages": [
-                  "en/index",
-                  "en/account-support"
+                  "en/index"
                 ]
               }
-            ]
+            ],
+            "icon": "house"
           },
           {
             "tab": "Compliance",
@@ -314,7 +388,8 @@
                   }
                 ]
               }
-            ]
+            ],
+            "icon": "shield-check"
           },
           {
             "tab": "Cybersecurity",
@@ -325,7 +400,8 @@
                   "en/cybersecurity"
                 ]
               }
-            ]
+            ],
+            "icon": "lock-keyhole"
           },
           {
             "tab": "Hosting",
@@ -336,23 +412,21 @@
                   "en/hosting"
                 ]
               }
-            ]
+            ],
+            "icon": "server"
           },
           {
-            "tab": "Resources",
+            "tab": "API & integrations",
+            "icon": "code-2",
             "groups": [
               {
-                "group": "Information",
+                "group": "API reference",
                 "pages": [
-                  "en/developers",
-                  "en/enterprise",
-                  "en/releases",
-                  "en/legal-notices"
+                  "en/developers"
                 ]
               },
               {
-                "group": "Developer reference (upstream)",
-                "expanded": false,
+                "group": "Probo · technical reference",
                 "pages": [
                   "en/compliance/developers/index",
                   "en/compliance/developers/api-overview",
@@ -570,6 +644,20 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "tab": "Resources",
+            "groups": [
+              {
+                "group": "Information",
+                "pages": [
+                  "en/account-support",
+                  "en/enterprise",
+                  "en/releases",
+                  "en/legal-notices"
+                ]
               },
               {
                 "group": "Deployment reference (upstream)",
@@ -601,9 +689,67 @@
                   }
                 ]
               }
-            ]
+            ],
+            "icon": "book-open"
           }
-        ]
+        ],
+        "default": false,
+        "navbar": {
+          "links": [
+            {
+              "label": "Website",
+              "href": "https://www.zebrabyte.ro/en"
+            },
+            {
+              "label": "Support",
+              "href": "https://help.zebrabyte.ro/"
+            }
+          ],
+          "primary": {
+            "type": "button",
+            "label": "Customer portal",
+            "href": "https://portal.zebrabyte.ro/"
+          }
+        },
+        "footer": {
+          "links": [
+            {
+              "header": "ZebraByte",
+              "items": [
+                {
+                  "label": "Website",
+                  "href": "https://www.zebrabyte.ro/en"
+                },
+                {
+                  "label": "Compliance",
+                  "href": "https://app.zebrabyte.ro/"
+                }
+              ]
+            },
+            {
+              "header": "Support",
+              "items": [
+                {
+                  "label": "Help centre",
+                  "href": "https://help.zebrabyte.ro/"
+                },
+                {
+                  "label": "Service status",
+                  "href": "https://zbtstatus.com/"
+                }
+              ]
+            },
+            {
+              "header": "Legal",
+              "items": [
+                {
+                  "label": "Legal notices",
+                  "href": "/en/legal-notices"
+                }
+              ]
+            }
+          ]
+        }
       }
     ]
   },
@@ -688,6 +834,33 @@
     }
   },
   "styling": {
+    "eyebrows": "breadcrumbs",
     "codeblocks": "system"
+  },
+  "seo": {
+    "indexing": "navigable",
+    "organization": {
+      "id": "https://www.zebrabyte.ro/#organization",
+      "name": "ZebraByte",
+      "legalName": "ZEBRABYTE LIMITED",
+      "url": "https://www.zebrabyte.ro/"
+    },
+    "paths": [
+      {
+        "path": "ro",
+        "metatags": {
+          "og:locale": "ro_RO"
+        }
+      },
+      {
+        "path": "en",
+        "metatags": {
+          "og:locale": "en_GB"
+        }
+      }
+    ]
+  },
+  "metadata": {
+    "timestamp": true
   }
 }

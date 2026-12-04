@@ -1,19 +1,22 @@
 ---
 title: API and integrations
-description: Access requirements and responsible integration practices.
+description: Technical reference for the upstream Probo platform — GraphQL, MCP, CLI, n8n, webhooks and Device Agent.
+icon: code-2
 ---
 
-## Before integrating
+Explore the technical interfaces of the platform behind ZebraByte Compliance. The reference is derived from the original Probo documentation, preserving technical examples.
 
-Confirm with ZebraByte whether API access is available for your service and organisation. Use only the API reference approved for that version. Do not infer endpoints from the application interface.
+<Note>This reference describes upstream Probo interfaces. Availability on the ZebraByte managed service must be confirmed separately before integration. Examples are not validated ZebraByte endpoints.</Note>
 
-## Security
+## Choose an interface
 
-- Use least-privilege permissions and separate credentials for each integration.
-- Keep secrets in a secrets manager, not in source code, documentation or public collections.
-- Verify organisation authorisation, validate responses and respect communicated limits.
-- Test in an approved environment with synthetic data before using real data.
-
-## API reference
-
-Examples, schemas and endpoints will be documented only from approved API specifications. For access or clarification, contact [ZebraByte](https://www.zebrabyte.ro/).
+<Columns cols={2}>
+  <Card title="API fundamentals" icon="book-open" href="/en/compliance/developers/api-overview">Endpoints, authentication, organization scope, pagination and errors.</Card>
+  <Card title="GraphQL API" icon="code-2" href="/en/compliance/developers/graphql">Query and mutate records.</Card>
+  <Card title="MCP" icon="plug" href="/en/compliance/developers/api/mcp/overview">Tools for AI assistants and agents.</Card>
+  <Card title="CLI" icon="terminal" href="/en/compliance/developers/cli/overview">Terminal commands and automation.</Card>
+  <Card title="n8n" icon="workflow" href="/en/compliance/developers/api/n8n/overview">Automate visual workflows.</Card>
+  <Card title="Webhooks" icon="webhook" href="/en/compliance/developers/api/webhooks/overview">Receive signed notifications about record changes.</Card>
+  <Card title="Device Agent" icon="laptop" href="/en/compliance/developers/api/agent/overview">Enroll devices and report endpoint security posture.</Card>
+  <Card title="Full reference" icon="library" href="/en/compliance/developers">Browse the complete upstream technical documentation.</Card>
+</Columns>
