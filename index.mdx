@@ -8,46 +8,36 @@ keywords: ["ZebraByte", "documentație", "conformitate", "securitate cibernetic�
 
 <div className="zbt-docs-home">
   <section className="zbt-docs-hero">
-    <div>
-      <span className="zbt-docs-eyebrow"><span className="zbt-docs-dot" /> Centrul de documentație</span>
-      <h1>Documentația<br />ZebraByte</h1>
-      <p>Explorează produsele ZebraByte. Găsește ghiduri, documentație tehnică și resurse pentru a administra serviciile tale cu încredere.</p>
-      <div className="zbt-docs-actions">
-        <a className="zbt-docs-primary" href="/ro/compliance">Explorează Compliance <span aria-hidden="true">↗</span></a>
-        <a className="zbt-docs-secondary" href="/ro/account-support">Acces și asistență</a>
-      </div>
-    </div>
-    <div className="zbt-docs-map" aria-label="Produsele ZebraByte">
-      <div className="zbt-docs-map-top"><span>ZEBRABYTE</span><span>ACCES RAPID</span></div>
-      <a href="/ro/compliance/product/getting-started/product-overview"><span className="zbt-docs-map-number">01</span><span><strong>Prezentarea platformei</strong><small>Primii pași cu Compliance</small></span><span aria-hidden="true">↗</span></a>
-      <a href="/ro/developers"><span className="zbt-docs-map-number">02</span><span><strong>API și integrări</strong><small>Referințe pentru dezvoltatori</small></span><span aria-hidden="true">↗</span></a>
-      <a href="/ro/account-support"><span className="zbt-docs-map-number">03</span><span><strong>Cont și asistență</strong><small>Acces la serviciile tale</small></span><span aria-hidden="true">↗</span></a>
+    <h1>Documentație ZebraByte</h1>
+    <p>Ghiduri de utilizare, configurare și integrare.</p>
+    <div className="zbt-docs-actions">
+      <a className="zbt-docs-primary" href="/ro/compliance/product/getting-started/product-overview">Primii pași cu Compliance <span aria-hidden="true">→</span></a>
+      <a className="zbt-docs-secondary" href="/ro/developers">Referință API <span aria-hidden="true">→</span></a>
     </div>
   </section>
   <section className="zbt-docs-section">
-    <div className="zbt-docs-section-head"><span>01 / PRODUSE</span><h2>Documentația serviciilor</h2></div>
+    <h2>Produse și servicii</h2>
     <Columns cols={3}>
-      <Card title="Managed Compliance" icon="shield-check" href="/ro/compliance" cta="Ghiduri de produs">Gestionează riscurile, controalele, dovezile și auditurile.</Card>
-      <Card title="Managed Cybersecurity" icon="lock-keyhole" href="/ro/cybersecurity" cta="Vezi documentația">Evaluarea securității, vulnerabilități și răspuns la incidente.</Card>
-      <Card title="Managed Hosting" icon="server" href="/ro/hosting" cta="Vezi documentația">Administrarea serviciilor web, migrări și recuperare.</Card>
+      <Card title="Compliance" icon="shield-check" href="/ro/compliance">Cadre de conformitate, controale, riscuri, dovezi și audituri.</Card>
+      <Card title="Cybersecurity" icon="lock-keyhole" href="/ro/cybersecurity">Evaluări de securitate, vulnerabilități și incidente.</Card>
+      <Card title="Hosting" icon="server" href="/ro/hosting">Administrare, migrare, backup și recuperare.</Card>
     </Columns>
   </section>
   <section className="zbt-docs-section">
-    <div className="zbt-docs-section-head"><span>02 / PLATFORMĂ</span><h2>Construiește și integrează</h2></div>
-    <Columns cols={2}>
-      <Card title="Referință API" icon="code-2" href="/ro/developers">Documentația tehnică originală a platformei Probo, adaptată pentru ZebraByte.</Card>
-      <Card title="Ghiduri Compliance" icon="book-open" href="/en/compliance/product">Referința extinsă în engleză; traducerea în română este în curs.</Card>
-      <Card title="Conectarea instrumentelor" icon="plug" href="/en/compliance/product/access-review/overview">Explorează integrările descrise în documentația platformei.</Card>
-      <Card title="Enterprise" icon="building-2" href="/ro/enterprise">Opțiuni de implementare și găzduire proprie, în funcție de acordul comercial.</Card>
-    </Columns>
+    <h2>Ghiduri Compliance</h2>
+    <div className="zbt-guide-grid">
+      <div><h3>Configurare</h3><a href="/ro/compliance/product/getting-started/product-overview">Prezentarea platformei</a><a href="/en/compliance/product/getting-started/first-organization-and-framework">Organizații și cadre de conformitate <small>EN</small></a><a href="/en/compliance/product/getting-started/core-concepts">Concepte de bază <small>EN</small></a></div>
+      <div><h3>Conformitate</h3><a href="/en/compliance/product/compliance-program">Controale și dovezi <small>EN</small></a><a href="/en/compliance/product/risk-management">Gestionarea riscurilor <small>EN</small></a><a href="/en/compliance/product/audits-and-findings">Audituri și constatări <small>EN</small></a></div>
+      <div><h3>Integrări</h3><a href="/ro/compliance/developers/api-overview">Fundamente API</a><a href="/en/compliance/developers/graphql">GraphQL <small>EN</small></a><a href="/en/compliance/developers/api/mcp/overview">MCP <small>EN</small></a></div>
+    </div>
+    <a className="zbt-docs-more" href="/en/compliance/product">Toate ghidurile Compliance →</a>
   </section>
   <section className="zbt-docs-section">
-    <div className="zbt-docs-section-head"><span>03 / RESURSE</span><h2>Suntem aici să te ajutăm</h2></div>
+    <h2>Resurse</h2>
     <Columns cols={3}>
-      <Card title="Suport tehnic" icon="headphones" href="https://help.zebrabyte.ro/">Solicită asistență.</Card>
+      <Card title="Cont și acces" icon="user-round" href="/ro/account-support">Acces la serviciile contractate.</Card>
+      <Card title="Suport tehnic" icon="headphones" href="https://help.zebrabyte.ro/">Centru de asistență.</Card>
       <Card title="Starea serviciilor" icon="activity" href="https://zbtstatus.com/">Disponibilitate și incidente.</Card>
-      <Card title="Actualizări" icon="history" href="/ro/releases">Informații despre versiuni.</Card>
     </Columns>
   </section>
-  <div className="zbt-docs-footer"><span>© ZebraByte Limited</span><a href="/ro/legal-notices">Notificări legale</a><a href="https://www.zebrabyte.ro/">Website oficial</a></div>
 </div>

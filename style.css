@@ -1,58 +1,28 @@
-/* ZebraByte website tokens: src/styles/theme.css and src/styles/global.css. */
-:root {
-  --sidebar-width: 18rem;
-  --content-width: 800px;
-  --zbt-ink: #141e12;
-  --zbt-muted: #6b716a;
-  --zbt-paper: #fffffb;
-  --zbt-surface: #fff;
-  --zbt-border: #ecefec;
-  --zbt-accent: #3b755b;
-  --zbt-active: #edf1ed;
-}
-html.dark {
-  --zbt-ink: #eceeec;
-  --zbt-muted: #9aa299;
-  --zbt-paper: #151715;
-  --zbt-surface: #1c201c;
-  --zbt-border: #effee214;
-  --zbt-accent: #9fc5ae;
-  --zbt-active: #d6fbc40f;
-}
-#content { line-height: 1.68; }
-.zbt-docs-home { max-width: 1280px; margin: 0 auto; padding: 24px 36px 0; color: var(--zbt-ink); }
-.zbt-docs-home a { text-decoration: none; }
-.zbt-docs-hero { display:grid; grid-template-columns:1.1fr 1fr; align-items:center; gap:clamp(28px,5vw,80px); min-height:340px; padding:24px 0 44px; border-bottom:1px solid var(--zbt-border); }
-.zbt-docs-eyebrow { display:inline-flex; align-items:center; gap:9px; font-size:13px; font-weight:500; color:var(--zbt-muted); }
-.zbt-docs-dot { width:7px;height:7px;border-radius:50%;background:var(--zbt-accent); }
-.zbt-docs-hero h1 { font-size:clamp(38px,4.5vw,64px); font-weight:500; line-height:1.03; letter-spacing:-.045em; margin:24px 0 18px; color:var(--zbt-ink); }
-.zbt-docs-hero p { max-width:540px; font-size:17px; line-height:1.53; color:var(--zbt-muted); margin:0 0 27px; }
-.zbt-docs-actions { display:flex; flex-wrap:wrap; gap:12px; }
-.zbt-docs-actions a { display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:12px 18px; min-height:46px; border-radius:7px; font-size:14px;font-weight:600; }
-.zbt-docs-primary { color:var(--zbt-paper)!important; background:var(--zbt-ink); }
-.zbt-docs-secondary { color:var(--zbt-ink)!important; background:var(--zbt-surface);border:1px solid var(--zbt-border); }
-.zbt-docs-map { padding:20px; background:var(--zbt-surface); border:1px solid var(--zbt-border);border-radius:12px; }
-.zbt-docs-map-top { display:flex;justify-content:space-between;gap:8px; color:var(--zbt-muted); font:11px ui-monospace,monospace; letter-spacing:.06em; padding:4px 0 18px; }
-.zbt-docs-map>a { display:grid;grid-template-columns:34px 1fr 22px;gap:15px;align-items:center;padding:20px 10px;border-top:1px solid var(--zbt-border); color:var(--zbt-ink); }
-.zbt-docs-map>a:hover { background:var(--zbt-active); }
-.zbt-docs-map-number { color:var(--zbt-muted); font:12px ui-monospace,monospace; }
-.zbt-docs-map strong { display:block;font-size:19px;font-weight:500;letter-spacing:-.02em; }
-.zbt-docs-map small { display:block;font-size:12px;color:var(--zbt-muted);padding-top:5px; }
-.zbt-docs-section { padding:46px 0 32px;border-bottom:1px solid var(--zbt-border); }
-.zbt-docs-section-head>span { color:var(--zbt-muted);font:12px ui-monospace,monospace;letter-spacing:.05em; }
-.zbt-docs-section-head h2 { font-size:clamp(27px,3vw,38px);font-weight:500;letter-spacing:-.035em;margin:12px 0 24px;line-height:1.15; }
-.zbt-docs-home .card { background:var(--zbt-surface); border:1px solid var(--zbt-border);border-radius:10px; }
-.zbt-docs-home .card:hover { border-color:var(--zbt-accent); }
-.zbt-docs-footer { display:flex;gap:22px;flex-wrap:wrap;padding:30px 0;color:var(--zbt-muted);font-size:13px; }
-.zbt-docs-home a:focus-visible { outline:2px solid var(--zbt-accent); outline-offset:4px; }
-@media(max-width: 760px) {
- .zbt-docs-home { padding:12px 20px 0; }
- .zbt-docs-hero { grid-template-columns:1fr;min-height:0;padding:16px 0 38px;gap:28px; }
- .zbt-docs-hero h1 { font-size:clamp(34px,9vw,50px); }
- .zbt-docs-section { padding:30px 0; }
- .zbt-docs-map { padding:16px; }
- .zbt-docs-map>a { gap:8px; padding:16px 4px; }
-}
-
-.zbt-docs-home .card [data-component-part="card-title"] { font-size:20px; font-weight:600; line-height:1.25; letter-spacing:-.025em; }
-.zbt-docs-home .card [data-component-part="card-content"] { font-size:15px; line-height:1.55; }
+/* Public ZebraByte monochrome identity. Geist and the original logo are configured in docs.json. */
+:root { --sidebar-width:18rem; --content-width:800px; --zbt-ink:#151515; --zbt-muted:#606060; --zbt-surface:#fff; --zbt-border:#e5e5e5; }
+html.dark { --zbt-ink:#f4f4f4; --zbt-muted:#b5b5b5; --zbt-surface:#1b1b1b; --zbt-border:#333; }
+#content { line-height:1.65; }
+.zbt-docs-home { max-width:1120px; margin:0 auto; padding:32px 24px 44px; color:var(--zbt-ink); }
+.zbt-docs-home a { text-decoration:none; }
+.zbt-docs-hero { background:#0c0c0c url('/images/zbt-studio-diamonds.webp') repeat; color:#fff; padding:42px 36px; border-radius:8px; }
+.zbt-docs-hero h1 { color:#fff; font-size:clamp(30px,3.4vw,44px); line-height:1.12; letter-spacing:-.035em; font-weight:600; margin:0 0 10px; }
+.zbt-docs-hero p { color:#e1e1e1; font-size:16px; line-height:1.5; margin:0 0 24px; }
+.zbt-docs-actions { display:flex; flex-wrap:wrap; gap:10px; }
+.zbt-docs-actions a { display:inline-flex; align-items:center; justify-content:center; gap:14px; padding:11px 17px; min-height:42px; border-radius:999px; font-weight:600; font-size:14px; }
+.zbt-docs-primary { background:#fff; color:#151515!important; }
+.zbt-docs-secondary { background:transparent; color:#fff!important; border:1px solid #858585; }
+.zbt-docs-section { padding:29px 0 24px; border-bottom:1px solid var(--zbt-border); }
+.zbt-docs-section:last-child { border-bottom:0; }
+.zbt-docs-section>h2 { font-size:23px; line-height:1.25; font-weight:600; letter-spacing:-.025em; margin:0 0 15px; }
+.zbt-docs-home .card { border:1px solid var(--zbt-border); border-radius:8px; background:var(--zbt-surface); }
+.zbt-docs-home .card:hover { border-color:var(--zbt-ink); }
+.zbt-docs-home .card [data-component-part="card-title"] { font-size:16px; line-height:1.4; font-weight:600; }
+.zbt-docs-home .card [data-component-part="card-content"] { font-size:14px; line-height:1.55; }
+.zbt-guide-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; }
+.zbt-guide-grid h3 { font-size:15px; font-weight:600; margin:0 0 7px; }
+.zbt-guide-grid a { display:block; color:var(--zbt-muted); padding:8px 0; font-size:14px; }
+.zbt-guide-grid a:hover,.zbt-docs-more:hover { color:var(--zbt-ink); text-decoration:underline; }
+.zbt-guide-grid small { color:var(--zbt-muted); font-size:10px; margin-left:4px; }
+.zbt-docs-more { display:inline-block; font-size:14px; font-weight:600; color:var(--zbt-ink); margin-top:14px; }
+.zbt-docs-home a:focus-visible { outline:2px solid currentColor; outline-offset:4px; }
+@media(max-width:760px) { .zbt-docs-home {padding:18px 16px 28px;} .zbt-docs-hero {padding:28px 20px;} .zbt-guide-grid {grid-template-columns:1fr;gap:18px;} .zbt-docs-section {padding:24px 0 20px;} }

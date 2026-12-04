@@ -4,9 +4,9 @@
   "name": "ZebraByte",
   "description": "Documentație oficială ZebraByte: Compliance, Cybersecurity și Hosting. Ghiduri de produs și referințe tehnice.",
   "colors": {
-    "primary": "#141e12",
-    "light": "#eceeec",
-    "dark": "#3b755b"
+    "primary": "#151515",
+    "light": "#eeeeee",
+    "dark": "#151515"
   },
   "logo": {
     "light": "/images/zbt-logo-full.svg",
@@ -25,8 +25,8 @@
   },
   "background": {
     "color": {
-      "light": "#fffffb",
-      "dark": "#151715"
+      "light": "#ffffff",
+      "dark": "#151515"
     }
   },
   "navigation": {
