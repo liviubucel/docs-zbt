@@ -3,9 +3,9 @@
   "theme": "mint",
   "name": "Mintlify Starter Kit",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#000000",
+    "light": "#C4C4C4",
+    "dark": "#000100"
   },
   "favicon": {
     "light": "/images/iconZebraByte.png",
@@ -71,5 +71,13 @@
       "github": "https://github.com/mintlify",
       "linkedin": "https://linkedin.com/company/mintlify"
     }
+  },
+  "errors": {
+    "404": {
+      "redirect": true
+    }
+  },
+  "styling": {
+    "codeblocks": "system"
   }
 }
