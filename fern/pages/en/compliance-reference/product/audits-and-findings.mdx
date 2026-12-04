@@ -1,0 +1,38 @@
+---
+title: Audits and findings
+description: Learn how ZebraByte Compliance audits scope a compliance review, connect
+  controls, record findings like nonconformities, and preserve evidence for reports.
+---
+
+An audit in ZebraByte Compliance represents a defined review of an organization’s compliance program. It provides a place to scope the review, connect relevant controls, and collect the findings produced by that work.
+
+Prepare the [compliance program](/en/compliance-reference/product/compliance-program) and supporting [documents](/en/compliance-reference/product/document-management) before the review. Use [tasks](/en/compliance-reference/product/tasks/overview) to assign follow-up work once findings have been recorded.
+
+## Audit scope
+
+Define the audit independently from a framework. An audit may review all or part of a framework and can connect to controls and supporting program records. This keeps the review boundary explicit even when the organization operates several frameworks.
+
+## Findings
+
+Findings describe issues or observations identified during an audit or another review. Supported kinds include major nonconformity, minor nonconformity, observation, and exception.
+
+Every finding has a required title, shown in the findings list, on the finding page, and in the published findings document. Findings created before titles existed were given one from the first 200 characters of their description, or from their reference ID when the description was empty.
+
+Open **Findings** to see the list. Filter it by kind, status, priority, owner, or audit. Create a finding from the **New finding** page. The finding page shows the title inline, its properties, and its linked tasks and audits.
+
+A finding can be linked to more than one audit when the same underlying issue affects multiple reviews.
+
+Use a finding for the reviewed issue and [tasks](/en/compliance-reference/product/tasks/overview) for remediation work. Link each remediation task to the finding, from the finding page or from the task's **Findings** card. This preserves the original conclusion while allowing owners, due dates, and implementation evidence to change as work progresses. Links between findings and tasks are also available on GraphQL, MCP, and n8n.
+
+## Reports and evidence
+
+Audit reports are generated from current audit records. Before sharing a report, verify the scope, linked controls, finding classification, and supporting evidence. Document publication and electronic signatures provide separate approval records when a report or policy requires formal sign-off.
+
+## Automation
+
+
+  - **[CLI audit](/en/compliance-reference/developers/cli/commands/audit)** — Manage audits with prb audit
+  - **[CLI finding](/en/compliance-reference/developers/cli/commands/finding)** — Create and update findings from the command line
+  - **[MCP audits and findings](/en/compliance-reference/developers/api/mcp/tools/catalog/audits-and-findings)** — Operate audits and findings from supported AI tools
+  - **[n8n Audit](/en/compliance-reference/developers/api/n8n/resources/audit)** — Automate audit operations in n8n
+  - **[n8n Finding](/en/compliance-reference/developers/api/n8n/resources/finding)** — Automate finding operations in n8n

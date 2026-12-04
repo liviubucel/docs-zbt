@@ -1,0 +1,302 @@
+---
+title: Tasks
+description: Track compliance work in ZebraByte Compliance with task states, priorities,
+  assignees, comments, recurring deadlines, optional links to internal controls, and
+  Linear or Asana sync.
+---
+
+Tasks are the work items behind your compliance program: implementing a control, collecting evidence, remediating a finding, or reviewing a vendor. Each task belongs to an organization and can be linked to an internal control.
+
+Open **Tasks** in the organization to search, filter, and reorder the list. An internal control also has a **Tasks** tab for the work attached to that control.
+
+## Create a task
+
+Owners and admins can create tasks. Viewers can read tasks, comments, and activity.
+
+A new task needs a name. Everything else is optional:
+
+| Field            | Description                                                                                                       |
+| ---------------- | ----------------------------------------------------------------------------------------------------------------- |
+| Name             | Up to 1,000 bytes. Shown in the list and on the task page.                                                        |
+| Description      | Rich text, up to 5,000 characters of text. Type `@` to mention an organization member. See [Mentions](#mentions). |
+| State            | Where the work sits. Defaults to **To do**.                                                                       |
+| Priority         | **Urgent**, **High**, **Medium**, or **Low**. Defaults to **Medium**.                                             |
+| Assignee         | An organization member.                                                                                           |
+| Internal control | The control this work implements. Set it on the task, or create the task from the control's **Tasks** tab.        |
+| Deadline         | When the work is due.                                                                                             |
+| Time estimate    | Expected effort, as an ISO-8601 duration such as `PT2H` or `P1D`. The maximum is 1,000 hours.                     |
+| Repeats          | How often the task repeats. Requires a deadline. See [Recurring tasks](#recurring-tasks).                         |
+
+A task can also be linked to one or more [findings](/en/compliance-reference/product/audits-and-findings#findings), for example when it fixes an audit nonconformity. On the task page, the **Findings** card lets you search for a finding and link or unlink it. You need permission to create or delete the task's finding links to change them.
+
+The list can be searched by name and filtered by state or assignee. Drag a task to change its order. Dropping it next to tasks of another priority updates its priority too.
+
+## States
+
+| State       | Meaning                                    |
+| ----------- | ------------------------------------------ |
+| Backlog     | Recorded, and not ready to start           |
+| To do       | Ready to start                             |
+| In progress | Someone is working on it                   |
+| Done        | Finished                                   |
+| Canceled    | Stopped                                    |
+| Duplicate   | The same work is already tracked elsewhere |
+
+## Priorities
+
+Urgent, High, Medium, and Low. The list orders by priority rank by default, then by the manual rank inside that priority.
+
+## Recurring tasks
+
+Set a recurrence interval together with a deadline. The interval is an ISO-8601 duration, for example `P7D` (every week), `P1M` (every month), or `P1Y` (every year). The longest interval is 10 years.
+
+When the deadline passes, ZebraByte Compliance creates the next task:
+
+- The new task copies the name, description, priority, assignee, time estimate, internal control, and interval.
+- Its state is **To do**.
+- Its deadline is the next occurrence after now. Missed cycles collapse into that single next occurrence.
+- Recurrence is cleared on the task that just came due, and kept on the new one.
+
+## Comments and activity
+
+The task page has a comment thread and an activity log.
+
+Comments are rich text, up to 5,000 characters. The author can edit or delete their own comment. Owners and admins can delete any comment.
+
+Unsent comments are protected. If the comment composer holds text, an attachment, or an upload still in progress, leaving the task page in the console or the employee portal asks you to confirm first. Closing the browser tab shows the browser's own prompt. Changing the search on the same task does not ask, because the draft stays in place.
+
+Employees also see the tasks assigned to them under **My tasks** in the employee portal. There they can comment, edit the task description, and attach files to the task or to their comments, by drag and drop or by pasting.
+
+Activity records creates and updates for the name, description, state, priority, assignee, internal control, deadline, and time estimate. Each entry stores the previous value and the new value.
+
+### Mentions
+
+Type `@` in a task description or a comment, then pick an organization member from the list. ZebraByte Compliance [notifies](/en/compliance-reference/product/notifications) each newly mentioned member.
+
+- The author of the edit or comment is not notified.
+- Members already mentioned in the earlier version of the description or comment are not notified again. Only mentions added by the edit count.
+- Deactivated members are not notified.
+
+### Notifications
+
+A mentioned member sees **You were mentioned in** followed by the task name in their notifications. A member gets **You were assigned** followed by the task name when someone else assigns them a task. Opening the task clears both.
+
+Each member chooses whether these also arrive by email: one email each, grouped reminders (the default), a weekly digest, or none. See [Notifications](/en/compliance-reference/product/notifications).
+
+## Linear
+
+Linear sync keeps a ZebraByte Compliance task and a Linear issue aligned: title, description, state, priority, deadline, assignee, and comments. A task links to one Linear issue or one [Asana](#asana) task, not both.
+
+Task sync uses the **Linear Sync** connection in **Tasks** settings. The Linear source under [Access Reviews](/en/compliance-reference/product/access-review/overview) reads workspace members for access reviews.
+
+### Connect Linear
+
+1. Open **Tasks** in the organization.
+2. Open **Settings**.
+3. Under **Task integrations**, choose **Connect** next to **Linear Sync**, and approve the Linear consent screen.
+
+The connection needs permission to read and write issues, including creating them. If an older connection only has read access, use **Reconnect** on the same screen before publishing or linking.
+
+After Linear is connected, each task shows a Linear field. The create-task dialog can also publish or link as part of creating the task.
+
+The same settings screen has three optional settings:
+
+| Setting           | Effect                                                                                                                                                                                  |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Default team      | New tasks are published to this Linear team unless you pick another.                                                                                                                    |
+| Default project   | A project of the default team. Tasks published to the default team are created in it, and issue import is limited to it. Leave it empty to use the whole team. Requires a default team. |
+| Import new issues | When active, each new issue on the default team, or only on its default project when one is set, becomes a ZebraByte Compliance task and stays in sync. Requires a default team.                       |
+
+### Publish or link
+
+**Publish** creates a new Linear issue in the team you pick. You can also pick a project of that team, or **No project**. When you publish to the default team without picking a project, the issue goes to the default project. ZebraByte Compliance leaves the task as it is, adds a **ZebraByte Compliance task** link on the Linear issue, and starts syncing.
+
+**Link** attaches the task to an issue that already exists in that team. The issue picker can be filtered by project. Linking copies the issue onto the task: name, description, state, priority, and deadline. Existing comments are copied in both directions. The console asks you to confirm, because those task fields are replaced by the issue.
+
+Publishing or linking a task that already points at a different Linear issue archives the previous issue.
+
+Unless **Import new issues** is active, creating an issue in Linear on its own leaves ZebraByte Compliance unchanged. Sync applies to issues that are already linked to a task.
+
+### What stays in sync
+
+Once a task is linked, edits on either side update the other:
+
+| Field       | Behavior                                                                        |
+| ----------- | ------------------------------------------------------------------------------- |
+| Name        | The Linear issue title                                                          |
+| Description | Converted between the ZebraByte Compliance editor and Linear markdown                          |
+| State       | Mapped to the team's workflow state types. See [State mapping](#state-mapping). |
+| Priority    | Mapped to Linear's priority scale. See [Priority mapping](#priority-mapping).   |
+| Deadline    | The Linear due date                                                             |
+| Assignee    | Matched by email. See [Assignees](#assignees).                                  |
+| Comments    | Created, edited, and deleted on both sides                                      |
+
+ZebraByte Compliance picks the first workflow state of the matching type in the team (the one with the lowest position). A description that contains content the task editor cannot store, such as an image inside a paragraph, is dropped on the way into ZebraByte Compliance and the rest of the description is kept.
+
+Files attached to the Linear issue description are downloaded into the task description. This happens when you link an issue and whenever its description changes in Linear. Tasks linked before this was supported pick up their files on the next description update.
+
+Time estimate, recurrence, internal control, and rank stay in ZebraByte Compliance.
+
+Edits that ZebraByte Compliance itself wrote to Linear are ignored when Linear echoes them back, so the two sides do not overwrite each other in a loop.
+
+### State mapping
+
+| ZebraByte Compliance state | Linear workflow type                                      |
+| ----------- | --------------------------------------------------------- |
+| Backlog     | `backlog`, or `triage` when the team has no backlog state |
+| To do       | `unstarted`                                               |
+| In progress | `started`                                                 |
+| Done        | `completed`                                               |
+| Canceled    | `canceled`                                                |
+| Duplicate   | `canceled`                                                |
+
+Updates coming from Linear use the same types. `backlog` and `triage` become **Backlog**. `unstarted` becomes **To do**. `canceled` becomes **Canceled**, including when the ZebraByte Compliance task was **Duplicate**.
+
+### Priority mapping
+
+| ZebraByte Compliance  | Linear priority |
+| ------ | --------------- |
+| Urgent | Urgent (1)      |
+| High   | High (2)        |
+| Medium | Medium (3)      |
+| Low    | Low (4)         |
+
+A Linear issue with no priority keeps the priority already set in ZebraByte Compliance. ZebraByte Compliance leaves that empty Linear priority in place until someone changes the priority on the task.
+
+### Assignees
+
+ZebraByte Compliance matches people by email.
+
+- An assignee set in Linear is applied when that email belongs to a member of the organization.
+- An assignee set in ZebraByte Compliance is applied in Linear when the member's primary email, or one of their additional emails, belongs to a Linear user.
+
+When no matching person is found, the assignee on the receiving side stays as it is.
+
+### Comments
+
+Comments on a linked task and its Linear issue stay in sync. A comment removed in Linear is removed in ZebraByte Compliance. The comment author is the organization member with the same email; when nobody matches, the comment is stored without an owner.
+
+### Stop syncing
+
+**Unlink** on the task removes the connection. The ZebraByte Compliance task and the Linear issue both remain, including their comments. Later edits stay on the side where they were made.
+
+Deleting the Linear issue also removes the connection and leaves the ZebraByte Compliance task in place. Deleting the ZebraByte Compliance task leaves the Linear issue in place.
+
+### Self-hosting
+
+ZebraByte Compliance Cloud already has the Linear OAuth application. A self-hosted deployment needs its own.
+
+Create a Linear OAuth application and point it at your ZebraByte Compliance instance:
+
+| Linear setting         | Value                                                    |
+| ---------------------- | -------------------------------------------------------- |
+| Redirect URL           | `https://your-domain/api/console/v1/connectors/complete` |
+| Scopes                 | `read`, `write`, `issues:create`                         |
+| Webhook URL            | `https://your-domain/api/linear/v1/webhooks`             |
+| Webhook signing secret | A secret you also configure on ZebraByte Compliance                     |
+
+Subscribe the webhook to **Issue** and **Comment** events. ZebraByte Compliance checks the `Linear-Signature` header (HMAC-SHA256 of the raw body) and requires a `Linear-Delivery` id. ZebraByte Compliance requests the application actor (`actor=app`) during authorization.
+
+Then set the connector credentials. Environment variables:
+
+```bash
+PROBOD_CONNECTOR_LINEAR_SYNC_CLIENT_ID="your-linear-client-id"
+PROBOD_CONNECTOR_LINEAR_SYNC_CLIENT_SECRET="your-linear-client-secret"
+PROBOD_CONNECTOR_LINEAR_SYNC_WEBHOOK_SECRET="your-webhook-signing-secret"
+```
+
+Or the same values in the config file:
+
+```yaml
+connectors:
+  - provider: "LINEAR_SYNC"
+    protocol: "oauth2"
+    config:
+      client-id: "your-linear-client-id"
+      client-secret: "your-linear-client-secret"
+    settings:
+      webhook-secret: "your-webhook-signing-secret"
+```
+
+Access reviews use a `LINEAR` connector. Task sync uses `LINEAR_SYNC`. See [Environment variables](/en/compliance-reference/deployment/configuration/environment-reference) and [Config file](/en/compliance-reference/deployment/configuration/config-file).
+
+## Asana
+
+Asana sync keeps a ZebraByte Compliance task and an Asana task aligned: name, description, deadline, assignee, comments, files, and mentions. State and priority follow the [project mapping](#project-mapping). A task links to one Asana task or one [Linear](#linear) issue, not both.
+
+### Connect Asana
+
+1. Open **Tasks** in the organization.
+2. Open **Settings**.
+3. Under **Task integrations**, choose **Connect** next to **Asana**, and approve the Asana consent screen.
+
+After Asana is connected, each task shows an Asana field. The create-task dialog can also publish or link as part of creating the task.
+
+The same settings screen has two optional settings:
+
+| Setting          | Effect                                                                                                           |
+| ---------------- | ---------------------------------------------------------------------------------------------------------------- |
+| Default project  | New tasks are published to this project unless you pick another. Leave it empty to keep new tasks in ZebraByte Compliance only. |
+| Import new tasks | When active, each new task created in the default project becomes a ZebraByte Compliance task. Requires a default project.      |
+
+### Publish or link
+
+**Create** publishes the ZebraByte Compliance task as a new Asana task in the project you pick, and starts syncing.
+
+**Link** attaches the task to an Asana task that already exists in that project. Linking copies the Asana task onto the ZebraByte Compliance task: name, description, deadline, assignee, and state (plus priority when the project has a priority mapping).
+
+A task that is already linked, to Asana or to Linear, must be unlinked before it can be published or linked again.
+
+### What stays in sync
+
+| Field       | Behavior                                                                             |
+| ----------- | ------------------------------------------------------------------------------------ |
+| Name        | The Asana task name                                                                  |
+| Description | Converted between the ZebraByte Compliance editor and Asana rich text, including files and mentions |
+| Deadline    | The Asana due date                                                                   |
+| Assignee    | Matched by email. See [Asana assignees](#asana-assignees).                           |
+| Comments    | Created, edited, and deleted on both sides                                           |
+| State       | Completion, or the project's sections. See [Project mapping](#project-mapping).      |
+| Priority    | Only with a priority field in the project mapping                                    |
+
+Mentions of organization members are carried across as mentions of the matching Asana user, and the other way round. Newly mentioned members are [notified](#mentions) in ZebraByte Compliance.
+
+Time estimate, recurrence, internal control, and rank stay in ZebraByte Compliance.
+
+### Project mapping
+
+Without a mapping for the project, only completion drives state:
+
+- Completing the Asana task sets the ZebraByte Compliance task to **Done**, unless it is already **Done**, **Canceled**, or **Duplicate**.
+- Reopening the Asana task sets a finished ZebraByte Compliance task back to **To do**.
+- Moving a ZebraByte Compliance task to **Done**, **Canceled**, or **Duplicate** completes the Asana task. Other states leave it open.
+
+To also sync sections and priority, open **Tasks** settings, choose a project under **State and priority mapping**, and save a mapping:
+
+- Pick an Asana section for each ZebraByte Compliance state, or **Don't move section**. A ZebraByte Compliance state change then moves the Asana task to that section, and moving the Asana task into a mapped section sets the matching ZebraByte Compliance state.
+- Pick the project's priority field, or **Don't sync priority**, and an option for each ZebraByte Compliance priority. ZebraByte Compliance then writes the selected option, and an option change in Asana updates the ZebraByte Compliance priority.
+
+Priority mapping needs custom fields, which require a paid Asana plan. Without them, state can still follow sections. **Delete mapping** returns the project to completion-only state sync.
+
+<span id="asana-assignees" />
+
+### Assignees
+
+ZebraByte Compliance matches people by email, as with Linear.
+
+- An assignee set in Asana is applied when that email belongs to a member of the organization. Clearing the assignee in Asana clears it in ZebraByte Compliance.
+- An assignee set in ZebraByte Compliance is applied in Asana when the member's primary email, or one of their additional emails, belongs to a user in the Asana workspace.
+
+### Stop syncing
+
+**Unlink** on the task removes the connection. The ZebraByte Compliance task and the Asana task both remain, including their comments.
+
+Deleting the Asana task, or removing it from the linked project, also removes the connection and leaves the ZebraByte Compliance task in place.
+
+## Automation
+
+
+  - **[CLI](/en/compliance-reference/developers/cli/commands/task)** — Create, update, and publish tasks from the terminal
+  - **[MCP tools](/en/compliance-reference/developers/api/mcp/tools/catalog/internal-controls-tasks-and-evidence)** — Manage tasks, and publish or link them to Linear and Asana, from an AI assistant
+  - **[n8n Task](/en/compliance-reference/developers/api/n8n/resources/task)** — Automate task operations in n8n
+  - **[Webhooks](/en/compliance-reference/developers/api/webhooks/event-types)** — Receive task and comment lifecycle events

@@ -1,0 +1,61 @@
+---
+title: ZebraByte Compliance Cloud
+description: ZebraByte Compliance Cloud is the managed offering with EU and US data
+  regions, ZebraByte Compliance-operated hosting, backups, and security controls,
+  plus shared responsibilities.
+---
+
+**ZebraByte Compliance Cloud** is the managed offering. ZebraByte Compliance hosts the platform, ships updates, and operates backups and security controls. It is intended for teams that want to use ZebraByte Compliance without operating the underlying infrastructure.
+
+## Regions
+
+Choose a data region when your organization is onboarded:
+
+| Region | Console                              |
+| ------ | ------------------------------------ |
+| **EU** | [eu.probo.com](https://eu.probo.com) |
+| **US** | [us.probo.com](https://us.probo.com) |
+
+Your organization’s data is stored in the selected region. Customer organizations are logically isolated on shared regional infrastructure.
+
+## What ZebraByte Compliance operates
+
+- application hosting and platform updates;
+- regional data storage and backups;
+- infrastructure monitoring and maintenance;
+- network, encryption, and secret-management controls.
+
+## Shared responsibility
+
+| ZebraByte Compliance                                                              | Your organization                                                            |
+| ------------------------------------------------------------------ | ---------------------------------------------------------------------------- |
+| Hosting, updates, backups, infrastructure security, and monitoring | Users, roles, SSO/SCIM setup, integrations, compliance content, and evidence |
+| Protecting the managed platform and its service credentials        | Deciding which integrations to connect and who has administrative access     |
+
+Contractual availability, recovery, retention, and security details are provided through customer agreements and the [Compliance Portal](https://compliance.probo.com).
+
+## Security and privacy
+
+
+  - **[Infrastructure security](/en/compliance-reference/deployment/infrastructure-security)** — Review high-level security controls and tenant isolation
+  - **[Egress IP addresses](/en/compliance-reference/deployment/ip-ranges)** — Allowlist the fixed outbound addresses for each Cloud region
+  - **[Integration credentials](/en/compliance-reference/product/access-review/integration-security)** — How API keys and OAuth tokens are stored and used
+
+
+## Cloud vs self-hosting
+
+|                                 | **ZebraByte Compliance Cloud**            | **Self-hosted**                  |
+| ------------------------------- | -------------------------- | -------------------------------- |
+| **Who operates infrastructure** | ZebraByte Compliance                      | Your team                        |
+| **Upgrades**                    | Managed by ZebraByte Compliance           | Managed by your team             |
+| **Region choice**               | EU or US                   | Any hosting location you control |
+| **Best when**                   | You want a managed service | You need full control of hosting |
+
+
+  - **[Docker Compose](/en/compliance-reference/deployment/self-hosting/docker-compose)** — Single-node deployment with all services included
+  - **[Kubernetes](/en/compliance-reference/deployment/self-hosting/kubernetes)** — Scalable deployment with Helm and managed services
+
+
+## Get ZebraByte Compliance Cloud
+
+To discuss region choice, onboarding, or a security review, [contact us](/contact).

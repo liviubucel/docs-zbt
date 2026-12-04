@@ -1,0 +1,86 @@
+---
+title: Integrations
+description: Directory of ZebraByte Compliance MCP integrations for AI assistants,
+  code editors, terminal clients, and application APIs, with links to each client's
+  setup guide.
+---
+
+Connect ZebraByte Compliance to the client where you already work. Choose an integration
+below based on whether you need a conversational assistant, a code editor, a
+terminal workflow, or an application API.
+
+Each guide covers the configuration format and credential method required by
+that client.
+
+<Callout intent="note" title="Before you connect">
+Claude and Dust integrations use interactive OAuth and open ZebraByte Compliance in your browser for
+authorization. Integrations configured with a bearer credential use a scoped
+OAuth token created in ZebraByte Compliance. Review [MCP
+authentication](/en/compliance-reference/developers/api/mcp/authentication) before creating or
+sharing credentials.
+</Callout>
+## AI assistants
+
+Choose an interactive client for investigating compliance data, reviewing
+records, and completing guided tasks through conversation.
+
+
+  - **[Claude.ai](/en/compliance-reference/developers/api/mcp/claude-ai)** — Use ZebraByte Compliance in the Claude web application with interactive OAuth
+  - **[Claude Desktop](/en/compliance-reference/developers/api/mcp/claude-desktop)** — Use ZebraByte Compliance from the macOS or Windows desktop application with interactive OAuth
+  - **[Dust](/en/compliance-reference/developers/api/mcp/dust)** — Add ZebraByte Compliance as a remote MCP tool for Dust agents with interactive OAuth
+
+
+## Code editors
+
+Use a code-editor integration when ZebraByte Compliance context should be available alongside
+your repository and development workflow. These clients use a scoped OAuth
+token in their MCP configuration.
+
+
+  - **[Cursor](/en/compliance-reference/developers/api/mcp/cursor)** — Add ZebraByte Compliance as a remote server in a project or user mcp.json file
+  - **[Visual Studio Code](/en/compliance-reference/developers/api/mcp/vscode)** — Connect GitHub Copilot agent mode with native MCP support
+  - **[Windsurf](/en/compliance-reference/developers/api/mcp/windsurf)** — Make ZebraByte Compliance tools available to Cascade through a remote MCP server
+  - **[Zed](/en/compliance-reference/developers/api/mcp/zed)** — Connect ZebraByte Compliance as a context server in the Zed editor
+
+
+## Terminal clients
+
+Choose a terminal client for command-line investigation, scripted development
+tasks, or workflows that do not require a graphical interface.
+
+
+  - **[Claude Code](/en/compliance-reference/developers/api/mcp/claude-code)** — Connect the Claude Code CLI with interactive OAuth
+  - **[OpenCode](/en/compliance-reference/developers/api/mcp/opencode)** — Add ZebraByte Compliance to an OpenCode configuration with a scoped OAuth token
+
+
+## Application APIs
+
+Use an application API when you need a repeatable workflow, control over the
+available tools, or integration with your own product.
+
+
+  - **[OpenAI Responses API](/en/compliance-reference/developers/api/mcp/openai)** — Expose selected ZebraByte Compliance tools to an application using the OpenAI SDK
+
+
+## Connect safely
+
+Whichever client you choose:
+
+1. Connect to the MCP endpoint for the ZebraByte Compliance deployment that contains your
+   data.
+2. Grant only the scopes needed for the intended workflow.
+3. Use a separate credential for every client or environment when interactive
+   OAuth is unavailable.
+4. Start with a read-only request and review tool arguments before approving a
+   write.
+
+If a client cannot connect, review [authentication
+errors](/en/compliance-reference/developers/api/mcp/authentication#authentication-errors) or test
+the endpoint with [MCP
+Inspector](/en/compliance-reference/developers/api/mcp/overview#explore-with-mcp-inspector).
+
+## Continue exploring
+
+
+  - **[Browse MCP tools](/en/compliance-reference/developers/api/mcp/tools/index)** — Find available operations, schemas, and behavior hints
+  - **[Paginate results](/en/compliance-reference/developers/api/mcp/pagination)** — Retrieve complete result sets from list operations

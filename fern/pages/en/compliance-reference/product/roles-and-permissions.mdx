@@ -1,0 +1,68 @@
+---
+title: Roles and permissions
+description: Choose the right ZebraByte Compliance role for each person in your organization,
+  from owners and admins to viewers, auditors, and employees.
+---
+
+Every person in a ZebraByte Compliance organization has one **role**. The role decides what they can see and change in the compliance program. Manage people and roles under **People** in the organization sidebar.
+
+## Choose a role
+
+Use the least privilege that still lets someone do their job.
+
+| Role         | Who it is for                                                               | What they can do                                                                                                                     |
+| ------------ | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| **Owner**    | A small set of trusted leads who must never lose access to the organization | Everything, including organization settings, SSO/SCIM setup, and removing people                                                     |
+| **Admin**    | Compliance, security, or IT teammates who run the program day to day        | Manage the compliance program and most people; cannot delete the organization, remove members, change SSO/SCIM setup, or grant Owner |
+| **Viewer**   | Stakeholders who need visibility without editing the program                | Read the program; comment on and suggest changes to documents; sign and approve documents when asked                                 |
+| **Auditor**  | Internal or external auditors reviewing evidence                            | Read the records needed for audit; comment on and suggest changes to documents; no day-to-day program administration                 |
+| **Employee** | Staff who only need to complete assigned work                               | See assigned employee documents, sign, and approve when asked                                                                        |
+
+### Document review permissions
+
+[Document review](/en/compliance-reference/product/document-management#review-with-comments-and-suggestions) has its own permissions, separate from editing a document:
+
+| Action                           | Owner, Admin | Viewer, Auditor | Employee |
+| -------------------------------- | ------------ | --------------- | -------- |
+| Comment and reply                | Yes          | Yes             | No       |
+| Edit or delete your own comments | Yes          | Yes             | No       |
+| Resolve or reopen threads        | Yes          | Yes             | No       |
+| Suggest changes                  | Yes          | Yes             | No       |
+| Accept or reject suggestions     | Yes          | No              | No       |
+
+### Document PDF export
+
+Exporting a document version as PDF, alone or with bulk document export, requires the `export-pdf` permission. Owners, admins, viewers, and auditors have it, so they can bulk export documents. Employees cannot; they only download the employee documents assigned to them.
+
+Viewers and auditors open documents in the live editor and see other people's edits as they happen, but they cannot edit the content directly. ZebraByte Compliance rejects any direct edit sent from a read-only session; comments and suggestions still work as shown in the table.
+
+The person who creates the organization becomes an **Owner**. Keep at least two owners so settings and access remain recoverable if one person leaves.
+
+## Invite people and assign roles
+
+1. Open **People** and click **Add Person**.
+2. Enter their name and email, then choose a role.
+3. Optionally note whether they are an employee, contractor, or service account — this is organizational context only and does not change permissions.
+4. Send the invitation so they can activate their account.
+
+Until they accept the invitation, they cannot use the organization. Resend the invitation from **People** if needed.
+
+When someone should no longer have access:
+
+- **Deactivate** them to block sign-in while keeping the record.
+- **Remove** them when they should no longer appear in the organization at all.
+
+Only owners can remove people. ZebraByte Compliance will not let you deactivate, remove, or demote the last remaining owner.
+
+## Where to manage ZebraByte Compliance roles
+
+Keep membership roles in **People**, or let your identity provider set them. SCIM creates people as **Employee**; assign the final role in **People**.
+
+
+  - **[Map roles with SAML](/en/compliance-reference/product/sso/overview#membership-roles-from-saml)** — Send OWNER, ADMIN, EMPLOYEE, or VIEWER at sign-in with the Role Attribute
+  - **[Provision people with SCIM](/en/compliance-reference/product/scim/overview)** — Create and deactivate memberships from your directory
+
+
+## Review who has access
+
+Open the [audit log](/en/compliance-reference/product/audit-log) under **Settings** → **Audit Log** to see who changed people, roles, and other organization records. Owners and admins can export the log when you need a dated trail for an audit.

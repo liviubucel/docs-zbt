@@ -1,0 +1,137 @@
+---
+title: Device Agent API
+description: Overview of the Device Agent API, the push-only JSON protocol behind
+  probo-agent, covering device states, base URLs, and the enrollment lifecycle.
+---
+
+The Device Agent API is the JSON protocol used by the official
+[`probo-agent`](/en/compliance-reference/product/device-agent/overview). You can implement this
+protocol to enroll devices and report posture from operating systems,
+appliances, or environments that the official agent does not yet support.
+
+The protocol is deliberately small and push-only. The device initiates every
+request; ZebraByte Compliance cannot send commands, scripts, or check definitions to it.
+
+## Base URL
+
+Append `/api/agent/v1` to the origin of the ZebraByte Compliance deployment where the device
+was created.
+
+| Deployment  | Base URL                                 |
+| ----------- | ---------------------------------------- |
+| US cloud    | `https://us.probo.com/api/agent/v1`      |
+| EU cloud    | `https://eu.probo.com/api/agent/v1`      |
+| Self-hosted | `https://probo.example.com/api/agent/v1` |
+
+The API is intended for native agents, not browser clients, and does not expose
+cross-origin browser access.
+
+## Device states
+
+Each device record moves through a small state machine. Only the Device Agent
+API and administrator revocation change these states after creation.
+
+| State     | Meaning                                                               |
+| --------- | --------------------------------------------------------------------- |
+| `PENDING` | Enrollment token issued; no successful heartbeat yet                  |
+| `ACTIVE`  | First heartbeat succeeded; heartbeats and posture uploads are allowed |
+| `REVOKED` | Enrollment ended by an administrator or by `/unenroll`                |
+
+The first successful `/heartbeat` activates a `PENDING` device. `/postures`
+requires `ACTIVE`. A revoked device cannot be un-revoked; create a new device
+and enroll again.
+
+## Protocol lifecycle
+
+The sequence diagram shows enrollment, independent heartbeat and posture
+schedules, and the two ways an agent enrollment ends.
+
+
+
+
+```mermaid
+sequenceDiagram
+  actor Admin as Organization administrator
+  participant ZebraByte Compliance as ZebraByte Compliance server
+  participant Agent as Device agent
+
+  Admin->>ZebraByte Compliance: Create device
+  ZebraByte Compliance-->>Admin: Server URL and one-shot enrollment token
+  Admin->>Agent: Configure server URL and token
+
+  Agent->>ZebraByte Compliance: POST /enroll with token
+  ZebraByte Compliance-->>Agent: Device API key
+  Agent->>ZebraByte Compliance: POST /heartbeat with API key
+  ZebraByte Compliance-->>Agent: Device ID, heartbeat interval, posture interval, server time
+
+  par Heartbeat schedule
+    loop Every heartbeat_interval_seconds
+      Agent->>ZebraByte Compliance: POST /heartbeat with device identity
+      ZebraByte Compliance-->>Agent: Updated intervals and server time
+    end
+  and Posture schedule
+    loop Every posture_interval_seconds
+      Agent->>Agent: Run local posture checks
+      Agent->>ZebraByte Compliance: POST /postures with results
+      ZebraByte Compliance-->>Agent: 204 No Content
+    end
+  end
+
+  alt Device is revoked
+    Agent->>ZebraByte Compliance: POST /heartbeat or /postures
+    ZebraByte Compliance-->>Agent: 401 Unauthorized
+    Agent->>Agent: Stop reporting and delete API key
+  else Agent is removed
+    Agent->>ZebraByte Compliance: POST /unenroll
+    ZebraByte Compliance-->>Agent: 204 No Content
+    Agent->>Agent: Delete local credentials
+  end
+```
+
+
+Heartbeat and posture intervals are separate values returned by every
+successful heartbeat. Treat each as its own timer. The server returns
+scheduling metadata, but it never sends work to the device. See
+[Device Agent security](/en/compliance-reference/product/device-agent/security) for the security
+boundary and threat model.
+
+## Implementation checklist
+
+- Accept the ZebraByte Compliance origin and enrollment token as separate inputs.
+- Require HTTPS outside local development and reject server URLs containing
+  credentials, query strings, or fragments.
+- Store the device API key in an OS-appropriate secret store or a file readable
+  only by the service account.
+- Send `Content-Type: application/json` and `Accept: application/json`.
+- Identify the implementation with a `User-Agent`, such as
+  `my-probo-agent/1.0.0`.
+- Send a successful `/heartbeat` before the first `/postures` request.
+- Honor the intervals returned by every successful heartbeat as separate
+  timers.
+- Batch no more than 100 posture results in one request.
+- Do not log enrollment tokens, API keys, or sensitive posture evidence.
+- On `401 Unauthorized` after activation, stop reporting and clear the device
+  API key.
+
+## Reference implementation
+
+Use the official agent as a working reference when implementing the protocol:
+
+- [`cmd/probo-agent`](https://github.com/getprobo/probo/tree/main/cmd/probo-agent)
+- [`pkg/deviceagent`](https://github.com/getprobo/probo/tree/main/pkg/deviceagent)
+
+Prefer contributing to the official agent when the change belongs in the shared
+binary. See [Contributing to Device Agent](/en/compliance-reference/developers/api/agent/contributing)
+for source paths, DCO requirements, and the security review timeline. Pull
+requests that touch the device agent can take longer to merge because we review
+them extensively for endpoint security.
+
+If you need support sooner than the official release cycle allows, implement this
+API in your own agent instead.
+
+## Next steps
+
+
+  - **[Authentication](/en/compliance-reference/developers/api/agent/authentication)** — Exchange an enrollment token and protect the device API key
+  - **[Endpoints](/en/compliance-reference/developers/api/agent/endpoints)** — Implement enrollment, heartbeat, posture, and unenrollment
+  - **[Contributing](/en/compliance-reference/developers/api/agent/contributing)** — Contribute to the official agent and what to expect from review

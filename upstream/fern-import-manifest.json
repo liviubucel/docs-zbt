@@ -1,0 +1,1742 @@
+[
+  {
+    "source": "deployment/cloud.mdx",
+    "original_route": "/docs/deployment/cloud",
+    "candidate_route": "/en/compliance-reference/deployment/cloud",
+    "title": "ZebraByte Compliance Cloud"
+  },
+  {
+    "source": "deployment/configuration/config-file.mdx",
+    "original_route": "/docs/deployment/configuration/config-file",
+    "candidate_route": "/en/compliance-reference/deployment/configuration/config-file",
+    "title": "JSON and YAML Configuration"
+  },
+  {
+    "source": "deployment/configuration/config-reference.mdx",
+    "original_route": "/docs/deployment/configuration/config-reference",
+    "candidate_route": "/en/compliance-reference/deployment/configuration/config-reference",
+    "title": "Configuration file reference"
+  },
+  {
+    "source": "deployment/configuration/environment-reference.mdx",
+    "original_route": "/docs/deployment/configuration/environment-reference",
+    "candidate_route": "/en/compliance-reference/deployment/configuration/environment-reference",
+    "title": "Environment variable reference"
+  },
+  {
+    "source": "deployment/configuration/environment-variables.mdx",
+    "original_route": "/docs/deployment/configuration/environment-variables",
+    "candidate_route": "/en/compliance-reference/deployment/configuration/environment-variables",
+    "title": "Container Environment"
+  },
+  {
+    "source": "deployment/configuration/overview.mdx",
+    "original_route": "/docs/deployment/configuration/overview",
+    "candidate_route": "/en/compliance-reference/deployment/configuration/overview",
+    "title": "Configuration"
+  },
+  {
+    "source": "deployment/index.mdx",
+    "original_route": "/docs/deployment",
+    "candidate_route": "/en/compliance-reference/deployment/index",
+    "title": "Deploy ZebraByte Compliance"
+  },
+  {
+    "source": "deployment/infrastructure-security.mdx",
+    "original_route": "/docs/deployment/infrastructure-security",
+    "candidate_route": "/en/compliance-reference/deployment/infrastructure-security",
+    "title": "ZebraByte Compliance Cloud Infrastructure Security"
+  },
+  {
+    "source": "deployment/ip-ranges.mdx",
+    "original_route": "/docs/deployment/ip-ranges",
+    "candidate_route": "/en/compliance-reference/deployment/ip-ranges",
+    "title": "Public egress IP addresses"
+  },
+  {
+    "source": "deployment/self-hosting/docker-compose.mdx",
+    "original_route": "/docs/deployment/self-hosting/docker-compose",
+    "candidate_route": "/en/compliance-reference/deployment/self-hosting/docker-compose",
+    "title": "Docker Compose"
+  },
+  {
+    "source": "deployment/self-hosting/index.mdx",
+    "original_route": "/docs/deployment/self-hosting",
+    "candidate_route": "/en/compliance-reference/deployment/self-hosting/index",
+    "title": "Self-hosting"
+  },
+  {
+    "source": "deployment/self-hosting/kubernetes.mdx",
+    "original_route": "/docs/deployment/self-hosting/kubernetes",
+    "candidate_route": "/en/compliance-reference/deployment/self-hosting/kubernetes",
+    "title": "Kubernetes"
+  },
+  {
+    "source": "developers/api/agent/authentication.mdx",
+    "original_route": "/docs/developers/api/agent/authentication",
+    "candidate_route": "/en/compliance-reference/developers/api/agent/authentication",
+    "title": "Device Agent Authentication"
+  },
+  {
+    "source": "developers/api/agent/contributing.mdx",
+    "original_route": "/docs/developers/api/agent/contributing",
+    "candidate_route": "/en/compliance-reference/developers/api/agent/contributing",
+    "title": "Contributing"
+  },
+  {
+    "source": "developers/api/agent/endpoints.mdx",
+    "original_route": "/docs/developers/api/agent/endpoints",
+    "candidate_route": "/en/compliance-reference/developers/api/agent/endpoints",
+    "title": "Device Agent Endpoints"
+  },
+  {
+    "source": "developers/api/agent/overview.mdx",
+    "original_route": "/docs/developers/api/agent/overview",
+    "candidate_route": "/en/compliance-reference/developers/api/agent/overview",
+    "title": "Device Agent API"
+  },
+  {
+    "source": "developers/api/mcp/authentication.mdx",
+    "original_route": "/docs/developers/api/mcp/authentication",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/authentication",
+    "title": "MCP authentication"
+  },
+  {
+    "source": "developers/api/mcp/claude-ai.mdx",
+    "original_route": "/docs/developers/api/mcp/claude-ai",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/claude-ai",
+    "title": "Claude.ai Configuration"
+  },
+  {
+    "source": "developers/api/mcp/claude-code.mdx",
+    "original_route": "/docs/developers/api/mcp/claude-code",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/claude-code",
+    "title": "Claude Code Configuration"
+  },
+  {
+    "source": "developers/api/mcp/claude-desktop.mdx",
+    "original_route": "/docs/developers/api/mcp/claude-desktop",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/claude-desktop",
+    "title": "Claude Desktop Configuration"
+  },
+  {
+    "source": "developers/api/mcp/cursor.mdx",
+    "original_route": "/docs/developers/api/mcp/cursor",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/cursor",
+    "title": "Connect Cursor to ZebraByte Compliance MCP"
+  },
+  {
+    "source": "developers/api/mcp/dust.mdx",
+    "original_route": "/docs/developers/api/mcp/dust",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/dust",
+    "title": "Dust Configuration"
+  },
+  {
+    "source": "developers/api/mcp/integrations.mdx",
+    "original_route": "/docs/developers/api/mcp/integrations",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/integrations",
+    "title": "Integrations"
+  },
+  {
+    "source": "developers/api/mcp/openai.mdx",
+    "original_route": "/docs/developers/api/mcp/openai",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/openai",
+    "title": "OpenAI API"
+  },
+  {
+    "source": "developers/api/mcp/opencode.mdx",
+    "original_route": "/docs/developers/api/mcp/opencode",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/opencode",
+    "title": "Opencode AI"
+  },
+  {
+    "source": "developers/api/mcp/overview.mdx",
+    "original_route": "/docs/developers/api/mcp/overview",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/overview",
+    "title": "ZebraByte Compliance MCP server"
+  },
+  {
+    "source": "developers/api/mcp/pagination.mdx",
+    "original_route": "/docs/developers/api/mcp/pagination",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/pagination",
+    "title": "Paginate MCP tool results"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/access-reviews.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/access-reviews",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/access-reviews",
+    "title": "Access reviews MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/ai-systems.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/ai-systems",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/ai-systems",
+    "title": "AI systems MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/assets-and-data.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/assets-and-data",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/assets-and-data",
+    "title": "Assets and data MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/audit-logs.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/audit-logs",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/audit-logs",
+    "title": "Audit logs MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/audits-and-findings.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/audits-and-findings",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/audits-and-findings",
+    "title": "Audits and findings MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/business-functions.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/business-functions",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/business-functions",
+    "title": "Business functions MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/compliance-portal.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/compliance-portal",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/compliance-portal",
+    "title": "Compliance portal MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/cookie-consent.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/cookie-consent",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/cookie-consent",
+    "title": "Cookie consent MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/devices.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/devices",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/devices",
+    "title": "Devices MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/documents-and-approvals.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/documents-and-approvals",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/documents-and-approvals",
+    "title": "Documents and approvals MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/employee-portal.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/employee-portal",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/employee-portal",
+    "title": "Employee portal MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/frameworks-and-controls.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/frameworks-and-controls",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/frameworks-and-controls",
+    "title": "Frameworks and controls MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/identity-and-provisioning.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/identity-and-provisioning",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/identity-and-provisioning",
+    "title": "Identity and provisioning MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/internal-controls-tasks-and-evidence.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/internal-controls-tasks-and-evidence",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/internal-controls-tasks-and-evidence",
+    "title": "Internal controls, tasks, and evidence MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/obligations.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/obligations",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/obligations",
+    "title": "Obligations MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/organizations.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/organizations",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/organizations",
+    "title": "Organizations MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/privacy.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/privacy",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/privacy",
+    "title": "Privacy MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/product-feedback.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/product-feedback",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/product-feedback",
+    "title": "Product feedback MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/risk-assessments.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/risk-assessments",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/risk-assessments",
+    "title": "Risk assessments MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/risks.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/risks",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/risks",
+    "title": "Risks MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/statements-of-applicability.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/statements-of-applicability",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/statements-of-applicability",
+    "title": "Statements of applicability MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/tags-and-search.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/tags-and-search",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/tags-and-search",
+    "title": "Tags and search MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/third-parties.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/third-parties",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/third-parties",
+    "title": "Third parties MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/catalog/webhooks.mdx",
+    "original_route": "/docs/developers/api/mcp/tools/catalog/webhooks",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/catalog/webhooks",
+    "title": "Webhooks MCP tools"
+  },
+  {
+    "source": "developers/api/mcp/tools/index.mdx",
+    "original_route": "/docs/developers/api/mcp/tools",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/tools/index",
+    "title": "MCP tool reference"
+  },
+  {
+    "source": "developers/api/mcp/vscode.mdx",
+    "original_route": "/docs/developers/api/mcp/vscode",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/vscode",
+    "title": "Visual Studio Code"
+  },
+  {
+    "source": "developers/api/mcp/windsurf.mdx",
+    "original_route": "/docs/developers/api/mcp/windsurf",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/windsurf",
+    "title": "Windsurf"
+  },
+  {
+    "source": "developers/api/mcp/zed.mdx",
+    "original_route": "/docs/developers/api/mcp/zed",
+    "candidate_route": "/en/compliance-reference/developers/api/mcp/zed",
+    "title": "Zed"
+  },
+  {
+    "source": "developers/api/n8n/authentication.mdx",
+    "original_route": "/docs/developers/api/n8n/authentication",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/authentication",
+    "title": "n8n authentication"
+  },
+  {
+    "source": "developers/api/n8n/installation.mdx",
+    "original_route": "/docs/developers/api/n8n/installation",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/installation",
+    "title": "Install the ZebraByte Compliance n8n nodes"
+  },
+  {
+    "source": "developers/api/n8n/overview.mdx",
+    "original_route": "/docs/developers/api/n8n/overview",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/overview",
+    "title": "ZebraByte Compliance nodes for n8n"
+  },
+  {
+    "source": "developers/api/n8n/resources/access-review-source.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/access-review-source",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/access-review-source",
+    "title": "Access Review Source n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/access-review.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/access-review",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/access-review",
+    "title": "Access Review n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/ai-system.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/ai-system",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/ai-system",
+    "title": "AI System n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/asset-change-event.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/asset-change-event",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/asset-change-event",
+    "title": "Asset Change Event n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/asset.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/asset",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/asset",
+    "title": "Asset n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/attachment.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/attachment",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/attachment",
+    "title": "Attachment n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/audit-log.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/audit-log",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/audit-log",
+    "title": "Audit Log n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/audit.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/audit",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/audit",
+    "title": "Audit n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/business-function.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/business-function",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/business-function",
+    "title": "Business Function n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/compliance-portal.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/compliance-portal",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/compliance-portal",
+    "title": "Compliance Portal n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/connector.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/connector",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/connector",
+    "title": "Connector n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/control.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/control",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/control",
+    "title": "Control n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/cookie-banner.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/cookie-banner",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/cookie-banner",
+    "title": "Cookie Banner n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/cookie-category.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/cookie-category",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/cookie-category",
+    "title": "Cookie Category n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/cookie-consent-record.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/cookie-consent-record",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/cookie-consent-record",
+    "title": "Cookie Consent Record n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/data.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/data",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/data",
+    "title": "Data n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/device.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/device",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/device",
+    "title": "Device n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/document-comment.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/document-comment",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/document-comment",
+    "title": "Document Comment n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/document-suggestion.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/document-suggestion",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/document-suggestion",
+    "title": "Document Suggestion n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/document.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/document",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/document",
+    "title": "Document n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/dpia.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/dpia",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/dpia",
+    "title": "DPIA n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/employee-portal.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/employee-portal",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/employee-portal",
+    "title": "Employee Portal n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/evidence.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/evidence",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/evidence",
+    "title": "Evidence n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/execute.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/execute",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/execute",
+    "title": "Execute n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/finding.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/finding",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/finding",
+    "title": "Finding n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/framework.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/framework",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/framework",
+    "title": "Framework n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/index.mdx",
+    "original_route": "/docs/developers/api/n8n/resources",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/index",
+    "title": "n8n resource reference"
+  },
+  {
+    "source": "developers/api/n8n/resources/internal-control.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/internal-control",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/internal-control",
+    "title": "Internal Control n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/obligation.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/obligation",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/obligation",
+    "title": "Obligation n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/organization-context.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/organization-context",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/organization-context",
+    "title": "Organization Context n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/organization.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/organization",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/organization",
+    "title": "Organization n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/processing-activity.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/processing-activity",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/processing-activity",
+    "title": "Processing Activity n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/resource-alias.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/resource-alias",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/resource-alias",
+    "title": "Resource Alias n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/rights-request.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/rights-request",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/rights-request",
+    "title": "Rights Request n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/risk-analysis.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/risk-analysis",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/risk-analysis",
+    "title": "Risk Analysis n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/risk.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/risk",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/risk",
+    "title": "Risk n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/statement-of-applicability.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/statement-of-applicability",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/statement-of-applicability",
+    "title": "Statement of Applicability n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/tag.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/tag",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/tag",
+    "title": "Tag n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/task-activity.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/task-activity",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/task-activity",
+    "title": "Task Activity n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/task-comment.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/task-comment",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/task-comment",
+    "title": "Task Comment n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/task.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/task",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/task",
+    "title": "Task n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/third-party.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/third-party",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/third-party",
+    "title": "Third Party n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/tia.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/tia",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/tia",
+    "title": "TIA n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/tracker-pattern.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/tracker-pattern",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/tracker-pattern",
+    "title": "Tracker Pattern n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/treatment-plan.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/treatment-plan",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/treatment-plan",
+    "title": "Treatment Plan n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/user.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/user",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/user",
+    "title": "User n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/resources/webhook.mdx",
+    "original_route": "/docs/developers/api/n8n/resources/webhook",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/resources/webhook",
+    "title": "Webhook n8n operations"
+  },
+  {
+    "source": "developers/api/n8n/trigger.mdx",
+    "original_route": "/docs/developers/api/n8n/trigger",
+    "candidate_route": "/en/compliance-reference/developers/api/n8n/trigger",
+    "title": "ZebraByte Compliance Trigger for n8n"
+  },
+  {
+    "source": "developers/api/webhooks/delivery-and-recovery.mdx",
+    "original_route": "/docs/developers/api/webhooks/delivery-and-recovery",
+    "candidate_route": "/en/compliance-reference/developers/api/webhooks/delivery-and-recovery",
+    "title": "Webhook Delivery and Recovery"
+  },
+  {
+    "source": "developers/api/webhooks/event-types.mdx",
+    "original_route": "/docs/developers/api/webhooks/event-types",
+    "candidate_route": "/en/compliance-reference/developers/api/webhooks/event-types",
+    "title": "Webhook Event Types"
+  },
+  {
+    "source": "developers/api/webhooks/overview.mdx",
+    "original_route": "/docs/developers/api/webhooks/overview",
+    "candidate_route": "/en/compliance-reference/developers/api/webhooks/overview",
+    "title": "Webhooks Overview"
+  },
+  {
+    "source": "developers/api/webhooks/quickstart.mdx",
+    "original_route": "/docs/developers/api/webhooks/quickstart",
+    "candidate_route": "/en/compliance-reference/developers/api/webhooks/quickstart",
+    "title": "Webhooks Quickstart"
+  },
+  {
+    "source": "developers/api/webhooks/signature-verification.mdx",
+    "original_route": "/docs/developers/api/webhooks/signature-verification",
+    "candidate_route": "/en/compliance-reference/developers/api/webhooks/signature-verification",
+    "title": "Signature Verification"
+  },
+  {
+    "source": "developers/api-overview.mdx",
+    "original_route": "/docs/developers/api-overview",
+    "candidate_route": "/en/compliance-reference/developers/api-overview",
+    "title": "API fundamentals"
+  },
+  {
+    "source": "developers/cli/authentication.mdx",
+    "original_route": "/docs/developers/cli/authentication",
+    "candidate_route": "/en/compliance-reference/developers/cli/authentication",
+    "title": "CLI authentication"
+  },
+  {
+    "source": "developers/cli/autocomplete.mdx",
+    "original_route": "/docs/developers/cli/autocomplete",
+    "candidate_route": "/en/compliance-reference/developers/cli/autocomplete",
+    "title": "CLI autocomplete"
+  },
+  {
+    "source": "developers/cli/commands/access-review.mdx",
+    "original_route": "/docs/developers/cli/commands/access-review",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/access-review",
+    "title": "prb access-review command reference"
+  },
+  {
+    "source": "developers/cli/commands/ai-system.mdx",
+    "original_route": "/docs/developers/cli/commands/ai-system",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/ai-system",
+    "title": "prb ai-system command reference"
+  },
+  {
+    "source": "developers/cli/commands/api.mdx",
+    "original_route": "/docs/developers/cli/commands/api",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/api",
+    "title": "prb api command reference"
+  },
+  {
+    "source": "developers/cli/commands/asset.mdx",
+    "original_route": "/docs/developers/cli/commands/asset",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/asset",
+    "title": "prb asset command reference"
+  },
+  {
+    "source": "developers/cli/commands/audit-log.mdx",
+    "original_route": "/docs/developers/cli/commands/audit-log",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/audit-log",
+    "title": "prb audit-log command reference"
+  },
+  {
+    "source": "developers/cli/commands/audit.mdx",
+    "original_route": "/docs/developers/cli/commands/audit",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/audit",
+    "title": "prb audit command reference"
+  },
+  {
+    "source": "developers/cli/commands/auth.mdx",
+    "original_route": "/docs/developers/cli/commands/auth",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/auth",
+    "title": "prb auth command reference"
+  },
+  {
+    "source": "developers/cli/commands/browse.mdx",
+    "original_route": "/docs/developers/cli/commands/browse",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/browse",
+    "title": "prb browse command reference"
+  },
+  {
+    "source": "developers/cli/commands/business-function.mdx",
+    "original_route": "/docs/developers/cli/commands/business-function",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/business-function",
+    "title": "prb business-function command reference"
+  },
+  {
+    "source": "developers/cli/commands/completion.mdx",
+    "original_route": "/docs/developers/cli/commands/completion",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/completion",
+    "title": "prb completion command reference"
+  },
+  {
+    "source": "developers/cli/commands/compliance-portal.mdx",
+    "original_route": "/docs/developers/cli/commands/compliance-portal",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/compliance-portal",
+    "title": "prb compliance-portal command reference"
+  },
+  {
+    "source": "developers/cli/commands/config.mdx",
+    "original_route": "/docs/developers/cli/commands/config",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/config",
+    "title": "prb config command reference"
+  },
+  {
+    "source": "developers/cli/commands/connector.mdx",
+    "original_route": "/docs/developers/cli/commands/connector",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/connector",
+    "title": "prb connector command reference"
+  },
+  {
+    "source": "developers/cli/commands/consent-record.mdx",
+    "original_route": "/docs/developers/cli/commands/consent-record",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/consent-record",
+    "title": "prb consent-record command reference"
+  },
+  {
+    "source": "developers/cli/commands/context.mdx",
+    "original_route": "/docs/developers/cli/commands/context",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/context",
+    "title": "prb context command reference"
+  },
+  {
+    "source": "developers/cli/commands/control.mdx",
+    "original_route": "/docs/developers/cli/commands/control",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/control",
+    "title": "prb control command reference"
+  },
+  {
+    "source": "developers/cli/commands/cookie-banner.mdx",
+    "original_route": "/docs/developers/cli/commands/cookie-banner",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/cookie-banner",
+    "title": "prb cookie-banner command reference"
+  },
+  {
+    "source": "developers/cli/commands/cookie-category.mdx",
+    "original_route": "/docs/developers/cli/commands/cookie-category",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/cookie-category",
+    "title": "prb cookie-category command reference"
+  },
+  {
+    "source": "developers/cli/commands/datum.mdx",
+    "original_route": "/docs/developers/cli/commands/datum",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/datum",
+    "title": "prb datum command reference"
+  },
+  {
+    "source": "developers/cli/commands/device.mdx",
+    "original_route": "/docs/developers/cli/commands/device",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/device",
+    "title": "prb device command reference"
+  },
+  {
+    "source": "developers/cli/commands/document.mdx",
+    "original_route": "/docs/developers/cli/commands/document",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/document",
+    "title": "prb document command reference"
+  },
+  {
+    "source": "developers/cli/commands/dpia.mdx",
+    "original_route": "/docs/developers/cli/commands/dpia",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/dpia",
+    "title": "prb dpia command reference"
+  },
+  {
+    "source": "developers/cli/commands/employee-portal.mdx",
+    "original_route": "/docs/developers/cli/commands/employee-portal",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/employee-portal",
+    "title": "prb employee-portal command reference"
+  },
+  {
+    "source": "developers/cli/commands/evidence.mdx",
+    "original_route": "/docs/developers/cli/commands/evidence",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/evidence",
+    "title": "prb evidence command reference"
+  },
+  {
+    "source": "developers/cli/commands/file.mdx",
+    "original_route": "/docs/developers/cli/commands/file",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/file",
+    "title": "prb file command reference"
+  },
+  {
+    "source": "developers/cli/commands/finding.mdx",
+    "original_route": "/docs/developers/cli/commands/finding",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/finding",
+    "title": "prb finding command reference"
+  },
+  {
+    "source": "developers/cli/commands/framework.mdx",
+    "original_route": "/docs/developers/cli/commands/framework",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/framework",
+    "title": "prb framework command reference"
+  },
+  {
+    "source": "developers/cli/commands/index.mdx",
+    "original_route": "/docs/developers/cli/commands",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/index",
+    "title": "CLI command reference"
+  },
+  {
+    "source": "developers/cli/commands/internal-control.mdx",
+    "original_route": "/docs/developers/cli/commands/internal-control",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/internal-control",
+    "title": "prb internal-control command reference"
+  },
+  {
+    "source": "developers/cli/commands/obligation.mdx",
+    "original_route": "/docs/developers/cli/commands/obligation",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/obligation",
+    "title": "prb obligation command reference"
+  },
+  {
+    "source": "developers/cli/commands/org.mdx",
+    "original_route": "/docs/developers/cli/commands/org",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/org",
+    "title": "prb org command reference"
+  },
+  {
+    "source": "developers/cli/commands/processing-activity.mdx",
+    "original_route": "/docs/developers/cli/commands/processing-activity",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/processing-activity",
+    "title": "prb processing-activity command reference"
+  },
+  {
+    "source": "developers/cli/commands/resource-alias.mdx",
+    "original_route": "/docs/developers/cli/commands/resource-alias",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/resource-alias",
+    "title": "prb resource-alias command reference"
+  },
+  {
+    "source": "developers/cli/commands/rights-request.mdx",
+    "original_route": "/docs/developers/cli/commands/rights-request",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/rights-request",
+    "title": "prb rights-request command reference"
+  },
+  {
+    "source": "developers/cli/commands/risk-analysis.mdx",
+    "original_route": "/docs/developers/cli/commands/risk-analysis",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/risk-analysis",
+    "title": "prb risk-analysis command reference"
+  },
+  {
+    "source": "developers/cli/commands/risk.mdx",
+    "original_route": "/docs/developers/cli/commands/risk",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/risk",
+    "title": "prb risk command reference"
+  },
+  {
+    "source": "developers/cli/commands/scim.mdx",
+    "original_route": "/docs/developers/cli/commands/scim",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/scim",
+    "title": "prb scim command reference"
+  },
+  {
+    "source": "developers/cli/commands/search.mdx",
+    "original_route": "/docs/developers/cli/commands/search",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/search",
+    "title": "prb search command reference"
+  },
+  {
+    "source": "developers/cli/commands/soa.mdx",
+    "original_route": "/docs/developers/cli/commands/soa",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/soa",
+    "title": "prb soa command reference"
+  },
+  {
+    "source": "developers/cli/commands/tag.mdx",
+    "original_route": "/docs/developers/cli/commands/tag",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/tag",
+    "title": "prb tag command reference"
+  },
+  {
+    "source": "developers/cli/commands/task.mdx",
+    "original_route": "/docs/developers/cli/commands/task",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/task",
+    "title": "prb task command reference"
+  },
+  {
+    "source": "developers/cli/commands/third-party.mdx",
+    "original_route": "/docs/developers/cli/commands/third-party",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/third-party",
+    "title": "prb third-party command reference"
+  },
+  {
+    "source": "developers/cli/commands/tia.mdx",
+    "original_route": "/docs/developers/cli/commands/tia",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/tia",
+    "title": "prb tia command reference"
+  },
+  {
+    "source": "developers/cli/commands/tracker-pattern.mdx",
+    "original_route": "/docs/developers/cli/commands/tracker-pattern",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/tracker-pattern",
+    "title": "prb tracker-pattern command reference"
+  },
+  {
+    "source": "developers/cli/commands/tracker-resource.mdx",
+    "original_route": "/docs/developers/cli/commands/tracker-resource",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/tracker-resource",
+    "title": "prb tracker-resource command reference"
+  },
+  {
+    "source": "developers/cli/commands/treatment-plan.mdx",
+    "original_route": "/docs/developers/cli/commands/treatment-plan",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/treatment-plan",
+    "title": "prb treatment-plan command reference"
+  },
+  {
+    "source": "developers/cli/commands/user.mdx",
+    "original_route": "/docs/developers/cli/commands/user",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/user",
+    "title": "prb user command reference"
+  },
+  {
+    "source": "developers/cli/commands/version.mdx",
+    "original_route": "/docs/developers/cli/commands/version",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/version",
+    "title": "prb version command reference"
+  },
+  {
+    "source": "developers/cli/commands/webhook.mdx",
+    "original_route": "/docs/developers/cli/commands/webhook",
+    "candidate_route": "/en/compliance-reference/developers/cli/commands/webhook",
+    "title": "prb webhook command reference"
+  },
+  {
+    "source": "developers/cli/configuration.mdx",
+    "original_route": "/docs/developers/cli/configuration",
+    "candidate_route": "/en/compliance-reference/developers/cli/configuration",
+    "title": "CLI configuration"
+  },
+  {
+    "source": "developers/cli/overview.mdx",
+    "original_route": "/docs/developers/cli/overview",
+    "candidate_route": "/en/compliance-reference/developers/cli/overview",
+    "title": "ZebraByte Compliance CLI"
+  },
+  {
+    "source": "developers/graphql.mdx",
+    "original_route": "/docs/developers/graphql",
+    "candidate_route": "/en/compliance-reference/developers/graphql",
+    "title": "GraphQL API"
+  },
+  {
+    "source": "developers/index.mdx",
+    "original_route": "/docs/developers",
+    "candidate_route": "/en/compliance-reference/developers/index",
+    "title": "Developers"
+  },
+  {
+    "source": "index.mdx",
+    "original_route": "/docs",
+    "candidate_route": "/en/compliance-reference/index",
+    "title": "ZebraByte Compliance documentation"
+  },
+  {
+    "source": "product/access-review/anthropic.mdx",
+    "original_route": "/docs/product/access-review/anthropic",
+    "candidate_route": "/en/compliance-reference/product/access-review/anthropic",
+    "title": "Anthropic"
+  },
+  {
+    "source": "product/access-review/apollo.mdx",
+    "original_route": "/docs/product/access-review/apollo",
+    "candidate_route": "/en/compliance-reference/product/access-review/apollo",
+    "title": "Apollo.io"
+  },
+  {
+    "source": "product/access-review/attio.mdx",
+    "original_route": "/docs/product/access-review/attio",
+    "candidate_route": "/en/compliance-reference/product/access-review/attio",
+    "title": "Attio"
+  },
+  {
+    "source": "product/access-review/authentik.mdx",
+    "original_route": "/docs/product/access-review/authentik",
+    "candidate_route": "/en/compliance-reference/product/access-review/authentik",
+    "title": "authentik"
+  },
+  {
+    "source": "product/access-review/aws.mdx",
+    "original_route": "/docs/product/access-review/aws",
+    "candidate_route": "/en/compliance-reference/product/access-review/aws",
+    "title": "Amazon Web Services"
+  },
+  {
+    "source": "product/access-review/azure.mdx",
+    "original_route": "/docs/product/access-review/azure",
+    "candidate_route": "/en/compliance-reference/product/access-review/azure",
+    "title": "Microsoft Azure"
+  },
+  {
+    "source": "product/access-review/better-stack.mdx",
+    "original_route": "/docs/product/access-review/better-stack",
+    "candidate_route": "/en/compliance-reference/product/access-review/better-stack",
+    "title": "Better Stack"
+  },
+  {
+    "source": "product/access-review/brevo.mdx",
+    "original_route": "/docs/product/access-review/brevo",
+    "candidate_route": "/en/compliance-reference/product/access-review/brevo",
+    "title": "Brevo"
+  },
+  {
+    "source": "product/access-review/brex.mdx",
+    "original_route": "/docs/product/access-review/brex",
+    "candidate_route": "/en/compliance-reference/product/access-review/brex",
+    "title": "Brex"
+  },
+  {
+    "source": "product/access-review/calcom.mdx",
+    "original_route": "/docs/product/access-review/calcom",
+    "candidate_route": "/en/compliance-reference/product/access-review/calcom",
+    "title": "Cal.com"
+  },
+  {
+    "source": "product/access-review/calendly.mdx",
+    "original_route": "/docs/product/access-review/calendly",
+    "candidate_route": "/en/compliance-reference/product/access-review/calendly",
+    "title": "Calendly"
+  },
+  {
+    "source": "product/access-review/campaigns.mdx",
+    "original_route": "/docs/product/access-review/campaigns",
+    "candidate_route": "/en/compliance-reference/product/access-review/campaigns",
+    "title": "Run an Access Review Campaign"
+  },
+  {
+    "source": "product/access-review/clickhouse.mdx",
+    "original_route": "/docs/product/access-review/clickhouse",
+    "candidate_route": "/en/compliance-reference/product/access-review/clickhouse",
+    "title": "ClickHouse Cloud"
+  },
+  {
+    "source": "product/access-review/cloudflare.mdx",
+    "original_route": "/docs/product/access-review/cloudflare",
+    "candidate_route": "/en/compliance-reference/product/access-review/cloudflare",
+    "title": "Cloudflare"
+  },
+  {
+    "source": "product/access-review/crisp.mdx",
+    "original_route": "/docs/product/access-review/crisp",
+    "candidate_route": "/en/compliance-reference/product/access-review/crisp",
+    "title": "Crisp"
+  },
+  {
+    "source": "product/access-review/csv-sources.mdx",
+    "original_route": "/docs/product/access-review/csv-sources",
+    "candidate_route": "/en/compliance-reference/product/access-review/csv-sources",
+    "title": "Create a CSV Access Source"
+  },
+  {
+    "source": "product/access-review/cursor.mdx",
+    "original_route": "/docs/product/access-review/cursor",
+    "candidate_route": "/en/compliance-reference/product/access-review/cursor",
+    "title": "Review Cursor access in ZebraByte Compliance"
+  },
+  {
+    "source": "product/access-review/datadog.mdx",
+    "original_route": "/docs/product/access-review/datadog",
+    "candidate_route": "/en/compliance-reference/product/access-review/datadog",
+    "title": "Datadog"
+  },
+  {
+    "source": "product/access-review/daytona.mdx",
+    "original_route": "/docs/product/access-review/daytona",
+    "candidate_route": "/en/compliance-reference/product/access-review/daytona",
+    "title": "Daytona"
+  },
+  {
+    "source": "product/access-review/deepgram.mdx",
+    "original_route": "/docs/product/access-review/deepgram",
+    "candidate_route": "/en/compliance-reference/product/access-review/deepgram",
+    "title": "Deepgram"
+  },
+  {
+    "source": "product/access-review/directory.mdx",
+    "original_route": "/docs/product/access-review/directory",
+    "candidate_route": "/en/compliance-reference/product/access-review/directory",
+    "title": "Connector Directory"
+  },
+  {
+    "source": "product/access-review/dotfile.mdx",
+    "original_route": "/docs/product/access-review/dotfile",
+    "candidate_route": "/en/compliance-reference/product/access-review/dotfile",
+    "title": "Dotfile"
+  },
+  {
+    "source": "product/access-review/elastic-cloud.mdx",
+    "original_route": "/docs/product/access-review/elastic-cloud",
+    "candidate_route": "/en/compliance-reference/product/access-review/elastic-cloud",
+    "title": "Elastic Cloud"
+  },
+  {
+    "source": "product/access-review/elevenlabs.mdx",
+    "original_route": "/docs/product/access-review/elevenlabs",
+    "candidate_route": "/en/compliance-reference/product/access-review/elevenlabs",
+    "title": "ElevenLabs"
+  },
+  {
+    "source": "product/access-review/front.mdx",
+    "original_route": "/docs/product/access-review/front",
+    "candidate_route": "/en/compliance-reference/product/access-review/front",
+    "title": "Front"
+  },
+  {
+    "source": "product/access-review/gcp.mdx",
+    "original_route": "/docs/product/access-review/gcp",
+    "candidate_route": "/en/compliance-reference/product/access-review/gcp",
+    "title": "Google Cloud"
+  },
+  {
+    "source": "product/access-review/github.mdx",
+    "original_route": "/docs/product/access-review/github",
+    "candidate_route": "/en/compliance-reference/product/access-review/github",
+    "title": "GitHub"
+  },
+  {
+    "source": "product/access-review/grafana.mdx",
+    "original_route": "/docs/product/access-review/grafana",
+    "candidate_route": "/en/compliance-reference/product/access-review/grafana",
+    "title": "Grafana"
+  },
+  {
+    "source": "product/access-review/hubspot.mdx",
+    "original_route": "/docs/product/access-review/hubspot",
+    "candidate_route": "/en/compliance-reference/product/access-review/hubspot",
+    "title": "HubSpot"
+  },
+  {
+    "source": "product/access-review/incident-io.mdx",
+    "original_route": "/docs/product/access-review/incident-io",
+    "candidate_route": "/en/compliance-reference/product/access-review/incident-io",
+    "title": "incident.io"
+  },
+  {
+    "source": "product/access-review/integration-security.mdx",
+    "original_route": "/docs/product/access-review/integration-security",
+    "candidate_route": "/en/compliance-reference/product/access-review/integration-security",
+    "title": "How ZebraByte Compliance Protects Integration Credentials"
+  },
+  {
+    "source": "product/access-review/langfuse.mdx",
+    "original_route": "/docs/product/access-review/langfuse",
+    "candidate_route": "/en/compliance-reference/product/access-review/langfuse",
+    "title": "Langfuse"
+  },
+  {
+    "source": "product/access-review/mercury.mdx",
+    "original_route": "/docs/product/access-review/mercury",
+    "candidate_route": "/en/compliance-reference/product/access-review/mercury",
+    "title": "Mercury"
+  },
+  {
+    "source": "product/access-review/metabase.mdx",
+    "original_route": "/docs/product/access-review/metabase",
+    "candidate_route": "/en/compliance-reference/product/access-review/metabase",
+    "title": "Metabase"
+  },
+  {
+    "source": "product/access-review/mongodb-atlas.mdx",
+    "original_route": "/docs/product/access-review/mongodb-atlas",
+    "candidate_route": "/en/compliance-reference/product/access-review/mongodb-atlas",
+    "title": "MongoDB Atlas"
+  },
+  {
+    "source": "product/access-review/neon.mdx",
+    "original_route": "/docs/product/access-review/neon",
+    "candidate_route": "/en/compliance-reference/product/access-review/neon",
+    "title": "Neon"
+  },
+  {
+    "source": "product/access-review/new-relic.mdx",
+    "original_route": "/docs/product/access-review/new-relic",
+    "candidate_route": "/en/compliance-reference/product/access-review/new-relic",
+    "title": "New Relic"
+  },
+  {
+    "source": "product/access-review/nuki.mdx",
+    "original_route": "/docs/product/access-review/nuki",
+    "candidate_route": "/en/compliance-reference/product/access-review/nuki",
+    "title": "Nuki"
+  },
+  {
+    "source": "product/access-review/okta.mdx",
+    "original_route": "/docs/product/access-review/okta",
+    "candidate_route": "/en/compliance-reference/product/access-review/okta",
+    "title": "Okta"
+  },
+  {
+    "source": "product/access-review/one-password.mdx",
+    "original_route": "/docs/product/access-review/one-password",
+    "candidate_route": "/en/compliance-reference/product/access-review/one-password",
+    "title": "1Password"
+  },
+  {
+    "source": "product/access-review/openai.mdx",
+    "original_route": "/docs/product/access-review/openai",
+    "candidate_route": "/en/compliance-reference/product/access-review/openai",
+    "title": "OpenAI"
+  },
+  {
+    "source": "product/access-review/openrouter.mdx",
+    "original_route": "/docs/product/access-review/openrouter",
+    "candidate_route": "/en/compliance-reference/product/access-review/openrouter",
+    "title": "OpenRouter"
+  },
+  {
+    "source": "product/access-review/overview.mdx",
+    "original_route": "/docs/product/access-review/overview",
+    "candidate_route": "/en/compliance-reference/product/access-review/overview",
+    "title": "Access Reviews Overview"
+  },
+  {
+    "source": "product/access-review/ovhcloud.mdx",
+    "original_route": "/docs/product/access-review/ovhcloud",
+    "candidate_route": "/en/compliance-reference/product/access-review/ovhcloud",
+    "title": "OVHcloud"
+  },
+  {
+    "source": "product/access-review/planetscale.mdx",
+    "original_route": "/docs/product/access-review/planetscale",
+    "candidate_route": "/en/compliance-reference/product/access-review/planetscale",
+    "title": "PlanetScale"
+  },
+  {
+    "source": "product/access-review/pylon.mdx",
+    "original_route": "/docs/product/access-review/pylon",
+    "candidate_route": "/en/compliance-reference/product/access-review/pylon",
+    "title": "Pylon"
+  },
+  {
+    "source": "product/access-review/qovery.mdx",
+    "original_route": "/docs/product/access-review/qovery",
+    "candidate_route": "/en/compliance-reference/product/access-review/qovery",
+    "title": "Qovery"
+  },
+  {
+    "source": "product/access-review/railway.mdx",
+    "original_route": "/docs/product/access-review/railway",
+    "candidate_route": "/en/compliance-reference/product/access-review/railway",
+    "title": "Railway"
+  },
+  {
+    "source": "product/access-review/render.mdx",
+    "original_route": "/docs/product/access-review/render",
+    "candidate_route": "/en/compliance-reference/product/access-review/render",
+    "title": "Render"
+  },
+  {
+    "source": "product/access-review/resend.mdx",
+    "original_route": "/docs/product/access-review/resend",
+    "candidate_route": "/en/compliance-reference/product/access-review/resend",
+    "title": "Resend"
+  },
+  {
+    "source": "product/access-review/retool.mdx",
+    "original_route": "/docs/product/access-review/retool",
+    "candidate_route": "/en/compliance-reference/product/access-review/retool",
+    "title": "Retool"
+  },
+  {
+    "source": "product/access-review/scaleway.mdx",
+    "original_route": "/docs/product/access-review/scaleway",
+    "candidate_route": "/en/compliance-reference/product/access-review/scaleway",
+    "title": "Scaleway"
+  },
+  {
+    "source": "product/access-review/segment.mdx",
+    "original_route": "/docs/product/access-review/segment",
+    "candidate_route": "/en/compliance-reference/product/access-review/segment",
+    "title": "Segment"
+  },
+  {
+    "source": "product/access-review/sendgrid.mdx",
+    "original_route": "/docs/product/access-review/sendgrid",
+    "candidate_route": "/en/compliance-reference/product/access-review/sendgrid",
+    "title": "SendGrid"
+  },
+  {
+    "source": "product/access-review/signoz.mdx",
+    "original_route": "/docs/product/access-review/signoz",
+    "candidate_route": "/en/compliance-reference/product/access-review/signoz",
+    "title": "SigNoz"
+  },
+  {
+    "source": "product/access-review/slack.mdx",
+    "original_route": "/docs/product/access-review/slack",
+    "candidate_route": "/en/compliance-reference/product/access-review/slack",
+    "title": "Slack"
+  },
+  {
+    "source": "product/access-review/supabase.mdx",
+    "original_route": "/docs/product/access-review/supabase",
+    "candidate_route": "/en/compliance-reference/product/access-review/supabase",
+    "title": "Supabase"
+  },
+  {
+    "source": "product/access-review/tailscale.mdx",
+    "original_route": "/docs/product/access-review/tailscale",
+    "candidate_route": "/en/compliance-reference/product/access-review/tailscale",
+    "title": "Tailscale"
+  },
+  {
+    "source": "product/access-review/tally.mdx",
+    "original_route": "/docs/product/access-review/tally",
+    "candidate_route": "/en/compliance-reference/product/access-review/tally",
+    "title": "Tally"
+  },
+  {
+    "source": "product/access-review/twingate.mdx",
+    "original_route": "/docs/product/access-review/twingate",
+    "candidate_route": "/en/compliance-reference/product/access-review/twingate",
+    "title": "Twingate"
+  },
+  {
+    "source": "product/access-review/unifi.mdx",
+    "original_route": "/docs/product/access-review/unifi",
+    "candidate_route": "/en/compliance-reference/product/access-review/unifi",
+    "title": "UniFi"
+  },
+  {
+    "source": "product/access-review/upcloud.mdx",
+    "original_route": "/docs/product/access-review/upcloud",
+    "candidate_route": "/en/compliance-reference/product/access-review/upcloud",
+    "title": "UpCloud"
+  },
+  {
+    "source": "product/access-review/yousign.mdx",
+    "original_route": "/docs/product/access-review/yousign",
+    "candidate_route": "/en/compliance-reference/product/access-review/yousign",
+    "title": "Yousign"
+  },
+  {
+    "source": "product/assets-and-obligations.mdx",
+    "original_route": "/docs/product/assets-and-obligations",
+    "candidate_route": "/en/compliance-reference/product/assets-and-obligations",
+    "title": "Assets and obligations"
+  },
+  {
+    "source": "product/audit-log.mdx",
+    "original_route": "/docs/product/audit-log",
+    "candidate_route": "/en/compliance-reference/product/audit-log",
+    "title": "Audit log"
+  },
+  {
+    "source": "product/audits-and-findings.mdx",
+    "original_route": "/docs/product/audits-and-findings",
+    "candidate_route": "/en/compliance-reference/product/audits-and-findings",
+    "title": "Audits and findings"
+  },
+  {
+    "source": "product/compliance-portal/branding-and-domains.mdx",
+    "original_route": "/docs/product/compliance-portal/branding-and-domains",
+    "candidate_route": "/en/compliance-reference/product/compliance-portal/branding-and-domains",
+    "title": "Branding"
+  },
+  {
+    "source": "product/compliance-portal/commitments.mdx",
+    "original_route": "/docs/product/compliance-portal/commitments",
+    "candidate_route": "/en/compliance-reference/product/compliance-portal/commitments",
+    "title": "Commitments"
+  },
+  {
+    "source": "product/compliance-portal/multiple-portals.mdx",
+    "original_route": "/docs/product/compliance-portal/multiple-portals",
+    "candidate_route": "/en/compliance-reference/product/compliance-portal/multiple-portals",
+    "title": "Multiple portals"
+  },
+  {
+    "source": "product/compliance-portal/permissions-and-integrations.mdx",
+    "original_route": "/docs/product/compliance-portal/permissions-and-integrations",
+    "candidate_route": "/en/compliance-reference/product/compliance-portal/permissions-and-integrations",
+    "title": "Permissions and integrations"
+  },
+  {
+    "source": "product/compliance-portal/publishing-content.mdx",
+    "original_route": "/docs/product/compliance-portal/publishing-content",
+    "candidate_route": "/en/compliance-reference/product/compliance-portal/publishing-content",
+    "title": "Publishing content"
+  },
+  {
+    "source": "product/compliance-portal/quickstart.mdx",
+    "original_route": "/docs/product/compliance-portal/quickstart",
+    "candidate_route": "/en/compliance-reference/product/compliance-portal/quickstart",
+    "title": "Compliance Portal quickstart"
+  },
+  {
+    "source": "product/compliance-portal/rights-requests.mdx",
+    "original_route": "/docs/product/compliance-portal/rights-requests",
+    "candidate_route": "/en/compliance-reference/product/compliance-portal/rights-requests",
+    "title": "Rights requests"
+  },
+  {
+    "source": "product/compliance-portal/seo-and-discoverability.mdx",
+    "original_route": "/docs/product/compliance-portal/seo-and-discoverability",
+    "candidate_route": "/en/compliance-reference/product/compliance-portal/seo-and-discoverability",
+    "title": "SEO and discoverability"
+  },
+  {
+    "source": "product/compliance-portal/subprocessors.mdx",
+    "original_route": "/docs/product/compliance-portal/subprocessors",
+    "candidate_route": "/en/compliance-reference/product/compliance-portal/subprocessors",
+    "title": "Publish subprocessors"
+  },
+  {
+    "source": "product/compliance-portal/updates-and-mailing-list.mdx",
+    "original_route": "/docs/product/compliance-portal/updates-and-mailing-list",
+    "candidate_route": "/en/compliance-reference/product/compliance-portal/updates-and-mailing-list",
+    "title": "Updates and mailing list"
+  },
+  {
+    "source": "product/compliance-portal/visitor-access-and-nda.mdx",
+    "original_route": "/docs/product/compliance-portal/visitor-access-and-nda",
+    "candidate_route": "/en/compliance-reference/product/compliance-portal/visitor-access-and-nda",
+    "title": "Visitor access and NDA"
+  },
+  {
+    "source": "product/compliance-portal.mdx",
+    "original_route": "/docs/product/compliance-portal",
+    "candidate_route": "/en/compliance-reference/product/compliance-portal",
+    "title": "Compliance Portal"
+  },
+  {
+    "source": "product/compliance-program.mdx",
+    "original_route": "/docs/product/compliance-program",
+    "candidate_route": "/en/compliance-reference/product/compliance-program",
+    "title": "Compliance program"
+  },
+  {
+    "source": "product/cookie-banner/blocking-resources.mdx",
+    "original_route": "/docs/product/cookie-banner/blocking-resources",
+    "candidate_route": "/en/compliance-reference/product/cookie-banner/blocking-resources",
+    "title": "Blocking Third-Party Resources"
+  },
+  {
+    "source": "product/cookie-banner/consent-manager.mdx",
+    "original_route": "/docs/product/cookie-banner/consent-manager",
+    "candidate_route": "/en/compliance-reference/product/cookie-banner/consent-manager",
+    "title": "Consent Manager API"
+  },
+  {
+    "source": "product/cookie-banner/geolocation.mdx",
+    "original_route": "/docs/product/cookie-banner/geolocation",
+    "candidate_route": "/en/compliance-reference/product/cookie-banner/geolocation",
+    "title": "Geolocation and Regulations"
+  },
+  {
+    "source": "product/cookie-banner/javascript-sdk.mdx",
+    "original_route": "/docs/product/cookie-banner/javascript-sdk",
+    "candidate_route": "/en/compliance-reference/product/cookie-banner/javascript-sdk",
+    "title": "JavaScript SDK"
+  },
+  {
+    "source": "product/cookie-banner/overview.mdx",
+    "original_route": "/docs/product/cookie-banner/overview",
+    "candidate_route": "/en/compliance-reference/product/cookie-banner/overview",
+    "title": "Cookie consent"
+  },
+  {
+    "source": "product/cookie-banner/quickstart.mdx",
+    "original_route": "/docs/product/cookie-banner/quickstart",
+    "candidate_route": "/en/compliance-reference/product/cookie-banner/quickstart",
+    "title": "Cookie Banner Quickstart"
+  },
+  {
+    "source": "product/cookie-banner/react.mdx",
+    "original_route": "/docs/product/cookie-banner/react",
+    "candidate_route": "/en/compliance-reference/product/cookie-banner/react",
+    "title": "React Integration"
+  },
+  {
+    "source": "product/cookie-banner/theming.mdx",
+    "original_route": "/docs/product/cookie-banner/theming",
+    "candidate_route": "/en/compliance-reference/product/cookie-banner/theming",
+    "title": "Theming"
+  },
+  {
+    "source": "product/device-agent/commands.mdx",
+    "original_route": "/docs/product/device-agent/commands",
+    "candidate_route": "/en/compliance-reference/product/device-agent/commands",
+    "title": "Device Agent Commands"
+  },
+  {
+    "source": "product/device-agent/freebsd.mdx",
+    "original_route": "/docs/product/device-agent/freebsd",
+    "candidate_route": "/en/compliance-reference/product/device-agent/freebsd",
+    "title": "FreeBSD"
+  },
+  {
+    "source": "product/device-agent/install.mdx",
+    "original_route": "/docs/product/device-agent/install",
+    "candidate_route": "/en/compliance-reference/product/device-agent/install",
+    "title": "Install Device Agent"
+  },
+  {
+    "source": "product/device-agent/linux.mdx",
+    "original_route": "/docs/product/device-agent/linux",
+    "candidate_route": "/en/compliance-reference/product/device-agent/linux",
+    "title": "Linux"
+  },
+  {
+    "source": "product/device-agent/macos.mdx",
+    "original_route": "/docs/product/device-agent/macos",
+    "candidate_route": "/en/compliance-reference/product/device-agent/macos",
+    "title": "macOS"
+  },
+  {
+    "source": "product/device-agent/overview.mdx",
+    "original_route": "/docs/product/device-agent/overview",
+    "candidate_route": "/en/compliance-reference/product/device-agent/overview",
+    "title": "Device Agent Overview"
+  },
+  {
+    "source": "product/device-agent/security.mdx",
+    "original_route": "/docs/product/device-agent/security",
+    "candidate_route": "/en/compliance-reference/product/device-agent/security",
+    "title": "Security"
+  },
+  {
+    "source": "product/device-agent/windows.mdx",
+    "original_route": "/docs/product/device-agent/windows",
+    "candidate_route": "/en/compliance-reference/product/device-agent/windows",
+    "title": "Windows"
+  },
+  {
+    "source": "product/document-management.mdx",
+    "original_route": "/docs/product/document-management",
+    "candidate_route": "/en/compliance-reference/product/document-management",
+    "title": "Document management"
+  },
+  {
+    "source": "product/employee-portal.mdx",
+    "original_route": "/docs/product/employee-portal",
+    "candidate_route": "/en/compliance-reference/product/employee-portal",
+    "title": "Employee portal"
+  },
+  {
+    "source": "product/getting-started/choose-deployment.mdx",
+    "original_route": "/docs/product/getting-started/choose-deployment",
+    "candidate_route": "/en/compliance-reference/product/getting-started/choose-deployment",
+    "title": "Choose a deployment"
+  },
+  {
+    "source": "product/getting-started/cloud-first-steps.mdx",
+    "original_route": "/docs/product/getting-started/cloud-first-steps",
+    "candidate_route": "/en/compliance-reference/product/getting-started/cloud-first-steps",
+    "title": "First steps with ZebraByte Compliance Cloud"
+  },
+  {
+    "source": "product/getting-started/core-concepts.mdx",
+    "original_route": "/docs/product/getting-started/core-concepts",
+    "candidate_route": "/en/compliance-reference/product/getting-started/core-concepts",
+    "title": "Core concepts"
+  },
+  {
+    "source": "product/getting-started/first-organization-and-framework.mdx",
+    "original_route": "/docs/product/getting-started/first-organization-and-framework",
+    "candidate_route": "/en/compliance-reference/product/getting-started/first-organization-and-framework",
+    "title": "Set up your first organization and framework"
+  },
+  {
+    "source": "product/getting-started/glossary.mdx",
+    "original_route": "/docs/product/getting-started/glossary",
+    "candidate_route": "/en/compliance-reference/product/getting-started/glossary",
+    "title": "Glossary"
+  },
+  {
+    "source": "product/getting-started/index.mdx",
+    "original_route": "/docs/product/getting-started",
+    "candidate_route": "/en/compliance-reference/product/getting-started/index",
+    "title": "Get started"
+  },
+  {
+    "source": "product/getting-started/product-overview.mdx",
+    "original_route": "/docs/product/getting-started/product-overview",
+    "candidate_route": "/en/compliance-reference/product/getting-started/product-overview",
+    "title": "Product overview"
+  },
+  {
+    "source": "product/getting-started/quickstart.mdx",
+    "original_route": "/docs/product/getting-started/quickstart",
+    "candidate_route": "/en/compliance-reference/product/getting-started/quickstart",
+    "title": "Self-Hosted Quickstart"
+  },
+  {
+    "source": "product/identity-and-access.mdx",
+    "original_route": "/docs/product/identity-and-access",
+    "candidate_route": "/en/compliance-reference/product/identity-and-access",
+    "title": "Identity and access"
+  },
+  {
+    "source": "product/index.mdx",
+    "original_route": "/docs/product",
+    "candidate_route": "/en/compliance-reference/product/index",
+    "title": "Use ZebraByte Compliance"
+  },
+  {
+    "source": "product/notifications.mdx",
+    "original_route": "/docs/product/notifications",
+    "candidate_route": "/en/compliance-reference/product/notifications",
+    "title": "Notifications"
+  },
+  {
+    "source": "product/privacy-management.mdx",
+    "original_route": "/docs/product/privacy-management",
+    "candidate_route": "/en/compliance-reference/product/privacy-management",
+    "title": "Privacy management"
+  },
+  {
+    "source": "product/risk-management/first-risk.mdx",
+    "original_route": "/docs/product/risk-management/first-risk",
+    "candidate_route": "/en/compliance-reference/product/risk-management/first-risk",
+    "title": "Record and review a risk"
+  },
+  {
+    "source": "product/risk-management.mdx",
+    "original_route": "/docs/product/risk-management",
+    "candidate_route": "/en/compliance-reference/product/risk-management",
+    "title": "Risk management in ZebraByte Compliance"
+  },
+  {
+    "source": "product/roles-and-permissions.mdx",
+    "original_route": "/docs/product/roles-and-permissions",
+    "candidate_route": "/en/compliance-reference/product/roles-and-permissions",
+    "title": "Roles and permissions"
+  },
+  {
+    "source": "product/scim/google-workspace.mdx",
+    "original_route": "/docs/product/scim/google-workspace",
+    "candidate_route": "/en/compliance-reference/product/scim/google-workspace",
+    "title": "Google Workspace SCIM Bridge"
+  },
+  {
+    "source": "product/scim/microsoft-365.mdx",
+    "original_route": "/docs/product/scim/microsoft-365",
+    "candidate_route": "/en/compliance-reference/product/scim/microsoft-365",
+    "title": "Microsoft 365 SCIM"
+  },
+  {
+    "source": "product/scim/okta.mdx",
+    "original_route": "/docs/product/scim/okta",
+    "candidate_route": "/en/compliance-reference/product/scim/okta",
+    "title": "Okta SCIM"
+  },
+  {
+    "source": "product/scim/overview.mdx",
+    "original_route": "/docs/product/scim/overview",
+    "candidate_route": "/en/compliance-reference/product/scim/overview",
+    "title": "SCIM provisioning"
+  },
+  {
+    "source": "product/sso/google-workspace.mdx",
+    "original_route": "/docs/product/sso/google-workspace",
+    "candidate_route": "/en/compliance-reference/product/sso/google-workspace",
+    "title": "Google Workspace SSO"
+  },
+  {
+    "source": "product/sso/microsoft-entra-id.mdx",
+    "original_route": "/docs/product/sso/microsoft-entra-id",
+    "candidate_route": "/en/compliance-reference/product/sso/microsoft-entra-id",
+    "title": "Microsoft Entra ID SSO"
+  },
+  {
+    "source": "product/sso/okta.mdx",
+    "original_route": "/docs/product/sso/okta",
+    "candidate_route": "/en/compliance-reference/product/sso/okta",
+    "title": "Okta SSO"
+  },
+  {
+    "source": "product/sso/overview.mdx",
+    "original_route": "/docs/product/sso/overview",
+    "candidate_route": "/en/compliance-reference/product/sso/overview",
+    "title": "Single sign-on"
+  },
+  {
+    "source": "product/tasks/overview.mdx",
+    "original_route": "/docs/product/tasks/overview",
+    "candidate_route": "/en/compliance-reference/product/tasks/overview",
+    "title": "Tasks"
+  },
+  {
+    "source": "product/third-party-management.mdx",
+    "original_route": "/docs/product/third-party-management",
+    "candidate_route": "/en/compliance-reference/product/third-party-management",
+    "title": "Third-party management"
+  }
+]
