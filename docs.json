@@ -1,6 +1,6 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
+  "theme": "luma",
   "name": "ZebraByte",
   "description": "Documentație oficială ZebraByte: Compliance, Cybersecurity și Hosting. Ghiduri de produs și referințe tehnice.",
   "colors": {
@@ -14,14 +14,18 @@
   },
   "favicon": "/images/iconZebraByte.png",
   "fonts": {
-    "family": "Geist"
+    "heading": {
+      "family": "Inter"
+    },
+    "body": {
+      "family": "Inter"
+    }
   },
   "icons": {
     "library": "lucide"
   },
   "appearance": {
-    "default": "system",
-    "strict": false
+    "default": "system"
   },
   "background": {
     "color": {
