@@ -26,20 +26,36 @@ navigation:
     contents:
       - page: Introducere
         path: ./pages/ro/introduction.mdx
+      - page: Acces și suport
+        path: ./pages/ro/account-support.mdx
       - page: Managed Compliance
         path: ./pages/ro/compliance.mdx
+      - page: Fluxuri de conformitate
+        path: ./pages/ro/compliance-workflows.mdx
       - page: Managed Cybersecurity
         path: ./pages/ro/cybersecurity.mdx
       - page: Managed Hosting
         path: ./pages/ro/hosting.mdx
+      - page: API și integrări
+        path: ./pages/ro/developers.mdx
+      - page: Enterprise și găzduire proprie
+        path: ./pages/ro/enterprise.mdx
   - section: English
     slug: en
     contents:
       - page: Introduction
         path: ./pages/en/introduction.mdx
+      - page: Account and support
+        path: ./pages/en/account-support.mdx
       - page: Managed Compliance
         path: ./pages/en/compliance.mdx
+      - page: Compliance workflows
+        path: ./pages/en/compliance-workflows.mdx
       - page: Managed Cybersecurity
         path: ./pages/en/cybersecurity.mdx
       - page: Managed Hosting
         path: ./pages/en/hosting.mdx
+      - page: API and integrations
+        path: ./pages/en/developers.mdx
+      - page: Enterprise and self-hosting
+        path: ./pages/en/enterprise.mdx
