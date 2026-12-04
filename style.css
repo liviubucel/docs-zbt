@@ -1,0 +1,6 @@
+:root { --sidebar-width: 18rem; --content-width: 860px; }
+#content { line-height: 1.72; }
+.card { border-radius: 14px; transition: border-color .16s ease, box-shadow .16s ease; }
+.card:hover { box-shadow: 0 4px 18px rgb(9 45 30 / 7%); }
+html.dark .card:hover { box-shadow: 0 4px 18px rgb(0 0 0 / 25%); }
+@media (prefers-reduced-motion: reduce) { .card { transition: none; } }

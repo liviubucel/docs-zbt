@@ -1,0 +1,77 @@
+---
+title: Attio
+description: Connect Attio as an access review source using OAuth or an access token
+  so ZebraByte Compliance can list your Attio workspace members and their access levels.
+---
+
+
+> **Documentation migration — early access.** This guide is adapted from the upstream Probo documentation. Feature availability depends on your ZebraByte service and version. Use [ZebraByte Compliance](https://app.zebrabyte.ro/) for your account; upstream example endpoints and service details are not ZebraByte service commitments.
+
+ZebraByte Compliance reads your Attio workspace members through the Attio API so you can review who has access. Connecting with **OAuth** is the recommended method and requires no token management. An access token is also available if you would rather not authorize an OAuth connection.
+
+<Warning>
+The credential must grant **User Management** at **Read** or **Read-write**. Attio sets permissions per resource and defaults every one to **Disabled**. A token created without User Management authenticates, and Attio then refuses the members endpoint.
+</Warning>
+## Prerequisites
+
+- ZebraByte Compliance organization administrator access
+- Attio workspace administrator access, which is what Attio requires to create an access token and grant it scopes
+
+## Collected Fields
+
+
+| ZebraByte Compliance field | Attio field                                              | Notes                                                                                                       |
+| ----------- | -------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| Name        | `first_name`, `last_name`                                | Joined into one display name                                                                                |
+| Email       | `email_address`                                          |                                                                                                             |
+| Role        | `access_level`                                           | Displayed as `Admin` or `Member`. A suspended member has no role: Attio replaces the level with `suspended` |
+| Admin       | `access_level`                                           | Flagged as administrator when the access level is `admin`                                                   |
+| Status      | `access_level`                                           | Attio has no separate status field. ZebraByte Compliance reports a member whose access level is `suspended` as inactive    |
+| MFA         | Not supported |                                                                                                             |
+| Last login  | Not supported |                                                                                                             |
+| External ID | `id.workspace_member_id`                                 | The member's Attio workspace member ID; stable identifier used to track the account across reviews          |
+| Created at  | `created_at`                                             | When the member joined the workspace                                                                        |
+
+Attio does not delete workspace members. When a member loses access, Attio sets the access level to `suspended` and keeps the record, so the seat appears in your campaign as an inactive account. Attio also replaces the level the member held, so a suspended member has no role.
+
+ZebraByte Compliance does not include unaccepted invitations. Attio exposes pending invitations only through its SCIM interface, which requires an Enterprise entitlement, so review invitations in Attio directly.
+
+## Connect Attio
+
+### Option A: Connect with Attio (recommended)
+
+
+
+1. In ZebraByte Compliance, go to **Settings** > **Connectors** and click **Add more** to open the **Marketplace**.
+2. Find **Attio** and open it. If ZebraByte Compliance asks how to connect, choose **OAuth**.
+3. Enter a **Name** for the connection (e.g. `main`) and click **Connect**.
+4. Sign in to Attio and authorize ZebraByte Compliance. ZebraByte Compliance needs **`user_management:read`** to list workspace members. Attio grants permissions from the ZebraByte Compliance app's own configuration rather than from the authorization request.
+5. Go to **Access Review** > **Sources**, click **Add sources**, tick **Attio**, and click **Add**.
+
+
+
+### Option B: Access Token
+
+![Attio new access token dialog with User Management set to Read](/images/probo-docs/access-review/attio-create-api-key.webp)
+
+
+
+1. In Attio, go to **Settings** > **Developers** and open the **Access tokens** tab.
+2. Click **Create access token**, or **New access token** if the workspace already has one.
+3. Name it (e.g. `Probo Access Review`).
+4. Set **User Management** to **Read**. Leave every other permission on **Disabled**.
+5. Click **Save**, then copy the token with the copy button next to it.
+6. In ZebraByte Compliance, go to **Settings** > **Connectors** and click **Add more** to open the **Marketplace**.
+7. Find **Attio** and open it. If ZebraByte Compliance asks how to connect, choose **API key**.
+8. Enter a **Name** for the connection (e.g. `main`), paste the token into **API key**, and click **Connect**.
+9. Go to **Access Review** > **Sources**, click **Add sources**, tick **Attio**, and click **Add**.
+
+
+
+ZebraByte Compliance names the source after your Attio workspace and pulls its members into your campaigns.
+
+## Troubleshooting
+
+- **Token rejected.** Attio returns an authentication error for a token that was revoked, deleted, or copied incompletely. Confirm the token still appears under **Settings** > **Developers** > **Access tokens** and copy it again with the copy button rather than by hand.
+- **Token accepted but the connection still fails.** The token is valid but has no **User Management** permission, so Attio refuses the members endpoint. ZebraByte Compliance does not repeat Attio's explanation, so the missing permission is not named in the error. Attio defaults every permission to **Disabled**, so this is the usual outcome of creating a token and clicking straight through. Set **User Management** to **Read** on the token.
+- **A former colleague still appears.** Attio keeps suspended members so past activity stays attributable. ZebraByte Compliance reports them with an inactive status and no role. Suspend the member in Attio and the next campaign picks up the change; a campaign already under review keeps the entries it snapshotted.

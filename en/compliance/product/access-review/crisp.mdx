@@ -1,0 +1,88 @@
+---
+title: Crisp
+description: Connect Crisp as an access review source by installing the ZebraByte
+  Compliance Access Review plugin from ZebraByte Compliance, then approving it on
+  the Crisp website you want to review.
+---
+
+
+> **Documentation migration — early access.** This guide is adapted from the upstream Probo documentation. Feature availability depends on your ZebraByte service and version. Use [ZebraByte Compliance](https://app.zebrabyte.ro/) for your account; upstream example endpoints and service details are not ZebraByte service commitments.
+
+ZebraByte Compliance reads your Crisp website's operators (your team members, not your visitors) through the Crisp plugin API so you can review who has access.
+
+<Warning>
+This connector asks you for no API key. You do not create a credential or paste a value anywhere. ZebraByte Compliance connects through its own Crisp Marketplace plugin. You start the connection in ZebraByte Compliance and approve the plugin on the Crisp website you want to review, and Crisp sends you back to ZebraByte Compliance. ZebraByte Compliance confirms the installation with Crisp before the connection completes, so only someone who can approve a plugin on that website can create a connection.
+</Warning>
+## Prerequisites
+
+- ZebraByte Compliance organization administrator access
+- Access to the Crisp website you want to review, with rights to install a plugin on it (Crisp operators are either Owner or Member)
+- A Crisp account you are already signed in to, so the approval screen can list the websites you can choose from
+
+## Collected Fields
+
+The ZebraByte Compliance column lists every field shown in the review. The Crisp column shows the operator field ZebraByte Compliance reads or marks a field as **Not supported** when Crisp does not provide it. ZebraByte Compliance also records each operator's job title from `title`.
+
+| ZebraByte Compliance field | Crisp field                                              | Notes                                                                                                                                       |
+| ----------- | -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Name        | `first_name` and `last_name`                             | Falls back to the email                                                                                                                     |
+| Email       | `email`                                                  | An operator with no email is skipped                                                                                                        |
+| Role        | `role`                                                   | `owner` becomes Owner and `member` becomes Member, ignoring case. Any other value is kept as sent, after trimming. A blank role yields none |
+| Admin       | `role`                                                   | Flagged as an administrator when `role` is `owner`                                                                                          |
+| Status      | Not supported |                                                                                                                                             |
+| MFA         | `has_token`                                              | Enabled when true, Disabled when false, Unknown when absent                                                                                 |
+| Last login  | Not supported |                                                                                                                                             |
+| External ID | `user_id`                                                | Stable identifier used to track the account across reviews                                                                                  |
+| Created at  | Not supported |                                                                                                                                             |
+
+ZebraByte Compliance lists joined operators only. Operators who were invited but have not accepted, and Crisp Marketplace plugin developers attached to the website, both come back from the same Crisp endpoint, and ZebraByte Compliance leaves them out of the review.
+
+## Step 1: Start the Install from ZebraByte Compliance
+
+
+
+1. In ZebraByte Compliance, go to **Settings** > **Connectors** and click **Add more** to open the **Marketplace**.
+2. Find **Crisp** and open it.
+3. Enter a **Name** for the connection (e.g. `main`) and click **Connect**.
+
+
+
+ZebraByte Compliance asks for no other value and sends you to Crisp.
+
+## Step 2: Approve the Plugin in Crisp
+
+
+
+1. Crisp shows **Link Crisp with ZebraByte Compliance Access Review**. Click **Continue**.
+2. Choose the website you want ZebraByte Compliance to review.
+3. Crisp installs the **ZebraByte Compliance Access Review** plugin and returns you to ZebraByte Compliance.
+
+
+
+Finish signed in to the same ZebraByte Compliance account that started the connection, with a session that is still valid. ZebraByte Compliance ties the installation link to the person who started it, so returning as anyone else is refused. Staying in the same browser is the simplest way to meet that, though it is the account that matters, not the browser.
+
+ZebraByte Compliance checks the installation with Crisp and returns you to **Settings** > **Connectors**, where Crisp appears under **Connected**. The installation link works once, so start again from the **Marketplace** if you need to connect another website.
+
+## Step 3: Add Crisp as a Source
+
+
+
+1. Go to **Access Review** > **Sources**, click **Add sources**, tick **Crisp**, and click **Add**.
+
+
+
+ZebraByte Compliance names the source after your Crisp website and pulls its operators into your campaigns.
+
+## Troubleshooting
+
+Each entry quotes the message ZebraByte Compliance shows on the **Connectors** page after a failed installation.
+
+- **"This installation link was already used. Start the connection again from ZebraByte Compliance."** Each installation link works only once. Open **Crisp** in the **Marketplace** again and click **Connect**.
+- **"The installation could not be verified. Start the connection again from ZebraByte Compliance."** Crisp did not confirm the installation for that website. Open **Crisp** in the **Marketplace**, click **Connect** again, and approve the plugin on the website you want to review.
+- **"The provider could not be reached to verify the installation. Please try again in a moment."** ZebraByte Compliance could not reach Crisp to confirm the installation, usually because Crisp was busy or briefly unavailable. Nothing was spent, so open **Crisp** in the **Marketplace** and click **Connect** again. If the same message keeps appearing, ZebraByte Compliance's own Crisp credential may need attention, so contact your ZebraByte Compliance administrator.
+- **"Something went wrong while finishing the installation. Please try again."** ZebraByte Compliance could not save the connection. Open **Crisp** in the **Marketplace** and click **Connect** again, and contact your ZebraByte Compliance administrator if it persists.
+- **"You no longer have permission to connect this provider for this organization."** Your access to this organization changed while you were in Crisp. Ask an administrator to restore it, then start again from ZebraByte Compliance.
+- **An authorization error instead of the Connectors page.** ZebraByte Compliance refused the return trip because you came back as a different account, your session had expired, or your permission was withdrawn before Crisp sent you back. Sign in again as the account that started the connection, open **Crisp** in the **Marketplace**, and click **Connect** again.
+- **"invalid connector install callback".** The installation link was malformed or more than ten minutes old. Start again from ZebraByte Compliance.
+- **Crisp is not listed in the Marketplace.** The connector is enabled per deployment. Contact your ZebraByte Compliance administrator if Crisp does not appear.
+- **No operators appear.** Confirm you approved the plugin on the website you meant to review. Operators are read when a campaign that includes the Crisp source runs, so add the source to a campaign and start it. ZebraByte Compliance lists operators (agents), not visitors.

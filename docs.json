@@ -1,56 +1,627 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "name": "Mintlify Starter Kit",
+  "theme": "maple",
+  "name": "ZebraByte Documentation",
+  "description": "Product documentation for ZebraByte Compliance, Cybersecurity and Hosting.",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
-  },
-  "favicon": {
-    "light": "/images/iconZebraByte.png",
-    "dark": "/images/iconZebraByte.png"
-  },
-  "navigation": {
-    "pages": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
+    "primary": "#087443",
+    "light": "#51DDA0",
+    "dark": "#075D38"
   },
   "logo": {
     "light": "/images/zbt-negru.svg",
-    "dark": "/images/whmcs.png"
+    "dark": "/images/zbt-alb.svg"
+  },
+  "favicon": "/images/iconZebraByte.png",
+  "fonts": {
+    "family": "Inter"
+  },
+  "icons": {
+    "library": "lucide"
+  },
+  "appearance": {
+    "default": "system",
+    "strict": false
+  },
+  "background": {
+    "color": {
+      "light": "#FFFFFF",
+      "dark": "#101114"
+    }
+  },
+  "navigation": {
+    "languages": [
+      {
+        "language": "ro",
+        "tabs": [
+          {
+            "tab": "Acasă",
+            "groups": [
+              {
+                "group": "Începe aici",
+                "pages": [
+                  "ro/index",
+                  "ro/account-support"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Compliance",
+            "groups": [
+              {
+                "group": "Prezentare",
+                "pages": [
+                  "ro/compliance/index"
+                ]
+              },
+              {
+                "group": "Ghiduri de produs",
+                "expanded": false,
+                "pages": [
+                  {
+                    "group": "Primii pași",
+                    "expanded": false,
+                    "pages": [
+                      "ro/compliance/product/getting-started/product-overview"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Cybersecurity",
+            "groups": [
+              {
+                "group": "Managed Cybersecurity",
+                "pages": [
+                  "ro/cybersecurity"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Hosting",
+            "groups": [
+              {
+                "group": "Managed Hosting",
+                "pages": [
+                  "ro/hosting"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Resurse",
+            "groups": [
+              {
+                "group": "Informații",
+                "pages": [
+                  "ro/developers",
+                  "ro/enterprise",
+                  "ro/releases",
+                  "ro/legal-notices"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "language": "en",
+        "tabs": [
+          {
+            "tab": "Home",
+            "groups": [
+              {
+                "group": "Start here",
+                "pages": [
+                  "en/index",
+                  "en/account-support"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Compliance",
+            "groups": [
+              {
+                "group": "Overview",
+                "pages": [
+                  "en/compliance/index"
+                ]
+              },
+              {
+                "group": "Product guides",
+                "expanded": false,
+                "pages": [
+                  "en/compliance/product/index",
+                  "en/compliance/product/assets-and-obligations",
+                  "en/compliance/product/audit-log",
+                  "en/compliance/product/audits-and-findings",
+                  "en/compliance/product/compliance-portal",
+                  "en/compliance/product/compliance-program",
+                  "en/compliance/product/document-management",
+                  "en/compliance/product/employee-portal",
+                  "en/compliance/product/identity-and-access",
+                  "en/compliance/product/notifications",
+                  "en/compliance/product/privacy-management",
+                  "en/compliance/product/risk-management",
+                  "en/compliance/product/roles-and-permissions",
+                  "en/compliance/product/third-party-management",
+                  {
+                    "group": "Getting Started",
+                    "expanded": false,
+                    "pages": [
+                      "en/compliance/product/getting-started/index",
+                      "en/compliance/product/getting-started/choose-deployment",
+                      "en/compliance/product/getting-started/cloud-first-steps",
+                      "en/compliance/product/getting-started/core-concepts",
+                      "en/compliance/product/getting-started/first-organization-and-framework",
+                      "en/compliance/product/getting-started/glossary",
+                      "en/compliance/product/getting-started/product-overview",
+                      "en/compliance/product/getting-started/quickstart"
+                    ]
+                  },
+                  {
+                    "group": "Access Review",
+                    "expanded": false,
+                    "pages": [
+                      "en/compliance/product/access-review/anthropic",
+                      "en/compliance/product/access-review/apollo",
+                      "en/compliance/product/access-review/attio",
+                      "en/compliance/product/access-review/authentik",
+                      "en/compliance/product/access-review/aws",
+                      "en/compliance/product/access-review/azure",
+                      "en/compliance/product/access-review/better-stack",
+                      "en/compliance/product/access-review/brevo",
+                      "en/compliance/product/access-review/brex",
+                      "en/compliance/product/access-review/calcom",
+                      "en/compliance/product/access-review/calendly",
+                      "en/compliance/product/access-review/campaigns",
+                      "en/compliance/product/access-review/clickhouse",
+                      "en/compliance/product/access-review/cloudflare",
+                      "en/compliance/product/access-review/crisp",
+                      "en/compliance/product/access-review/csv-sources",
+                      "en/compliance/product/access-review/cursor",
+                      "en/compliance/product/access-review/datadog",
+                      "en/compliance/product/access-review/daytona",
+                      "en/compliance/product/access-review/deepgram",
+                      "en/compliance/product/access-review/directory",
+                      "en/compliance/product/access-review/dotfile",
+                      "en/compliance/product/access-review/elastic-cloud",
+                      "en/compliance/product/access-review/elevenlabs",
+                      "en/compliance/product/access-review/front",
+                      "en/compliance/product/access-review/gcp",
+                      "en/compliance/product/access-review/github",
+                      "en/compliance/product/access-review/grafana",
+                      "en/compliance/product/access-review/hubspot",
+                      "en/compliance/product/access-review/incident-io",
+                      "en/compliance/product/access-review/integration-security",
+                      "en/compliance/product/access-review/langfuse",
+                      "en/compliance/product/access-review/mercury",
+                      "en/compliance/product/access-review/metabase",
+                      "en/compliance/product/access-review/mongodb-atlas",
+                      "en/compliance/product/access-review/neon",
+                      "en/compliance/product/access-review/new-relic",
+                      "en/compliance/product/access-review/nuki",
+                      "en/compliance/product/access-review/okta",
+                      "en/compliance/product/access-review/one-password",
+                      "en/compliance/product/access-review/openai",
+                      "en/compliance/product/access-review/openrouter",
+                      "en/compliance/product/access-review/overview",
+                      "en/compliance/product/access-review/ovhcloud",
+                      "en/compliance/product/access-review/planetscale",
+                      "en/compliance/product/access-review/pylon",
+                      "en/compliance/product/access-review/qovery",
+                      "en/compliance/product/access-review/railway",
+                      "en/compliance/product/access-review/render",
+                      "en/compliance/product/access-review/resend",
+                      "en/compliance/product/access-review/retool",
+                      "en/compliance/product/access-review/scaleway",
+                      "en/compliance/product/access-review/segment",
+                      "en/compliance/product/access-review/sendgrid",
+                      "en/compliance/product/access-review/signoz",
+                      "en/compliance/product/access-review/slack",
+                      "en/compliance/product/access-review/supabase",
+                      "en/compliance/product/access-review/tailscale",
+                      "en/compliance/product/access-review/tally",
+                      "en/compliance/product/access-review/twingate",
+                      "en/compliance/product/access-review/unifi",
+                      "en/compliance/product/access-review/upcloud",
+                      "en/compliance/product/access-review/yousign"
+                    ]
+                  },
+                  {
+                    "group": "Compliance Portal",
+                    "expanded": false,
+                    "pages": [
+                      "en/compliance/product/compliance-portal/branding-and-domains",
+                      "en/compliance/product/compliance-portal/commitments",
+                      "en/compliance/product/compliance-portal/multiple-portals",
+                      "en/compliance/product/compliance-portal/permissions-and-integrations",
+                      "en/compliance/product/compliance-portal/publishing-content",
+                      "en/compliance/product/compliance-portal/quickstart",
+                      "en/compliance/product/compliance-portal/rights-requests",
+                      "en/compliance/product/compliance-portal/seo-and-discoverability",
+                      "en/compliance/product/compliance-portal/subprocessors",
+                      "en/compliance/product/compliance-portal/updates-and-mailing-list",
+                      "en/compliance/product/compliance-portal/visitor-access-and-nda"
+                    ]
+                  },
+                  {
+                    "group": "Cookie Banner",
+                    "expanded": false,
+                    "pages": [
+                      "en/compliance/product/cookie-banner/blocking-resources",
+                      "en/compliance/product/cookie-banner/consent-manager",
+                      "en/compliance/product/cookie-banner/geolocation",
+                      "en/compliance/product/cookie-banner/javascript-sdk",
+                      "en/compliance/product/cookie-banner/overview",
+                      "en/compliance/product/cookie-banner/quickstart",
+                      "en/compliance/product/cookie-banner/react",
+                      "en/compliance/product/cookie-banner/theming"
+                    ]
+                  },
+                  {
+                    "group": "Device Agent",
+                    "expanded": false,
+                    "pages": [
+                      "en/compliance/product/device-agent/commands",
+                      "en/compliance/product/device-agent/freebsd",
+                      "en/compliance/product/device-agent/install",
+                      "en/compliance/product/device-agent/linux",
+                      "en/compliance/product/device-agent/macos",
+                      "en/compliance/product/device-agent/overview",
+                      "en/compliance/product/device-agent/security",
+                      "en/compliance/product/device-agent/windows"
+                    ]
+                  },
+                  {
+                    "group": "Risk Management",
+                    "expanded": false,
+                    "pages": [
+                      "en/compliance/product/risk-management/first-risk"
+                    ]
+                  },
+                  {
+                    "group": "Scim",
+                    "expanded": false,
+                    "pages": [
+                      "en/compliance/product/scim/google-workspace",
+                      "en/compliance/product/scim/microsoft-365",
+                      "en/compliance/product/scim/okta",
+                      "en/compliance/product/scim/overview"
+                    ]
+                  },
+                  {
+                    "group": "Sso",
+                    "expanded": false,
+                    "pages": [
+                      "en/compliance/product/sso/google-workspace",
+                      "en/compliance/product/sso/microsoft-entra-id",
+                      "en/compliance/product/sso/okta",
+                      "en/compliance/product/sso/overview"
+                    ]
+                  },
+                  {
+                    "group": "Tasks",
+                    "expanded": false,
+                    "pages": [
+                      "en/compliance/product/tasks/overview"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Cybersecurity",
+            "groups": [
+              {
+                "group": "Managed Cybersecurity",
+                "pages": [
+                  "en/cybersecurity"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Hosting",
+            "groups": [
+              {
+                "group": "Managed Hosting",
+                "pages": [
+                  "en/hosting"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Resources",
+            "groups": [
+              {
+                "group": "Information",
+                "pages": [
+                  "en/developers",
+                  "en/enterprise",
+                  "en/releases",
+                  "en/legal-notices"
+                ]
+              },
+              {
+                "group": "Developer reference (upstream)",
+                "expanded": false,
+                "pages": [
+                  "en/compliance/developers/index",
+                  "en/compliance/developers/api-overview",
+                  "en/compliance/developers/graphql",
+                  {
+                    "group": "Api",
+                    "expanded": false,
+                    "pages": [
+                      {
+                        "group": "Agent",
+                        "expanded": false,
+                        "pages": [
+                          "en/compliance/developers/api/agent/authentication",
+                          "en/compliance/developers/api/agent/contributing",
+                          "en/compliance/developers/api/agent/endpoints",
+                          "en/compliance/developers/api/agent/overview"
+                        ]
+                      },
+                      {
+                        "group": "Mcp",
+                        "expanded": false,
+                        "pages": [
+                          "en/compliance/developers/api/mcp/authentication",
+                          "en/compliance/developers/api/mcp/claude-ai",
+                          "en/compliance/developers/api/mcp/claude-code",
+                          "en/compliance/developers/api/mcp/claude-desktop",
+                          "en/compliance/developers/api/mcp/cursor",
+                          "en/compliance/developers/api/mcp/dust",
+                          "en/compliance/developers/api/mcp/integrations",
+                          "en/compliance/developers/api/mcp/openai",
+                          "en/compliance/developers/api/mcp/opencode",
+                          "en/compliance/developers/api/mcp/overview",
+                          "en/compliance/developers/api/mcp/pagination",
+                          "en/compliance/developers/api/mcp/vscode",
+                          "en/compliance/developers/api/mcp/windsurf",
+                          "en/compliance/developers/api/mcp/zed",
+                          {
+                            "group": "Tools",
+                            "expanded": false,
+                            "pages": [
+                              "en/compliance/developers/api/mcp/tools/index",
+                              {
+                                "group": "Catalog",
+                                "expanded": false,
+                                "pages": [
+                                  "en/compliance/developers/api/mcp/tools/catalog/access-reviews",
+                                  "en/compliance/developers/api/mcp/tools/catalog/ai-systems",
+                                  "en/compliance/developers/api/mcp/tools/catalog/assets-and-data",
+                                  "en/compliance/developers/api/mcp/tools/catalog/audit-logs",
+                                  "en/compliance/developers/api/mcp/tools/catalog/audits-and-findings",
+                                  "en/compliance/developers/api/mcp/tools/catalog/business-functions",
+                                  "en/compliance/developers/api/mcp/tools/catalog/compliance-portal",
+                                  "en/compliance/developers/api/mcp/tools/catalog/cookie-consent",
+                                  "en/compliance/developers/api/mcp/tools/catalog/devices",
+                                  "en/compliance/developers/api/mcp/tools/catalog/documents-and-approvals",
+                                  "en/compliance/developers/api/mcp/tools/catalog/employee-portal",
+                                  "en/compliance/developers/api/mcp/tools/catalog/frameworks-and-controls",
+                                  "en/compliance/developers/api/mcp/tools/catalog/identity-and-provisioning",
+                                  "en/compliance/developers/api/mcp/tools/catalog/internal-controls-tasks-and-evidence",
+                                  "en/compliance/developers/api/mcp/tools/catalog/obligations",
+                                  "en/compliance/developers/api/mcp/tools/catalog/organizations",
+                                  "en/compliance/developers/api/mcp/tools/catalog/privacy",
+                                  "en/compliance/developers/api/mcp/tools/catalog/product-feedback",
+                                  "en/compliance/developers/api/mcp/tools/catalog/risk-assessments",
+                                  "en/compliance/developers/api/mcp/tools/catalog/risks",
+                                  "en/compliance/developers/api/mcp/tools/catalog/statements-of-applicability",
+                                  "en/compliance/developers/api/mcp/tools/catalog/tags-and-search",
+                                  "en/compliance/developers/api/mcp/tools/catalog/third-parties",
+                                  "en/compliance/developers/api/mcp/tools/catalog/webhooks"
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "group": "N8N",
+                        "expanded": false,
+                        "pages": [
+                          "en/compliance/developers/api/n8n/authentication",
+                          "en/compliance/developers/api/n8n/installation",
+                          "en/compliance/developers/api/n8n/overview",
+                          "en/compliance/developers/api/n8n/trigger",
+                          {
+                            "group": "Resources",
+                            "expanded": false,
+                            "pages": [
+                              "en/compliance/developers/api/n8n/resources/index",
+                              "en/compliance/developers/api/n8n/resources/access-review-source",
+                              "en/compliance/developers/api/n8n/resources/access-review",
+                              "en/compliance/developers/api/n8n/resources/ai-system",
+                              "en/compliance/developers/api/n8n/resources/asset-change-event",
+                              "en/compliance/developers/api/n8n/resources/asset",
+                              "en/compliance/developers/api/n8n/resources/attachment",
+                              "en/compliance/developers/api/n8n/resources/audit-log",
+                              "en/compliance/developers/api/n8n/resources/audit",
+                              "en/compliance/developers/api/n8n/resources/business-function",
+                              "en/compliance/developers/api/n8n/resources/compliance-portal",
+                              "en/compliance/developers/api/n8n/resources/connector",
+                              "en/compliance/developers/api/n8n/resources/control",
+                              "en/compliance/developers/api/n8n/resources/cookie-banner",
+                              "en/compliance/developers/api/n8n/resources/cookie-category",
+                              "en/compliance/developers/api/n8n/resources/cookie-consent-record",
+                              "en/compliance/developers/api/n8n/resources/data",
+                              "en/compliance/developers/api/n8n/resources/device",
+                              "en/compliance/developers/api/n8n/resources/document-comment",
+                              "en/compliance/developers/api/n8n/resources/document-suggestion",
+                              "en/compliance/developers/api/n8n/resources/document",
+                              "en/compliance/developers/api/n8n/resources/dpia",
+                              "en/compliance/developers/api/n8n/resources/employee-portal",
+                              "en/compliance/developers/api/n8n/resources/evidence",
+                              "en/compliance/developers/api/n8n/resources/execute",
+                              "en/compliance/developers/api/n8n/resources/finding",
+                              "en/compliance/developers/api/n8n/resources/framework",
+                              "en/compliance/developers/api/n8n/resources/internal-control",
+                              "en/compliance/developers/api/n8n/resources/obligation",
+                              "en/compliance/developers/api/n8n/resources/organization-context",
+                              "en/compliance/developers/api/n8n/resources/organization",
+                              "en/compliance/developers/api/n8n/resources/processing-activity",
+                              "en/compliance/developers/api/n8n/resources/resource-alias",
+                              "en/compliance/developers/api/n8n/resources/rights-request",
+                              "en/compliance/developers/api/n8n/resources/risk-analysis",
+                              "en/compliance/developers/api/n8n/resources/risk",
+                              "en/compliance/developers/api/n8n/resources/statement-of-applicability",
+                              "en/compliance/developers/api/n8n/resources/tag",
+                              "en/compliance/developers/api/n8n/resources/task-activity",
+                              "en/compliance/developers/api/n8n/resources/task-comment",
+                              "en/compliance/developers/api/n8n/resources/task",
+                              "en/compliance/developers/api/n8n/resources/third-party",
+                              "en/compliance/developers/api/n8n/resources/tia",
+                              "en/compliance/developers/api/n8n/resources/tracker-pattern",
+                              "en/compliance/developers/api/n8n/resources/treatment-plan",
+                              "en/compliance/developers/api/n8n/resources/user",
+                              "en/compliance/developers/api/n8n/resources/webhook"
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "group": "Webhooks",
+                        "expanded": false,
+                        "pages": [
+                          "en/compliance/developers/api/webhooks/delivery-and-recovery",
+                          "en/compliance/developers/api/webhooks/event-types",
+                          "en/compliance/developers/api/webhooks/overview",
+                          "en/compliance/developers/api/webhooks/quickstart",
+                          "en/compliance/developers/api/webhooks/signature-verification"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "group": "Cli",
+                    "expanded": false,
+                    "pages": [
+                      "en/compliance/developers/cli/authentication",
+                      "en/compliance/developers/cli/autocomplete",
+                      "en/compliance/developers/cli/configuration",
+                      "en/compliance/developers/cli/overview",
+                      {
+                        "group": "Commands",
+                        "expanded": false,
+                        "pages": [
+                          "en/compliance/developers/cli/commands/index",
+                          "en/compliance/developers/cli/commands/access-review",
+                          "en/compliance/developers/cli/commands/ai-system",
+                          "en/compliance/developers/cli/commands/api",
+                          "en/compliance/developers/cli/commands/asset",
+                          "en/compliance/developers/cli/commands/audit-log",
+                          "en/compliance/developers/cli/commands/audit",
+                          "en/compliance/developers/cli/commands/auth",
+                          "en/compliance/developers/cli/commands/browse",
+                          "en/compliance/developers/cli/commands/business-function",
+                          "en/compliance/developers/cli/commands/completion",
+                          "en/compliance/developers/cli/commands/compliance-portal",
+                          "en/compliance/developers/cli/commands/config",
+                          "en/compliance/developers/cli/commands/connector",
+                          "en/compliance/developers/cli/commands/consent-record",
+                          "en/compliance/developers/cli/commands/context",
+                          "en/compliance/developers/cli/commands/control",
+                          "en/compliance/developers/cli/commands/cookie-banner",
+                          "en/compliance/developers/cli/commands/cookie-category",
+                          "en/compliance/developers/cli/commands/datum",
+                          "en/compliance/developers/cli/commands/device",
+                          "en/compliance/developers/cli/commands/document",
+                          "en/compliance/developers/cli/commands/dpia",
+                          "en/compliance/developers/cli/commands/employee-portal",
+                          "en/compliance/developers/cli/commands/evidence",
+                          "en/compliance/developers/cli/commands/file",
+                          "en/compliance/developers/cli/commands/finding",
+                          "en/compliance/developers/cli/commands/framework",
+                          "en/compliance/developers/cli/commands/internal-control",
+                          "en/compliance/developers/cli/commands/obligation",
+                          "en/compliance/developers/cli/commands/org",
+                          "en/compliance/developers/cli/commands/processing-activity",
+                          "en/compliance/developers/cli/commands/resource-alias",
+                          "en/compliance/developers/cli/commands/rights-request",
+                          "en/compliance/developers/cli/commands/risk-analysis",
+                          "en/compliance/developers/cli/commands/risk",
+                          "en/compliance/developers/cli/commands/scim",
+                          "en/compliance/developers/cli/commands/search",
+                          "en/compliance/developers/cli/commands/soa",
+                          "en/compliance/developers/cli/commands/tag",
+                          "en/compliance/developers/cli/commands/task",
+                          "en/compliance/developers/cli/commands/third-party",
+                          "en/compliance/developers/cli/commands/tia",
+                          "en/compliance/developers/cli/commands/tracker-pattern",
+                          "en/compliance/developers/cli/commands/tracker-resource",
+                          "en/compliance/developers/cli/commands/treatment-plan",
+                          "en/compliance/developers/cli/commands/user",
+                          "en/compliance/developers/cli/commands/version",
+                          "en/compliance/developers/cli/commands/webhook"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "group": "Deployment reference (upstream)",
+                "expanded": false,
+                "pages": [
+                  "en/compliance/deployment/index",
+                  "en/compliance/deployment/cloud",
+                  "en/compliance/deployment/infrastructure-security",
+                  "en/compliance/deployment/ip-ranges",
+                  {
+                    "group": "Configuration",
+                    "expanded": false,
+                    "pages": [
+                      "en/compliance/deployment/configuration/config-file",
+                      "en/compliance/deployment/configuration/config-reference",
+                      "en/compliance/deployment/configuration/environment-reference",
+                      "en/compliance/deployment/configuration/environment-variables",
+                      "en/compliance/deployment/configuration/overview"
+                    ]
+                  },
+                  {
+                    "group": "Self Hosting",
+                    "expanded": false,
+                    "pages": [
+                      "en/compliance/deployment/self-hosting/index",
+                      "en/compliance/deployment/self-hosting/docker-compose",
+                      "en/compliance/deployment/self-hosting/kubernetes"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
   },
   "navbar": {
     "links": [
       {
+        "label": "Website",
+        "href": "https://www.zebrabyte.ro/"
+      },
+      {
         "label": "Support",
-        "href": "mailto:support@mintlify.com"
+        "href": "https://help.zebrabyte.ro/"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+      "label": "Customer portal",
+      "href": "https://portal.zebrabyte.ro/"
     }
   },
   "contextual": {
@@ -59,17 +630,56 @@
       "view",
       "chatgpt",
       "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
+      "mcp"
     ]
   },
   "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+    "links": [
+      {
+        "header": "ZebraByte",
+        "items": [
+          {
+            "label": "Website",
+            "href": "https://www.zebrabyte.ro/"
+          },
+          {
+            "label": "Compliance",
+            "href": "https://app.zebrabyte.ro/"
+          }
+        ]
+      },
+      {
+        "header": "Support",
+        "items": [
+          {
+            "label": "Help centre",
+            "href": "https://help.zebrabyte.ro/"
+          },
+          {
+            "label": "Service status",
+            "href": "https://zbtstatus.com/"
+          }
+        ]
+      },
+      {
+        "header": "Legal",
+        "items": [
+          {
+            "label": "Open-source notices",
+            "href": "/en/legal-notices"
+          }
+        ]
+      }
+    ]
+  },
+  "redirects": [
+    {
+      "source": "/quickstart",
+      "destination": "/ro/index"
+    },
+    {
+      "source": "/my-collection/introduction",
+      "destination": "/ro/index"
     }
-  }
+  ]
 }
