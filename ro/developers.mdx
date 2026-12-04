@@ -1,19 +1,22 @@
 ---
 title: API și integrări
-description: Cerințe de acces și utilizare responsabilă a integrărilor.
+description: Referința tehnică a platformei Probo — GraphQL, MCP, CLI, n8n, webhooks și Device Agent.
+icon: code-2
 ---
 
-## Înainte de integrare
+Explorează interfețele tehnice ale platformei pe care se bazează ZebraByte Compliance. Documentația de referință este derivată din sursa originală Probo, cu exemplele tehnice păstrate.
 
-Confirmă cu ZebraByte dacă accesul API este disponibil pentru serviciul și organizația ta. Utilizează numai referința API aprobată pentru versiunea respectivă. Nu deduce endpoint-uri din interfața aplicației.
+<Note>Referința descrie interfețele upstream Probo. Disponibilitatea acestora pe serviciul administrat ZebraByte trebuie confirmată separat înainte de integrare. Exemplele nu sunt endpoint-uri ZebraByte validate.</Note>
 
-## Securitate
+## Alege interfața
 
-- Folosește permisiunile minime necesare și credențiale distincte pentru fiecare integrare.
-- Păstrează secretele în sistemul de gestionare a secretelor, nu în cod, documentație sau colecții publice.
-- Verifică autorizarea organizației, validează răspunsurile și respectă limitele comunicate.
-- Testează într-un mediu aprobat cu date sintetice înainte de a utiliza date reale.
-
-## Referință API
-
-Exemplele, schemele și endpoint-urile vor fi documentate numai pe baza specificațiilor API aprobate. Pentru acces sau clarificări, contactează [ZebraByte](https://www.zebrabyte.ro/).
+<Columns cols={2}>
+  <Card title="Fundamente API" icon="book-open" href="/ro/compliance/developers/api-overview">Endpoint-uri, autentificare, organizații, paginare și erori.</Card>
+  <Card title="GraphQL API" icon="code-2" href="/en/compliance/developers/graphql">Interogări și modificări ale resurselor.</Card>
+  <Card title="MCP" icon="plug" href="/en/compliance/developers/api/mcp/overview">Instrumente pentru agenți și asistenți AI.</Card>
+  <Card title="CLI" icon="terminal" href="/en/compliance/developers/cli/overview">Comenzi de terminal și automatizare.</Card>
+  <Card title="n8n" icon="workflow" href="/en/compliance/developers/api/n8n/overview">Automatizarea fluxurilor de lucru.</Card>
+  <Card title="Webhooks" icon="webhook" href="/en/compliance/developers/api/webhooks/overview">Notificări semnate despre modificările resurselor.</Card>
+  <Card title="Device Agent" icon="laptop" href="/en/compliance/developers/api/agent/overview">Înrolarea dispozitivelor și raportarea posturii de securitate.</Card>
+  <Card title="Referința completă" icon="library" href="/en/compliance/developers">Toate ghidurile tehnice originale, momentan în engleză.</Card>
+</Columns>

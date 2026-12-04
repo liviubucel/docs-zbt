@@ -1,48 +1,60 @@
 ---
-title: "Documentația ZebraByte"
-description: "Ghiduri de produs, resurse și asistență pentru serviciile ZebraByte."
-mode: wide
+title: "Documentație ZebraByte"
+description: "Ghiduri oficiale ZebraByte pentru conformitate, securitate cibernetică, hosting administrat și integrarea platformei."
+mode: custom
 hideFooterPagination: true
+keywords: ["ZebraByte", "documentație", "conformitate", "securitate cibernetică", "hosting"]
 ---
 
-<Frame>
-  <img src="/images/docs-hero.svg" alt="ZebraByte — Compliance, Cybersecurity și Hosting" />
-</Frame>
-
-## Explorează produsele
-
-<Columns cols={3}>
-  <Card title="Compliance" icon="shield-check" href="/ro/compliance/index" arrow>
-    Gestionează riscuri, controale, dovezi și audituri într-o singură platformă.
-  </Card>
-  <Card title="Cybersecurity" icon="lock-keyhole" href="/ro/cybersecurity" arrow>
-    Evaluarea securității, vulnerabilități și răspuns la incidente.
-  </Card>
-  <Card title="Hosting" icon="server" href="/ro/hosting" arrow>
-    Administrarea serviciilor web, migrări și recuperarea datelor.
-  </Card>
-</Columns>
-
-## Începe aici
-
-<Columns cols={2}>
-  <Card title="Prezentarea Compliance" icon="book-open" href="/ro/compliance/product/getting-started/product-overview" horizontal>
-    Descoperă funcționalitățile platformei.
-  </Card>
-  <Card title="Ghiduri detaliate" icon="library" href="/en/compliance/product/index" horizontal>
-    Documentația extinsă este disponibilă în engleză în timpul traducerii.
-  </Card>
-  <Card title="Acces și cont" icon="user-round" href="/ro/account-support" horizontal>
-    Accesează serviciile contractate și protejează contul.
-  </Card>
-  <Card title="Suport tehnic" icon="headphones" href="https://help.zebrabyte.ro/" horizontal>
-    Contactează echipa de suport.
-  </Card>
-</Columns>
-
-## Resurse
-
-<Columns cols={2}>
-  <Card title="Starea serviciilor" icon="activity" href="https://zbtstatus.com/">Disponibilitate și incidente.</Card>
-  <Card title="Actualizări" icon="history" href="/ro/releases">Informații despre versiunile produselor.</Card>
-</Columns>
+<div className="zbt-docs-home">
+  <div className="zbt-docs-home-header">
+    <a className="zbt-docs-overline" href="/ro">ZebraByte / Documentație</a>
+    <div className="zbt-docs-languages" aria-label="Limba documentației">
+      <a href="/ro" aria-current="page" lang="ro">Română</a>
+      <a href="/en" lang="en" hrefLang="en">English</a>
+    </div>
+  </div>
+  <section className="zbt-docs-hero">
+    <div>
+      <span className="zbt-docs-eyebrow"><span className="zbt-docs-dot" /> Centrul de documentație</span>
+      <h1>Tot ce ai nevoie<br />pentru a începe.</h1>
+      <p>Explorează produsele ZebraByte. Găsește ghiduri, documentație tehnică și resurse pentru a administra serviciile tale cu încredere.</p>
+      <div className="zbt-docs-actions">
+        <a className="zbt-docs-primary" href="/ro/compliance">Explorează Compliance <span aria-hidden="true">↗</span></a>
+        <a className="zbt-docs-secondary" href="/ro/account-support">Acces și asistență</a>
+      </div>
+    </div>
+    <div className="zbt-docs-map" aria-label="Produsele ZebraByte">
+      <div className="zbt-docs-map-top"><span>ZEBRABYTE</span><span>PRODUCT GUIDES</span></div>
+      <a href="/ro/compliance"><span className="zbt-docs-map-number">01</span><span><strong>Compliance</strong><small>Riscuri · Controale · Audituri</small></span><span aria-hidden="true">↗</span></a>
+      <a href="/ro/cybersecurity"><span className="zbt-docs-map-number">02</span><span><strong>Cybersecurity</strong><small>Protecție · Evaluare · Remediere</small></span><span aria-hidden="true">↗</span></a>
+      <a href="/ro/hosting"><span className="zbt-docs-map-number">03</span><span><strong>Hosting</strong><small>Infrastructură · Administrare</small></span><span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+  <section className="zbt-docs-section">
+    <div className="zbt-docs-section-head"><span>01 / PRODUSE</span><h2>Documentația serviciilor</h2></div>
+    <Columns cols={3}>
+      <Card title="Managed Compliance" icon="shield-check" href="/ro/compliance" cta="Ghiduri de produs">Gestionează riscurile, controalele, dovezile și auditurile.</Card>
+      <Card title="Managed Cybersecurity" icon="lock-keyhole" href="/ro/cybersecurity" cta="Vezi documentația">Evaluarea securității, vulnerabilități și răspuns la incidente.</Card>
+      <Card title="Managed Hosting" icon="server" href="/ro/hosting" cta="Vezi documentația">Administrarea serviciilor web, migrări și recuperare.</Card>
+    </Columns>
+  </section>
+  <section className="zbt-docs-section">
+    <div className="zbt-docs-section-head"><span>02 / PLATFORMĂ</span><h2>Construiește și integrează</h2></div>
+    <Columns cols={2}>
+      <Card title="Referință API" icon="code-2" href="/ro/developers">Documentația tehnică originală a platformei Probo, adaptată pentru ZebraByte.</Card>
+      <Card title="Ghiduri Compliance" icon="book-open" href="/en/compliance/product">Referința extinsă în engleză; traducerea în română este în curs.</Card>
+      <Card title="Conectarea instrumentelor" icon="plug" href="/en/compliance/product/access-review/overview">Explorează integrările descrise în documentația platformei.</Card>
+      <Card title="Enterprise" icon="building-2" href="/ro/enterprise">Opțiuni de implementare și găzduire proprie, în funcție de acordul comercial.</Card>
+    </Columns>
+  </section>
+  <section className="zbt-docs-section">
+    <div className="zbt-docs-section-head"><span>03 / RESURSE</span><h2>Suntem aici să te ajutăm</h2></div>
+    <Columns cols={3}>
+      <Card title="Suport tehnic" icon="headphones" href="https://help.zebrabyte.ro/">Solicită asistență.</Card>
+      <Card title="Starea serviciilor" icon="activity" href="https://zbtstatus.com/">Disponibilitate și incidente.</Card>
+      <Card title="Actualizări" icon="history" href="/ro/releases">Informații despre versiuni.</Card>
+    </Columns>
+  </section>
+  <div className="zbt-docs-footer"><span>© ZebraByte Limited</span><a href="/ro/legal-notices">Notificări legale</a><a href="https://www.zebrabyte.ro/">Website oficial</a></div>
+</div>
