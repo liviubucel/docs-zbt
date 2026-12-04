@@ -1,0 +1,67 @@
+---
+title: Third-party management
+description: Learn how to record vendor relationships in Probo, including contacts, services, agreements, subprocessor hierarchies, and third-party risk assessments.
+---
+
+import { LinkCard, CardGrid } from "@astrojs/starlight/components";
+
+A third party represents an external organization that provides a product or service, processes data, or otherwise contributes risk to your compliance program.
+
+## What to record
+
+Keep the vendor record focused on the relationship, not only the company name:
+
+- business and security contacts;
+- services used by your organization;
+- data and operational dependencies;
+- agreements and compliance reports;
+- parent, child, and subprocessor relationships;
+- risk assessments and their expiry dates.
+
+The hierarchy distinguishes a direct vendor from downstream parties. This makes it possible to review concentration and subprocessor risk without flattening every provider into one list.
+
+## Agreements
+
+A third party can hold any number of agreements. Each agreement has a title, a type, optional validity dates, and one PDF file. The types are:
+
+- amendment;
+- annex;
+- business associate agreement (BAA);
+- data privacy agreement (DPA);
+- master service agreement;
+- terms;
+- other.
+
+The **Agreements** page of a third party lists every agreement with a type badge. You can preview, download, edit, and delete each one. The add dialog previews the PDF before you upload it. Uploads accept PDF files only, up to 30 MB.
+
+Business associate and data privacy agreements recorded before probod v0.359.0 were moved to this list automatically.
+
+## Assessment lifecycle
+
+An assessment belongs to a third party and records the review performed for that relationship. Probo can run asynchronous vendor vetting to gather supporting information, but the resulting material still requires human review. Publish a third-party list only after ownership and relationship data are accurate.
+
+To disclose approved downstream providers to customers, see [Publish subprocessors in the Compliance Portal](/docs/product/compliance-portal/subprocessors).
+
+## Access and automation
+
+Third-party records are available through the web console and automation interfaces. Use [access reviews](/docs/product/access-review/overview) for identities imported from connected applications; use third-party management for the contractual, privacy, and operational relationship with the provider itself.
+
+Probo also uses your third-party list to suggest connectors. Under **Settings** → **Integrations**, a lightbulb icon marks each vendor that is already one of your third parties but is not connected yet, and the **Suggested** filter shows only those vendors, in the connectors list and in the marketplace. Matching uses the third party's name, so keep names accurate (for example "Google Workspace" or "1Password") to see the right suggestions.
+
+<CardGrid>
+  <LinkCard
+    title="CLI thirdparty"
+    description="Manage vendors and related records with prb thirdparty"
+    href="/docs/developers/cli/commands/third-party"
+  />
+  <LinkCard
+    title="MCP third parties"
+    description="Operate third-party records from supported AI tools"
+    href="/docs/developers/api/mcp/tools/catalog/third-parties"
+  />
+  <LinkCard
+    title="n8n Third Party"
+    description="Automate vendor workflows in n8n"
+    href="/docs/developers/api/n8n/resources/third-party"
+  />
+</CardGrid>

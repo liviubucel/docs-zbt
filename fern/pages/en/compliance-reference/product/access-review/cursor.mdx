@@ -1,0 +1,62 @@
+---
+title: Review Cursor access in ZebraByte Compliance
+description: Connect Cursor as an access review source using a Read-only team Admin
+  API key so ZebraByte Compliance can list your team's members and their roles.
+---
+
+
+> **Documentation migration — early access.** This guide is adapted from the upstream Probo documentation. Feature availability depends on your ZebraByte service and version. Use [ZebraByte Compliance](https://app.zebrabyte.ro/) for your account; upstream example endpoints and service details are not ZebraByte service commitments.
+
+ZebraByte Compliance reads your Cursor team's members through the Cursor Admin API so you can review who has access.
+
+<Callout intent="warning">
+Use a team API key (`crsr_…`) with the **Read-only** scope, created by a team administrator in the Cursor dashboard. A personal **User API Key** will **not** work because it cannot list team members through the Admin API.
+</Callout>
+## Prerequisites
+
+- ZebraByte Compliance organization administrator access
+- The **team administrator** role in Cursor (only team administrators can create and manage Admin API keys)
+- A Cursor team on a paid **Business** plan (the Admin API is not available on individual accounts)
+
+## Collected Fields
+
+| ZebraByte Compliance field | Cursor field                                             | Notes                                                                                                                     |
+| ----------- | -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Name        | `name`                                                   | Member display name                                                                                                       |
+| Email       | `email`                                                  | Member email address                                                                                                      |
+| Role        | `role`                                                   | `owner` and `free-owner` map to Owner, `member` to Member, `removed` to Removed; any other value passes through unchanged |
+| Admin       | `role`                                                   | Flagged as an administrator when `role` is `owner` or `free-owner`                                                        |
+| Status      | `isRemoved`, `role`                                      | Shown inactive when `isRemoved` is true or `role` is `removed`, otherwise active                                          |
+| MFA         | Not supported |                                                                                                                           |
+| Last login  | Not supported |                                                                                                                           |
+| External ID | `id`                                                     | Stable identifier used to track the account across reviews                                                                |
+| Created at  | Not supported |                                                                                                                           |
+
+## Step 1: Create an API Key
+
+
+
+1. In Cursor (signed in as a team administrator), open `cursor.com/dashboard`, go to **Settings**, and select **API Keys** in the sidebar.
+2. Open the **Team** tab and click **New API Key**.
+3. Enter a name (e.g. `Probo Access Review`), choose an expiration date, and set **Scope** to **Read-only**.
+4. Create and copy the key (`crsr_…`), then store it securely. It's shown only once.
+
+
+
+## Step 2: Connect in ZebraByte Compliance
+
+
+
+1. In ZebraByte Compliance, go to **Settings** > **Connectors** and click **Add more** to open the **Marketplace**.
+2. Find **Cursor** and open it.
+3. Enter a **Name** for the connection (e.g. `main`), paste the key into **API key**, and click **Connect**.
+4. Go to **Access Review** > **Sources**, click **Add sources**, tick **Cursor**, and click **Add**.
+
+
+
+The Admin API exposes no team or organization name endpoint, so ZebraByte Compliance lists the source under the fixed name Cursor and pulls its members into your campaigns.
+
+## Troubleshooting
+
+- **Key rejected.** Confirm it's a team API key (`crsr_…`) with the **Read-only** scope, created by a team administrator. A personal User API Key won't work, and because the Admin API accepts only Basic auth, Bearer tokens are rejected.
+- **No members appear.** The key must be created by a team administrator and belong to the team you're reviewing on a paid Business plan.

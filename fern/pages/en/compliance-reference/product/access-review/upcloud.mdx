@@ -1,0 +1,69 @@
+---
+title: UpCloud
+description: Connect UpCloud as an access review source using a main-account API token
+  to review every account and subaccount on your UpCloud contract.
+---
+
+
+> **Documentation migration — early access.** This guide is adapted from the upstream Probo documentation. Feature availability depends on your ZebraByte service and version. Use [ZebraByte Compliance](https://app.zebrabyte.ro/) for your account; upstream example endpoints and service details are not ZebraByte service commitments.
+
+ZebraByte Compliance reads your UpCloud contract's main account and its subaccounts through the UpCloud API so you can review who has access.
+
+<Callout intent="warning">
+Use an API token (`ucat_…`) created under your **main account**. A token created under a subaccount will **not** work, because only the main account can list the contract's accounts.
+</Callout>
+## Prerequisites
+
+- ZebraByte Compliance organization administrator access
+- Access to the UpCloud **main account** (a subaccount only sees itself)
+
+## Collected Fields
+
+| ZebraByte Compliance field | UpCloud field                                            | Notes                                                                        |
+| ----------- | -------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| Name        | `first_name`, `last_name`                                | From account details. Falls back to `username` when the name is empty        |
+| Email       | `email`                                                  | From account details                                                         |
+| Role        | `roles.role`                                             | Any of `technical`, `billing`, `aux_billing`                                 |
+| Admin       | `type`                                                   | Flagged as an administrator for the main account (any type other than `sub`) |
+| Status      | Not supported |                                                                              |
+| MFA         | Not supported |                                                                              |
+| Last login  | Not supported |                                                                              |
+| External ID | `username`                                               | Stable identifier used to track the account across reviews                   |
+| Created at  | Not supported |                                                                              |
+
+The UpCloud Control Panel shows a 2FA status column under **People**, but the public API does not expose that field on any account endpoint, so ZebraByte Compliance cannot collect it. The same applies to account status and last login.
+
+## Step 1: Create an API Token
+
+
+![Creating an API token in the UpCloud Control Panel](../../../../../assets/probo-docs/access-review/upcloud-create-api-key.webp)
+
+
+
+1. In the [UpCloud Control Panel](https://hub.upcloud.com/account/api-tokens), signed in as the main account, go to **Account** > **API tokens**.
+2. Click **Add new API token** and enter a name (e.g. `Probo Access Review`).
+3. Set **Expiration**. It defaults to 30 days, and 365 days is the maximum. The source stops syncing once the token expires, so pick the longest period your policy allows and plan to rotate the token before that date.
+4. Leave **Allow this token to create other tokens** unchecked. ZebraByte Compliance only reads accounts.
+5. For ZebraByte Compliance Cloud, you can restrict the token to the [egress IP](/en/compliance-reference/deployment/ip-ranges) for your region, or keep **Allow access from all IP addresses** checked. For a self-hosted deployment, restrict the token to that deployment's fixed egress addresses.
+6. Click **Create API token**, then copy the token (`ucat_…`) and store it securely. It's shown only once.
+
+
+
+## Step 2: Connect in ZebraByte Compliance
+
+
+
+1. In ZebraByte Compliance, go to **Settings** > **Connectors** and click **Add more** to open the **Marketplace**.
+2. Find **UpCloud** and open it.
+3. Enter a **Name** for the connection (e.g. `main`), paste the token into **API key**, and click **Connect**.
+4. Go to **Access Review** > **Sources**, click **Add sources**, tick **UpCloud**, and click **Add**.
+
+
+
+ZebraByte Compliance names the source after the account the token belongs to and pulls the contract's accounts into your campaigns.
+
+## Troubleshooting
+
+- **Token rejected.** Confirm the token starts with `ucat_` and has not expired. If you restricted the token to specific IPs, include the [Cloud egress address](/en/compliance-reference/deployment/ip-ranges) for your region. A self-hosted deployment can use its own fixed egress addresses. Your UpCloud username and password won't work here.
+- **The contract's accounts don't come through.** Account listing is only available to the main account, so a token created under a subaccount is refused and the source cannot enumerate the contract. Create the token while signed in as the main account.
+- **An account is missing its name and email.** The token couldn't read that account's details. The account still appears in the review under its username.

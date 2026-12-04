@@ -1,0 +1,47 @@
+---
+title: Developers
+description: Choose the ZebraByte Compliance interface for your integration, authenticate
+  safely, and automate compliance records with GraphQL, the CLI, MCP, n8n, or webhooks.
+---
+
+
+> **Upstream technical reference — not an active ZebraByte interface.** This adapted Probo reference describes upstream capabilities, commands and deployment examples. ZebraByte APIs are not currently available; self-hosting is an Enterprise option subject to agreement. Upstream endpoints, infrastructure, regions and security claims do not describe the ZebraByte managed service. Contact [ZebraByte](https://www.zebrabyte.ro/) for service availability.
+
+Connect ZebraByte Compliance to the tools your team already uses. Query and update organization-scoped records, build workflows, or react to changes with the interface that fits your integration.
+
+
+  - **[Start with API fundamentals](/en/compliance-reference/developers/api-overview)** — Understand endpoints, authentication, organization identifiers, pagination, and errors.
+
+
+## Interfaces
+
+| I want to…                                                  | Use              | Start here                                                       |
+| ----------------------------------------------------------- | ---------------- | ---------------------------------------------------------------- |
+| Build an application integration                            | GraphQL          | [GraphQL API](/en/compliance-reference/developers/graphql)                          |
+| Work from a terminal, script, or CI job                     | `prb` CLI        | [CLI overview](/en/compliance-reference/developers/cli/overview)                    |
+| Give an AI assistant access to ZebraByte Compliance                        | MCP              | [MCP overview](/en/compliance-reference/developers/api/mcp/overview)                |
+| Build a visual workflow                                     | n8n              | [n8n overview](/en/compliance-reference/developers/api/n8n/overview)                |
+| Receive signed notifications about supported record changes | Webhooks         | [Webhooks overview](/en/compliance-reference/developers/api/webhooks/overview)      |
+| Enroll devices and report endpoint security posture         | Device Agent API | [Device Agent API overview](/en/compliance-reference/developers/api/agent/overview) |
+
+## Before your first request
+
+1. **Choose the organization.** Records are scoped to an organization; use the identifier required by the operation.
+2. **Choose authentication for your client.** Use a supported interactive OAuth flow or a scoped token as described in [API fundamentals](/en/compliance-reference/developers/api-overview).
+3. **Start with a read.** Confirm access to the intended records before adding an operation that changes them.
+
+Keep credentials out of source code and logs. Request only the scopes your integration needs.
+
+## Interface parity
+
+GraphQL, MCP, the CLI, and n8n work with the same product resources, but they differ in transport, workflow, and available operations. Check the reference for the exact operation you need before choosing an interface:
+
+
+
+- [MCP tool reference](/en/compliance-reference/developers/api/mcp/tools/index) — tool inputs, outputs, and behavior.
+- [n8n resource reference](/en/compliance-reference/developers/api/n8n/resources/index) — the operations exposed by the ZebraByte Compliance node.
+- [CLI command reference](/en/compliance-reference/developers/cli/commands/index) — command usage and implementation links.
+
+
+
+If you are learning the records rather than integrating them, start with [Core concepts](/en/compliance-reference/product/getting-started/core-concepts).

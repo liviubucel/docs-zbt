@@ -1,0 +1,313 @@
+---
+title: Connector Directory
+description: Browse every access-review connector Probo supports, the credential type each one needs, and links to the setup guide for each provider.
+---
+
+Probo connects to these providers as access sources. Each guide covers the connection method, the data Probo collects, and the steps to connect.
+
+The connection methods Probo offers when you open a vendor in **Settings** > **Connectors** > **Add more** (the **Marketplace**) are the source of truth for the methods available in your deployment. Some providers use OAuth or client credentials even when the guides below focus on API-key connectors.
+
+import { LinkCard, CardGrid } from "@astrojs/starlight/components";
+
+<LinkCard
+  title="How Probo Protects Integration Credentials"
+  description="Encryption, access control, and data handling when you connect API keys or OAuth"
+  href="/docs/product/access-review/integration-security"
+/>
+
+<CardGrid>
+  <LinkCard
+    title="Amazon Web Services"
+    description="Workload identity (no credentials)"
+    href="/docs/product/access-review/aws"
+  />
+  <LinkCard
+    title="Google Cloud"
+    description="Workload identity (no credentials)"
+    href="/docs/product/access-review/gcp"
+  />
+  <LinkCard
+    title="Microsoft Azure"
+    description="Workload identity (no credentials)"
+    href="/docs/product/access-review/azure"
+  />
+  <LinkCard
+    title="Anthropic"
+    description="Claude Console Admin API key"
+    href="/docs/product/access-review/anthropic"
+  />
+  <LinkCard
+    title="OpenAI"
+    description="Organization Admin API key (Read only)"
+    href="/docs/product/access-review/openai"
+  />
+  <LinkCard
+    title="OVHcloud"
+    description="OAuth, or a service account with an account READ policy"
+    href="/docs/product/access-review/ovhcloud"
+  />
+  <LinkCard
+    title="Resend"
+    description="Full access API key"
+    href="/docs/product/access-review/resend"
+  />
+  <LinkCard
+    title="Cursor"
+    description="Team Admin API key"
+    href="/docs/product/access-review/cursor"
+  />
+  <LinkCard
+    title="OpenRouter"
+    description="Organization Management API key"
+    href="/docs/product/access-review/openrouter"
+  />
+  <LinkCard
+    title="Deepgram"
+    description="Owner or Admin project API key"
+    href="/docs/product/access-review/deepgram"
+  />
+  <LinkCard
+    title="Apollo.io"
+    description="Master API key"
+    href="/docs/product/access-review/apollo"
+  />
+  <LinkCard
+    title="Cloudflare"
+    description="Scoped API token"
+    href="/docs/product/access-review/cloudflare"
+  />
+  <LinkCard
+    title="Scaleway"
+    description="IAM API secret key"
+    href="/docs/product/access-review/scaleway"
+  />
+  <LinkCard
+    title="Yousign"
+    description="Production API key"
+    href="/docs/product/access-review/yousign"
+  />
+  <LinkCard
+    title="Railway"
+    description="Account API token"
+    href="/docs/product/access-review/railway"
+  />
+  <LinkCard
+    title="Crisp"
+    description="Probo Marketplace plugin"
+    href="/docs/product/access-review/crisp"
+  />
+  <LinkCard
+    title="Dotfile"
+    description="Workspace API key"
+    href="/docs/product/access-review/dotfile"
+  />
+  <LinkCard
+    title="Segment"
+    description="Public API token"
+    href="/docs/product/access-review/segment"
+  />
+  <LinkCard
+    title="1Password"
+    description="OAuth application client ID and secret (recommended), or SCIM Bridge bearer token"
+    href="/docs/product/access-review/one-password"
+  />
+  <LinkCard
+    title="Attio"
+    description="OAuth, or an access token with User Management Read"
+    href="/docs/product/access-review/attio"
+  />
+  <LinkCard
+    title="authentik"
+    description="API token plus base URL"
+    href="/docs/product/access-review/authentik"
+  />
+  <LinkCard
+    title="Better Stack"
+    description="Global API token plus team name"
+    href="/docs/product/access-review/better-stack"
+  />
+  <LinkCard
+    title="Brex"
+    description="OAuth (recommended) or Business API key"
+    href="/docs/product/access-review/brex"
+  />
+  <LinkCard
+    title="Brevo"
+    description="Account API key"
+    href="/docs/product/access-review/brevo"
+  />
+  <LinkCard
+    title="Cal.com"
+    description="OAuth (recommended) or API key"
+    href="/docs/product/access-review/calcom"
+  />
+  <LinkCard
+    title="Calendly"
+    description="OAuth (recommended) or API key"
+    href="/docs/product/access-review/calendly"
+  />
+  <LinkCard
+    title="ClickHouse Cloud"
+    description="Cloud API key ID and secret"
+    href="/docs/product/access-review/clickhouse"
+  />
+  <LinkCard
+    title="Datadog"
+    description="Service access token plus site"
+    href="/docs/product/access-review/datadog"
+  />
+  <LinkCard
+    title="Daytona"
+    description="Organization API key"
+    href="/docs/product/access-review/daytona"
+  />
+  <LinkCard
+    title="Elastic Cloud"
+    description="Elastic Cloud API key (Organization owner role)"
+    href="/docs/product/access-review/elastic-cloud"
+  />
+  <LinkCard
+    title="Front"
+    description="OAuth (recommended) or an API token with Teammates read"
+    href="/docs/product/access-review/front"
+  />
+  <LinkCard
+    title="GitHub"
+    description="OAuth (recommended), GitHub App, or personal access token"
+    href="/docs/product/access-review/github"
+  />
+  <LinkCard
+    title="Grafana"
+    description="Service account token plus base URL"
+    href="/docs/product/access-review/grafana"
+  />
+  <LinkCard
+    title="HubSpot"
+    description="OAuth (recommended) or private app access token"
+    href="/docs/product/access-review/hubspot"
+  />
+  <LinkCard
+    title="incident.io"
+    description="Account-level API key"
+    href="/docs/product/access-review/incident-io"
+  />
+  <LinkCard
+    title="Langfuse"
+    description="Organization-scoped API key"
+    href="/docs/product/access-review/langfuse"
+  />
+  <LinkCard
+    title="Mercury"
+    description="Read Only API token"
+    href="/docs/product/access-review/mercury"
+  />
+  <LinkCard
+    title="Metabase"
+    description="Administrators group API key"
+    href="/docs/product/access-review/metabase"
+  />
+  <LinkCard
+    title="Neon"
+    description="Organization API key"
+    href="/docs/product/access-review/neon"
+  />
+  <LinkCard
+    title="Nuki"
+    description="Nuki Web API token"
+    href="/docs/product/access-review/nuki"
+  />
+  <LinkCard
+    title="Okta"
+    description="Okta API token plus org domain"
+    href="/docs/product/access-review/okta"
+  />
+  <LinkCard
+    title="PlanetScale"
+    description="OAuth (tick the organization when authorizing)"
+    href="/docs/product/access-review/planetscale"
+  />
+  <LinkCard
+    title="Pylon"
+    description="Admin-created API token"
+    href="/docs/product/access-review/pylon"
+  />
+  <LinkCard
+    title="Qovery"
+    description="Organization API token"
+    href="/docs/product/access-review/qovery"
+  />
+  <LinkCard
+    title="Render"
+    description="Account API key and workspace ID"
+    href="/docs/product/access-review/render"
+  />
+  <LinkCard
+    title="SendGrid"
+    description="API key with Teammates access"
+    href="/docs/product/access-review/sendgrid"
+  />
+  <LinkCard
+    title="SigNoz"
+    description="Service account API key"
+    href="/docs/product/access-review/signoz"
+  />
+  <LinkCard
+    title="Slack"
+    description="OAuth (workspace admin or owner)"
+    href="/docs/product/access-review/slack"
+  />
+  <LinkCard
+    title="Supabase"
+    description="Personal access token"
+    href="/docs/product/access-review/supabase"
+  />
+  <LinkCard
+    title="Tailscale"
+    description="API access token"
+    href="/docs/product/access-review/tailscale"
+  />
+  <LinkCard
+    title="Tally"
+    description="User-scoped Tally API key"
+    href="/docs/product/access-review/tally"
+  />
+  <LinkCard
+    title="UpCloud"
+    description="Main-account API token"
+    href="/docs/product/access-review/upcloud"
+  />
+  <LinkCard
+    title="ElevenLabs"
+    description="API key with Workspace Members Read"
+    href="/docs/product/access-review/elevenlabs"
+  />
+  <LinkCard
+    title="New Relic"
+    description="User key plus region"
+    href="/docs/product/access-review/new-relic"
+  />
+  <LinkCard
+    title="Retool"
+    description="API access token with the Users Read scope (Enterprise)"
+    href="/docs/product/access-review/retool"
+  />
+  <LinkCard
+    title="Twingate"
+    description="Read-only API token plus network name"
+    href="/docs/product/access-review/twingate"
+  />
+  <LinkCard
+    title="UniFi"
+    description="Site Manager API key plus console ID"
+    href="/docs/product/access-review/unifi"
+  />
+  <LinkCard
+    title="MongoDB Atlas"
+    description="Service account client ID and secret"
+    href="/docs/product/access-review/mongodb-atlas"
+  />
+</CardGrid>
+
+:::note
+More connectors are being added. A provider not listed yet can still be brought in through a [CSV source](/docs/product/access-review/csv-sources).
+:::

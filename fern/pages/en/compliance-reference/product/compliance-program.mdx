@@ -1,0 +1,61 @@
+---
+title: Compliance program
+description: Learn how a ZebraByte Compliance compliance program connects frameworks,
+  controls, internal controls, tasks, and evidence, plus how Statements of Applicability
+  record scope.
+---
+
+
+> **Documentation migration — early access.** This guide is adapted from the upstream Probo documentation. Feature availability depends on your ZebraByte service and version. Use [ZebraByte Compliance](https://app.zebrabyte.ro/) for your account; upstream example endpoints and service details are not ZebraByte service commitments.
+
+A ZebraByte Compliance organization is the boundary for a company’s compliance records and memberships. Inside it, a compliance program connects external requirements to the work and proof that demonstrate how those requirements are met.
+
+## Core model
+
+1. A **framework** groups requirements from a standard or a custom program.
+2. A **control** describes an outcome the organization is expected to achieve.
+3. An **internal control** describes what the organization actually operates to satisfy one or more controls.
+4. A **[task](/en/compliance-reference/product/tasks/overview)** assigns a concrete piece of work, optionally with a due date.
+5. **Evidence** is a file or URL supporting the operation of an internal control.
+
+
+From a requirement to the work and proof that satisfy it.
+
+```mermaid
+flowchart TB
+  framework["Framework"] --> control["Control"]
+  control <-->|many-to-many| internalControl["Internal control"]
+  control --> soa["Statement of<br/>Applicability"]
+  internalControl --> task["Task"]
+  internalControl --> evidence["Evidence"]
+```
+
+
+Controls and internal controls are many-to-many. A reusable internal control such as an access review can support controls in several frameworks, which avoids duplicating the same implementation work.
+
+## Applicability
+
+A Statement of Applicability records which controls apply to an organization and why. It is versioned separately from day-to-day internal control work so teams can review and publish a deliberate scope.
+
+## Program records
+
+Frameworks, controls, internal controls, tasks, evidence, risks, documents, audits, and obligations can be linked rather than copied. These relationships provide traceability from a requirement to its implementation, supporting material, risks, and audit results.
+
+Publishing a list or statement creates a stable representation for review. Draft records remain editable until the responsible team is ready to publish them.
+
+## Ownership and access
+
+Organization membership determines access to the program. Assign work to named users and use the [audit log](/en/compliance-reference/product/audit-log) to investigate important changes. See [Roles and permissions](/en/compliance-reference/product/roles-and-permissions). SSO and SCIM manage access to ZebraByte Compliance itself; [access reviews](/en/compliance-reference/product/access-review/overview) review access imported from ZebraByte Compliance and connected systems.
+
+## Automation
+
+Frameworks, controls, internal controls, tasks, evidence, and statements of applicability are available through the console and developer interfaces.
+
+
+  - **[CLI framework](/en/compliance-reference/developers/cli/commands/framework)** — Import and manage frameworks from the command line
+  - **[CLI internal control](/en/compliance-reference/developers/cli/commands/internal-control)** — Manage internal controls that implement framework requirements
+  - **[CLI SoA](/en/compliance-reference/developers/cli/commands/soa)** — Work with statements of applicability
+  - **[MCP frameworks and controls](/en/compliance-reference/developers/api/mcp/tools/catalog/frameworks-and-controls)** — Operate frameworks and controls from supported AI tools
+  - **[MCP internal controls, tasks, and evidence](/en/compliance-reference/developers/api/mcp/tools/catalog/internal-controls-tasks-and-evidence)** — Create and update implementation work through MCP
+  - **[n8n Framework](/en/compliance-reference/developers/api/n8n/resources/framework)** — Automate framework operations in n8n
+  - **[n8n Internal Control](/en/compliance-reference/developers/api/n8n/resources/internal-control)** — Automate internal control operations in n8n

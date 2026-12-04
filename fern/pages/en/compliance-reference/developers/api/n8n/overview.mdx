@@ -1,0 +1,112 @@
+---
+title: ZebraByte Compliance nodes for n8n
+description: Introduces the @probo/n8n-nodes-probo package's ZebraByte Compliance
+  action node and ZebraByte Compliance Trigger node for building scheduled or event-driven
+  n8n workflows.
+---
+
+
+> **Upstream technical reference — not an active ZebraByte interface.** This adapted Probo reference describes upstream capabilities, commands and deployment examples. ZebraByte APIs are not currently available; self-hosting is an Enterprise option subject to agreement. Upstream endpoints, infrastructure, regions and security claims do not describe the ZebraByte managed service. Contact [ZebraByte](https://www.zebrabyte.ro/) for service availability.
+
+The verified
+[`@probo/n8n-nodes-probo`](https://www.npmjs.com/package/@probo/n8n-nodes-probo)
+community package lets n8n workflows read and change ZebraByte Compliance records or start
+from signed ZebraByte Compliance events. It is available directly from the node picker on n8n
+Cloud and self-hosted n8n.
+
+It provides two nodes:
+
+| Node              | Use it to                                                                 |
+| ----------------- | ------------------------------------------------------------------------- |
+| **ZebraByte Compliance**         | Run a resource operation or a custom GraphQL operation for each input item |
+| **ZebraByte Compliance Trigger** | Start a workflow when a supported ZebraByte Compliance event occurs                       |
+
+Use **ZebraByte Compliance** after a Schedule Trigger to synchronize records, build reports,
+or enrich another system. Use **ZebraByte Compliance Trigger** when the workflow should react
+to a document, user, obligation, rights-request, or third-party event.
+
+<Callout intent="warning">
+The action node includes operations that update, publish, archive, and delete
+records. Use a dedicated OAuth token with the smallest practical scope set,
+limit the ZebraByte Compliance user's permissions, and test write workflows against
+non-production data before activation.
+</Callout>
+## Before you start
+
+You need:
+
+- An n8n Cloud or self-hosted instance with verified community nodes enabled.
+- An n8n Owner or Admin who can install the ZebraByte Compliance nodes. After installation,
+  other instance members can use them.
+- A scoped ZebraByte Compliance OAuth token whose user can access the organizations and
+  operations the workflow needs.
+- A public HTTPS webhook URL when using ZebraByte Compliance Trigger. Your n8n deployment must
+  advertise the URL that ZebraByte Compliance can reach.
+
+
+  - **[Install the package](/en/compliance-reference/developers/api/n8n/installation)** — Add or update the ZebraByte Compliance community package in self-hosted n8n
+  - **[Configure credentials](/en/compliance-reference/developers/api/n8n/authentication)** — Connect the correct ZebraByte Compliance deployment with a scoped OAuth token
+
+
+## Choose an automation pattern
+
+### Scheduled or input-driven work
+
+Connect an upstream node to **ZebraByte Compliance**. The action runs once for every incoming
+item, so expressions can map values from `$json` into operation fields.
+
+```text
+Schedule Trigger → Probo: Task / Get Many → Filter → Slack
+```
+
+List operations commonly expose **Return All** and **Limit**. When **Return
+All** is enabled, the node follows GraphQL connection pages automatically.
+Use a dedicated operation when one exists because it exposes typed fields in
+the n8n editor.
+
+### Event-driven work
+
+Start the workflow with **ZebraByte Compliance Trigger**, choose an organization and one or
+more event types, then activate the workflow:
+
+```text
+Probo Trigger: Document Version Published → Edit Fields → Slack
+```
+
+Activation creates a webhook subscription in ZebraByte Compliance. Deactivation removes it.
+Signature verification and a five-minute timestamp tolerance are enabled by
+default.
+
+## Data and errors
+
+Output shape depends on the operation. List operations return one item per
+resource, while some create, update, and specialized operations preserve part
+or all of the GraphQL response envelope. Inspect the node's execution data
+before mapping a downstream field. The custom GraphQL operation always returns
+the complete response envelope.
+
+By default, an operation error stops the node. Enable n8n's **Continue On
+Fail** setting when later items should still run; failed items then contain an
+`error` field. Handle partial success deliberately when a workflow changes
+multiple ZebraByte Compliance records.
+
+## Explore the integration
+
+
+  - **[Resource reference](/en/compliance-reference/developers/api/n8n/resources/index)** — Browse all generated action-node resources and operations
+  - **[Execute resource](/en/compliance-reference/developers/api/n8n/resources/execute)** — Run a named query or mutation when no dedicated action exists
+  - **[ZebraByte Compliance Trigger](/en/compliance-reference/developers/api/n8n/trigger)** — Configure event subscriptions, payloads, and signature checks
+
+
+## Operational guidance
+
+- Create one OAuth token per n8n environment so it can be rotated and revoked
+  independently.
+- Pin a package version for controlled production deployments and test upgrades
+  before rolling them out.
+- Keep destructive operations behind explicit conditions or approval steps.
+- Use stable ZebraByte Compliance IDs in workflow data; treat IDs and pagination cursors as
+  opaque strings.
+- Make downstream effects idempotent. ZebraByte Compliance retries transient webhook failures
+  with the same `eventId`, and n8n executions can also be retried manually or
+  by workflow error handling.

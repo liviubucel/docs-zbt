@@ -1,0 +1,140 @@
+---
+title: ZebraByte Compliance Trigger for n8n
+description: Configure the ZebraByte Compliance Trigger node to start n8n workflows
+  on ZebraByte Compliance webhook events, covering signature verification, output
+  fields, and troubleshooting.
+---
+
+
+> **Upstream technical reference — not an active ZebraByte interface.** This adapted Probo reference describes upstream capabilities, commands and deployment examples. ZebraByte APIs are not currently available; self-hosting is an Enterprise option subject to agreement. Upstream endpoints, infrastructure, regions and security claims do not describe the ZebraByte managed service. Contact [ZebraByte](https://www.zebrabyte.ro/) for service availability.
+
+The **ZebraByte Compliance Trigger** node starts an n8n workflow when a subscribed ZebraByte Compliance event
+occurs. It replaces polling with a webhook subscription managed as part of the
+workflow lifecycle.
+
+## Requirements
+
+- ZebraByte Compliance API credentials with access to the selected organization and permission
+  to manage webhook subscriptions.
+- A production webhook URL that ZebraByte Compliance can reach over HTTPS.
+- The correct public webhook configuration in n8n, especially when n8n runs
+  behind a reverse proxy.
+
+## How it works
+
+When you activate a workflow that includes ZebraByte Compliance Trigger:
+
+1. The node creates a webhook subscription in ZebraByte Compliance for the selected organization and events.
+2. ZebraByte Compliance delivers signed `POST` requests to the node's webhook URL.
+3. The node verifies the HMAC-SHA256 signature and timestamp freshness by
+   default.
+4. The workflow runs with the webhook payload as its input item.
+5. When you deactivate the workflow, the node deletes the subscription.
+
+If the organization, selected events, or webhook URL changes, the node removes
+the stale subscription and creates a matching subscription during activation.
+It avoids creating a second subscription when cleanup of the old one fails.
+
+## Configuration
+
+| Field                             | Description                                                                                                                 |
+| --------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| **Organization ID**               | Organization that emits the events                                                                                          |
+| **Events**                        | One or more event types to subscribe to                                                                                     |
+| **Verify Signature**              | Reject deliveries with a missing or invalid HMAC signature; enabled by default                                              |
+| **Timestamp Tolerance (Seconds)** | Reject deliveries outside this past-or-future window; defaults to `300`. Set to `0` only to disable freshness checking.      |
+
+Credentials use the same [ZebraByte Compliance API credentials](/en/compliance-reference/developers/api/n8n/authentication) as the action node.
+
+<Callout intent="warning">
+Keep signature verification enabled. Disabling it allows any system that knows
+the webhook URL to start the workflow. A valid signature without a timestamp
+tolerance can also be replayed.
+</Callout>
+## Supported events
+
+ZebraByte Compliance Trigger supports the same event set as webhook subscriptions, including:
+
+- Third party created / updated / deleted
+- User created / updated / deleted
+- Obligation created / updated / deleted
+- Rights request created / updated / deleted
+- Document created / updated / archived / unarchived / deleted
+- Document version created / updated / published / rejected / deleted
+- Document version signature requested / signed / cancelled
+- Document version approval quorum requested / updated / approved / rejected / voided
+- Task created / updated / deleted
+- Task comment created / updated / deleted
+
+See the full wire-format payloads in [Webhook Event Types](/en/compliance-reference/developers/api/webhooks/event-types).
+
+## Output
+
+Each trigger execution outputs the full webhook JSON body — the root envelope plus nested resource fields:
+
+| Root field       | Description                                                         |
+| ---------------- | ------------------------------------------------------------------- |
+| `eventId`        | Unique delivery identifier. Stable across retries; use it as an idempotency key |
+| `subscriptionId` | Webhook subscription ID                                             |
+| `organizationId` | Organization ID                                                     |
+| `eventType`      | Event type (e.g. `document:updated`)                                |
+| `createdAt`      | Event timestamp                                                     |
+| `data`           | Current entity payload (resource fields live here, not at the root) |
+| `updatedFrom`    | Present on `*:updated` events — entity snapshot before the change   |
+
+ZebraByte Compliance also sends HTTP headers such as `Idempotency-Key`, `X-Probo-Webhook-Delivery-Id`, `X-Probo-Webhook-Event`, `X-Probo-Webhook-Organization-Id`, `X-Probo-Webhook-Timestamp`, `X-Probo-Webhook-Signature`, and `X-Probo-Webhook-Host`. The Trigger node uses the signature headers for verification; workflow expressions typically read the body root fields above. See [Delivery and recovery](/en/compliance-reference/developers/api/webhooks/delivery-and-recovery) for the full header and root-field reference.
+
+Example expressions:
+
+```text
+{{ $json.eventType }}
+{{ $json.organizationId }}
+{{ $json.updatedFrom.membership.role }}
+{{ $json.data.membership.role }}
+```
+
+## Quickstart
+
+
+
+1. **Add ZebraByte Compliance Trigger** to a new workflow.
+2. **Select credentials** and set the **Organization ID**.
+3. **Choose events**, for example `Document Version Signature Signed`.
+4. **Add downstream nodes** that use `$json.data` (and `$json.updatedFrom` for updates).
+5. **Activate the workflow**. The node registers the production webhook
+   subscription automatically.
+
+
+
+## Build reliable event workflows
+
+- Filter on `eventType` before accessing event-specific fields under `data`.
+- Check that optional fields exist. `updatedFrom` is present only for update
+  events.
+- Use `eventId` as an idempotency key before creating an external side effect.
+  ZebraByte Compliance retries transient HTTP failures with the same `eventId`.
+- Keep the workflow response fast. ZebraByte Compliance times out the HTTP delivery after 15
+  seconds. The trigger acknowledges the webhook before downstream execution.
+- Configure an n8n error workflow for failures after the trigger has already
+  returned `2xx`. ZebraByte Compliance only retries when the HTTP delivery itself fails.
+
+## Troubleshooting
+
+| Symptom                                   | Check                                                                                                   |
+| ----------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| Activation cannot create the subscription | `v1:webhook` scope, user permissions, organization ID, and n8n's configured production webhook URL     |
+| ZebraByte Compliance cannot deliver                      | Public DNS, HTTPS certificate, reverse proxy, firewall, and the subscription's endpoint URL. If the firewall allowlists source IPs, include the [Cloud egress address](/en/compliance-reference/deployment/ip-ranges) for your region |
+| Delivery returns `403`                    | Signature verification state, server clocks, and whether the subscription was recreated after a change |
+| Workflow receives no selected event       | The workflow is active and the event belongs to the selected organization and event set                 |
+| Duplicate downstream action               | Deduplicate with `eventId` and review manual or error-workflow retries                                  |
+
+If n8n moved to a new public URL, deactivate and reactivate the workflow so the
+node can replace the old subscription.
+
+## Related
+
+
+  - **[Webhook overview](/en/compliance-reference/developers/api/webhooks/overview)** — See which events webhooks cover and how delivery works
+  - **[Event types](/en/compliance-reference/developers/api/webhooks/event-types)** — Inspect payload fields for every supported event
+  - **[Signature verification](/en/compliance-reference/developers/api/webhooks/signature-verification)** — Verify HMAC-SHA256 signatures on the raw request body
+  - **[Delivery and recovery](/en/compliance-reference/developers/api/webhooks/delivery-and-recovery)** — Review the envelope, headers, retries, and failed-job recovery

@@ -1,0 +1,72 @@
+---
+title: Contributing
+description: Guide to contributing platform support, posture checks, and fixes to
+  the open-source Device Agent, including source paths and the security review process.
+---
+
+
+> **Upstream technical reference — not an active ZebraByte interface.** This adapted Probo reference describes upstream capabilities, commands and deployment examples. ZebraByte APIs are not currently available; self-hosting is an Enterprise option subject to agreement. Upstream endpoints, infrastructure, regions and security claims do not describe the ZebraByte managed service. Contact [ZebraByte](https://www.zebrabyte.ro/) for service availability.
+
+The official Device Agent is open source. Contributions that improve platform
+support, posture checks, packaging, or documentation are welcome.
+
+## Source code
+
+The agent lives in the [getprobo/probo](https://github.com/getprobo/probo)
+repository:
+
+| Path                                                           | Role                                      |
+| -------------------------------------------------------------- | ----------------------------------------- |
+| [`cmd/probo-agent`](https://github.com/getprobo/probo/tree/main/cmd/probo-agent)     | CLI, installers, service integration      |
+| [`pkg/deviceagent`](https://github.com/getprobo/probo/tree/main/pkg/deviceagent)     | Enrollment client, heartbeat, check logic |
+
+Read the repository
+[CONTRIBUTING.md](https://github.com/getprobo/probo/blob/main/CONTRIBUTING.md)
+for the full development setup before opening a pull request.
+
+## What to contribute
+
+Good fit for the official agent:
+
+- Support for additional operating systems, distributions, or architectures
+- Platform-specific fixes for existing posture checks
+- Packaging, install, or auto-update improvements that preserve the security model
+- Documentation and test coverage
+
+If you need an agent for an environment the official binary will not cover soon,
+you can also implement the [Device Agent API](/en/compliance-reference/developers/api/agent/overview)
+yourself. That path does not require merging into the official agent.
+
+## Security review timeline
+
+<Callout intent="warning" title="Expect a longer review">
+Pull requests that touch the device agent can take longer to merge. The agent
+runs on employee and server endpoints, so we perform an extensive security
+review before accepting changes. That review covers the threat model, check
+implementations, dependency surface, packaging, and update path—not only
+functional correctness.
+</Callout>
+
+Plan for iteration. We may ask for smaller diffs, additional tests, or design
+changes that keep the agent a posture reporter rather than remote control
+software. Thank you for the patience; the review protects users who install the
+official agent.
+
+## Platforms we test today
+
+Our end-to-end environment currently covers:
+
+- FreeBSD
+- Linux
+- Windows on AMD64
+- macOS on Apple silicon (M series)
+
+Windows on ARM is planned but is not yet part of that environment. Contributions
+that add or harden coverage for additional platforms are especially useful.
+
+## Next steps
+
+
+  - **[Security](/en/compliance-reference/product/device-agent/security)** — Push-only design, fixed checks, and why this is not an MDM
+  - **[Device Agent API](/en/compliance-reference/developers/api/agent/overview)** — Build a custom agent without waiting on the official binary
+  - **[Repository CONTRIBUTING.md](https://github.com/getprobo/probo/blob/main/CONTRIBUTING.md)** — Development environment and DCO requirements

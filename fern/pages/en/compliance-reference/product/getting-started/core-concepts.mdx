@@ -1,0 +1,160 @@
+---
+title: Core concepts
+description: Understand how ZebraByte Compliance's data model connects frameworks,
+  controls, internal controls, risks, evidence, audits, documents, and other core
+  records.
+---
+
+
+> **Documentation migration — early access.** This guide is adapted from the upstream Probo documentation. Feature availability depends on your ZebraByte service and version. Use [ZebraByte Compliance](https://app.zebrabyte.ro/) for your account; upstream example endpoints and service details are not ZebraByte service commitments.
+
+ZebraByte Compliance models a compliance program as connected records. Understanding those relationships helps teams avoid duplicate work and preserve traceability from a requirement to its implementation and evidence.
+
+
+How the main records relate. Every record belongs to one organization.
+
+```mermaid
+flowchart TB
+  subgraph required [What is required]
+    direction LR
+    framework["Framework"] --> control["Control"]
+    obligation["Obligation"] --> control
+    control --> soa["Statement of<br/>Applicability"]
+  end
+
+  subgraph operated [What you operate]
+    direction LR
+    internalControl["Internal control"] --> task["Task"]
+    internalControl --> evidence["Evidence"]
+    internalControl --> document["Document"]
+  end
+
+  subgraph assurance [Risk and assurance]
+    direction LR
+    asset["Asset"] --> risk["Risk"]
+    audit["Audit"] --> finding["Finding"]
+  end
+
+  control <-->|many-to-many| internalControl
+  internalControl -->|mitigates| risk
+  evidence -->|supports| audit
+```
+
+
+## Organizations
+
+The top-level entity in ZebraByte Compliance. All compliance data — frameworks, controls, risks, third parties, evidence — belongs to an organization. Users are invited as members of an organization.
+
+## Frameworks
+
+Compliance standards or custom programs your organization follows. Each framework contains controls that define expected outcomes.
+
+## Controls
+
+Specific requirements within a framework. For example, "Access controls must be implemented for all production systems" or "Data must be encrypted at rest." Controls represent what needs to be achieved.
+
+## Internal controls
+
+Actions and processes your organization implements to satisfy controls. A single internal control can satisfy multiple controls across different frameworks. For example, a "multi-factor authentication" internal control might satisfy access control requirements in both SOC 2 and ISO 27001.
+
+## Risks
+
+Potential adverse outcomes tracked by the organization. Risks can be linked to internal controls, obligations, vendor assessments, and structured risk-assessment scenarios.
+
+## Risk Assessments
+
+Structured analyses made from scopes, nodes, boundaries, processes, threats, and scenarios. Scenarios can link the analysis to risks in the organization’s risk register.
+
+## Third Parties
+
+External service providers and suppliers your organization relies on. Third-party management includes tracking contracts, conducting risk assessments, vetting, and monitoring compliance status.
+
+## Assets
+
+Systems, applications, databases, and infrastructure that your organization operates. Assets are inventoried and linked to the controls and risks that apply to them.
+
+## Evidence
+
+Files and URLs that support the operation of an internal control. Linking evidence to the implementation record keeps it reusable across every control supported by that internal control.
+
+## Tasks
+
+Actionable items assigned to team members. Tasks track work like implementing a control, reviewing a third party, completing an assessment, or remediating a finding. A task has a state, a priority, an optional deadline, and can repeat when that deadline passes. Tasks can stay in sync with Linear. See [Tasks](/en/compliance-reference/product/tasks/overview).
+
+## Audits
+
+Formal evaluations of your compliance posture. ZebraByte Compliance helps you prepare evidence packages, organize documentation, and track audit findings and remediation.
+
+## Documents
+
+Policies, procedures, reports, and other controlled content. Documents support versions, approval quorums, electronic signatures, publication, archival, and PDF export.
+
+## Findings
+
+Issues identified during an audit or another review. Finding kinds include major nonconformity, minor nonconformity, observation, and exception. Findings can be linked to one or more audits.
+
+## Obligations
+
+Legal and regulatory requirements your organization must fulfill. Obligations are tracked separately from framework controls to capture jurisdiction-specific requirements.
+
+## Data Classification
+
+Data records describe information handled by the organization, including sensitivity and business impact.
+
+## Processing Activities
+
+Records of data processing activities, as required for GDPR compliance. Each record documents what data is processed, the legal basis, retention periods, and data subjects involved.
+
+## DPIAs (Data Protection Impact Assessments)
+
+Assessments required for high-risk data processing activities under GDPR. DPIAs evaluate the necessity and proportionality of processing, and identify measures to mitigate risks to data subjects.
+
+## TIAs (Transfer Impact Assessments)
+
+Assessments for international data transfers. TIAs evaluate whether the destination country provides adequate data protection and what supplementary measures are needed.
+
+## Statements of Applicability (SoA)
+
+A reviewed record of which controls apply to an organization and why. It is commonly used with ISO 27001 but can represent applicability decisions for other control sets.
+
+## Access Reviews
+
+Campaigns that bring access entries from ZebraByte Compliance memberships, CSV data, or connected providers into one review. Decisions, flags, sources, and campaign statistics remain associated with the campaign.
+
+## Compliance Portal
+
+A public-facing portal for selected certifications, commitments, references, files, and links. Portal publication is separate from internal program publication.
+
+## Devices and Agent Runs
+
+Device records represent enrolled endpoints and their reported posture. Agent runs represent in-product agent work over authorized GRC data; they are distinct from Device Agent device enrollment.
+
+## Tags and Search
+
+Tags are organization-wide labels, each with a unique name and an optional color. One resource can carry several tags, and the same tag can sit on risks, documents, controls, third parties, tasks, assets, and most other compliance records. Tags are managed through the [GraphQL API](/en/compliance-reference/developers/graphql) and [MCP](/en/compliance-reference/developers/api/mcp/overview).
+
+Search finds any resource you are allowed to list. In the console, press Ctrl+K to open the spotlight: matching resources appear beside pages, grouped by type. Bare words match the start of titles, `tag:name` keeps only resources carrying that tag, and `type:name` narrows to a resource type.
+
+## How Concepts Relate
+
+The core workflow in ZebraByte Compliance follows this chain:
+
+- **Frameworks** contain **Controls** that define what must be achieved
+- **Internal controls** implement Controls — a single internal control can satisfy multiple Controls across Frameworks
+- **Risks** are mitigated by internal controls
+- **Evidence** supports internal controls
+- **Tasks** drive the day-to-day work of implementing and maintaining compliance
+- **Audits** verify that everything is in place and operating as expected
+- **Findings** preserve the issues identified during review
+- **Documents** formalize approved policies, procedures, and reports
+- **Tags** group related records across all of these types, and **search** finds them by title, id, tag, or type
+
+See [Compliance program](/en/compliance-reference/product/compliance-program) for how this chain is operated day to day.
+
+## Next Steps
+
+
+  - **[Product Overview](/en/compliance-reference/product/getting-started/product-overview)** — See how ZebraByte Compliance supports a compliance program from setup through audit
+  - **[Self-Hosted Quickstart](/en/compliance-reference/product/getting-started/quickstart)** — Run ZebraByte Compliance locally and set up your first compliance framework
+  - **[Glossary](/en/compliance-reference/product/getting-started/glossary)** — Look up ZebraByte Compliance, security, privacy, and compliance terms
+  - **[MCP API Overview](/en/compliance-reference/developers/api/mcp/overview)** — Interact with all these concepts programmatically via AI tools

@@ -1,0 +1,80 @@
+---
+title: Connector Directory
+description: Browse every access-review connector ZebraByte Compliance supports, the
+  credential type each one needs, and links to the setup guide for each provider.
+---
+
+
+> **Documentation migration — early access.** This guide is adapted from the upstream Probo documentation. Feature availability depends on your ZebraByte service and version. Use [ZebraByte Compliance](https://app.zebrabyte.ro/) for your account; upstream example endpoints and service details are not ZebraByte service commitments.
+
+ZebraByte Compliance connects to these providers as access sources. Each guide covers the connection method, the data ZebraByte Compliance collects, and the steps to connect.
+
+The connection methods ZebraByte Compliance offers when you open a vendor in **Settings** > **Connectors** > **Add more** (the **Marketplace**) are the source of truth for the methods available in your deployment. Some providers use OAuth or client credentials even when the guides below focus on API-key connectors.
+
+
+- **[How ZebraByte Compliance Protects Integration Credentials](/en/compliance-reference/product/access-review/integration-security)** — Encryption, access control, and data handling when you connect API keys or OAuth
+
+
+  - **[Amazon Web Services](/en/compliance-reference/product/access-review/aws)** — Workload identity (no credentials)
+  - **[Google Cloud](/en/compliance-reference/product/access-review/gcp)** — Workload identity (no credentials)
+  - **[Microsoft Azure](/en/compliance-reference/product/access-review/azure)** — Workload identity (no credentials)
+  - **[Anthropic](/en/compliance-reference/product/access-review/anthropic)** — Claude Console Admin API key
+  - **[OpenAI](/en/compliance-reference/product/access-review/openai)** — Organization Admin API key (Read only)
+  - **[OVHcloud](/en/compliance-reference/product/access-review/ovhcloud)** — OAuth, or a service account with an account READ policy
+  - **[Resend](/en/compliance-reference/product/access-review/resend)** — Full access API key
+  - **[Cursor](/en/compliance-reference/product/access-review/cursor)** — Team Admin API key
+  - **[OpenRouter](/en/compliance-reference/product/access-review/openrouter)** — Organization Management API key
+  - **[Deepgram](/en/compliance-reference/product/access-review/deepgram)** — Owner or Admin project API key
+  - **[Apollo.io](/en/compliance-reference/product/access-review/apollo)** — Master API key
+  - **[Cloudflare](/en/compliance-reference/product/access-review/cloudflare)** — Scoped API token
+  - **[Scaleway](/en/compliance-reference/product/access-review/scaleway)** — IAM API secret key
+  - **[Yousign](/en/compliance-reference/product/access-review/yousign)** — Production API key
+  - **[Railway](/en/compliance-reference/product/access-review/railway)** — Account API token
+  - **[Crisp](/en/compliance-reference/product/access-review/crisp)** — ZebraByte Compliance Marketplace plugin
+  - **[Dotfile](/en/compliance-reference/product/access-review/dotfile)** — Workspace API key
+  - **[Segment](/en/compliance-reference/product/access-review/segment)** — Public API token
+  - **[1Password](/en/compliance-reference/product/access-review/one-password)** — OAuth application client ID and secret (recommended), or SCIM Bridge bearer token
+  - **[Attio](/en/compliance-reference/product/access-review/attio)** — OAuth, or an access token with User Management Read
+  - **[authentik](/en/compliance-reference/product/access-review/authentik)** — API token plus base URL
+  - **[Better Stack](/en/compliance-reference/product/access-review/better-stack)** — Global API token plus team name
+  - **[Brex](/en/compliance-reference/product/access-review/brex)** — OAuth (recommended) or Business API key
+  - **[Brevo](/en/compliance-reference/product/access-review/brevo)** — Account API key
+  - **[Cal.com](/en/compliance-reference/product/access-review/calcom)** — OAuth (recommended) or API key
+  - **[Calendly](/en/compliance-reference/product/access-review/calendly)** — OAuth (recommended) or API key
+  - **[ClickHouse Cloud](/en/compliance-reference/product/access-review/clickhouse)** — Cloud API key ID and secret
+  - **[Datadog](/en/compliance-reference/product/access-review/datadog)** — Service access token plus site
+  - **[Daytona](/en/compliance-reference/product/access-review/daytona)** — Organization API key
+  - **[Elastic Cloud](/en/compliance-reference/product/access-review/elastic-cloud)** — Elastic Cloud API key (Organization owner role)
+  - **[Front](/en/compliance-reference/product/access-review/front)** — OAuth (recommended) or an API token with Teammates read
+  - **[GitHub](/en/compliance-reference/product/access-review/github)** — OAuth (recommended), GitHub App, or personal access token
+  - **[Grafana](/en/compliance-reference/product/access-review/grafana)** — Service account token plus base URL
+  - **[HubSpot](/en/compliance-reference/product/access-review/hubspot)** — OAuth (recommended) or private app access token
+  - **[incident.io](/en/compliance-reference/product/access-review/incident-io)** — Account-level API key
+  - **[Langfuse](/en/compliance-reference/product/access-review/langfuse)** — Organization-scoped API key
+  - **[Mercury](/en/compliance-reference/product/access-review/mercury)** — Read Only API token
+  - **[Metabase](/en/compliance-reference/product/access-review/metabase)** — Administrators group API key
+  - **[Neon](/en/compliance-reference/product/access-review/neon)** — Organization API key
+  - **[Nuki](/en/compliance-reference/product/access-review/nuki)** — Nuki Web API token
+  - **[Okta](/en/compliance-reference/product/access-review/okta)** — Okta API token plus org domain
+  - **[PlanetScale](/en/compliance-reference/product/access-review/planetscale)** — OAuth (tick the organization when authorizing)
+  - **[Pylon](/en/compliance-reference/product/access-review/pylon)** — Admin-created API token
+  - **[Qovery](/en/compliance-reference/product/access-review/qovery)** — Organization API token
+  - **[Render](/en/compliance-reference/product/access-review/render)** — Account API key and workspace ID
+  - **[SendGrid](/en/compliance-reference/product/access-review/sendgrid)** — API key with Teammates access
+  - **[SigNoz](/en/compliance-reference/product/access-review/signoz)** — Service account API key
+  - **[Slack](/en/compliance-reference/product/access-review/slack)** — OAuth (workspace admin or owner)
+  - **[Supabase](/en/compliance-reference/product/access-review/supabase)** — Personal access token
+  - **[Tailscale](/en/compliance-reference/product/access-review/tailscale)** — API access token
+  - **[Tally](/en/compliance-reference/product/access-review/tally)** — User-scoped Tally API key
+  - **[UpCloud](/en/compliance-reference/product/access-review/upcloud)** — Main-account API token
+  - **[ElevenLabs](/en/compliance-reference/product/access-review/elevenlabs)** — API key with Workspace Members Read
+  - **[New Relic](/en/compliance-reference/product/access-review/new-relic)** — User key plus region
+  - **[Retool](/en/compliance-reference/product/access-review/retool)** — API access token with the Users Read scope (Enterprise)
+  - **[Twingate](/en/compliance-reference/product/access-review/twingate)** — Read-only API token plus network name
+  - **[UniFi](/en/compliance-reference/product/access-review/unifi)** — Site Manager API key plus console ID
+  - **[MongoDB Atlas](/en/compliance-reference/product/access-review/mongodb-atlas)** — Service account client ID and secret
+
+
+<Callout intent="note">
+More connectors are being added. A provider not listed yet can still be brought in through a [CSV source](/en/compliance-reference/product/access-review/csv-sources).
+</Callout>

@@ -1,0 +1,42 @@
+name: Fern preview (ZebraByte draft)
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    branches: [main]
+    paths:
+      - 'fern/**'
+      - 'images/**'
+      - '.github/workflows/fern-preview.yml'
+permissions:
+  contents: read
+concurrency:
+  group: fern-preview-zebrabyte
+  cancel-in-progress: true
+jobs:
+  preview:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'fern/bootstrap-zebrabyte'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate
+        run: npx --yes --package=fern-api@5.240.0 fern check
+      - name: Generate Fern preview only
+        env:
+          FERN_TOKEN: ${{ secrets.FERN_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -z "${FERN_TOKEN:-}" ]; then
+            echo 'FERN_TOKEN is not configured' >&2
+            exit 1
+          fi
+          npx --yes --package=fern-api@5.240.0 fern generate --docs --preview --id zebrabyte-docs-review --no-prompt 2>&1 | tee "$RUNNER_TEMP/fern-preview.log"
+          printf '### Fern draft preview\n\n' >> "$GITHUB_STEP_SUMMARY"
+          grep -Eo 'https://[^[:space:]()]+\.docs\.buildwithfern\.com[^[:space:]()]*' "$RUNNER_TEMP/fern-preview.log" | sort -u >> "$GITHUB_STEP_SUMMARY" || true

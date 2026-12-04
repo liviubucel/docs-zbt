@@ -1,0 +1,79 @@
+---
+title: Probo documentation
+description: "Official documentation for Probo, the open-source compliance platform: product guides, API and MCP reference, and Cloud or self-hosted deployment."
+head:
+  - tag: title
+    content: "Probo Docs: Compliance Platform Documentation"
+  - tag: meta
+    attrs:
+      property: og:title
+      content: "Probo Docs: Compliance Platform Documentation"
+next:
+  link: "/docs/product/getting-started"
+  label: "Getting started"
+---
+
+import { LinkCard } from "@astrojs/starlight/components";
+
+Probo is an open-source governance, risk, and compliance (GRC) platform for engineering, security, and compliance teams. It brings together requirements, controls, evidence, risks, audits, and the information you share with customers. Start a program, find the steps for a task, or connect Probo to your own tools.
+
+## Choose your path
+
+<div className="docs-journey">
+  <LinkCard
+    title="Get started"
+    description="Understand Probo and set up your first compliance program."
+    href="/docs/product/getting-started"
+  />
+  <LinkCard
+    title="Use Probo"
+    description="Work with controls, evidence, risks, audits, and your Compliance Portal."
+    href="/docs/product"
+  />
+  <LinkCard
+    title="Developers"
+    description="Connect your tools with GraphQL, the CLI, MCP, n8n, and webhooks."
+    href="/docs/developers"
+  />
+  <LinkCard
+    title="Deploy Probo"
+    description="Choose Probo Cloud or operate Probo on your own infrastructure."
+    href="/docs/deployment"
+  />
+</div>
+
+## Explore Probo
+
+New to the platform? The [product overview](/docs/product/getting-started/product-overview) explains how engineering, security, and compliance teams work together in Probo.
+
+Already know where you are starting?
+
+- **Cloud customer:** review [Probo Cloud](/docs/deployment/cloud), including regions, shared responsibility, and onboarding.
+- **Self-host operator:** start with [self-hosting](/docs/deployment/self-hosting), then choose Docker Compose or Kubernetes.
+- **Integrator:** use the [developer guides](/docs/developers) to choose an interface and authenticate.
+
+## Core product areas
+
+Your records stay connected across a compliance program. Find the area that matches the work in front of you.
+
+<div className="docs-resource-list">
+
+| I want to…                                         | Start here                                                                                                          |
+| -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| Connect requirements to controls and evidence      | [Compliance program](/docs/product/compliance-program)                                                              |
+| Assign work, set deadlines, or sync with Linear    | [Tasks](/docs/product/tasks/overview)                                                                               |
+| Understand and manage exposure                     | [Risk management](/docs/product/risk-management) and [third-party management](/docs/product/third-party-management) |
+| Document processing and share approved information | [Privacy management](/docs/product/privacy-management) and [Compliance Portal](/docs/product/compliance-portal)     |
+| Manage memberships, SSO, SCIM, and access reviews  | [Identity and access](/docs/product/identity-and-access)                                                            |
+
+</div>
+
+## Learn the model
+
+- [Core concepts](/docs/product/getting-started/core-concepts) — how requirements, controls, evidence, and other records relate.
+- [Glossary](/docs/product/getting-started/glossary) — product, security, privacy, and compliance terminology.
+- [Choose a deployment](/docs/product/getting-started/choose-deployment) — the responsibility differences between managed Cloud, Docker Compose, and Kubernetes.
+
+## More resources
+
+Probo is open source. [Browse the repository](https://github.com/getprobo/probo), [report a bug or request a feature](https://github.com/getprobo/probo/issues), or [join the community](https://discord.com/invite/8qfdJYfvpY) to discuss Probo with other users.

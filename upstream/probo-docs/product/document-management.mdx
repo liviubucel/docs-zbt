@@ -1,0 +1,117 @@
+---
+title: Document management
+description: See how Probo documents move through draft versions, approval quorums, electronic signatures, publication, archival, and PDF export.
+---
+
+import { LinkCard, CardGrid } from "@astrojs/starlight/components";
+import MermaidDiagram from "../../../../components/docs/MermaidDiagram.astro";
+import documentLifecycle from "./document-lifecycle.mermaid?raw";
+
+Probo documents are controlled records for policies, procedures, reports, and other compliance material. A document has a single history of revisions; a published version is a tag on one of those revisions and preserves the content and decisions that were current at that point in time.
+
+<MermaidDiagram
+  chart={documentLifecycle}
+  caption="Lifecycle of a single document version. Archiving applies to the document, not to one version."
+/>
+
+## The document page
+
+Each document opens on a single page. Properties, linked controls, approvers, and signatories sit in a side column you can collapse. The text is laid out on A4 pages, like the PDF export, under a fixed formatting toolbar with an insert menu and a mode switch: **Viewing**, **Editing**, or **Suggesting**.
+
+The toolbar shows who else has the document open, and each collaborator's caret has its own color. Archive, unarchive, delete, and **Download PDF** are in the page menu. Generated documents open in view mode only, and the page says why.
+
+The page keeps its mode and side column (open comments, comment history, or document history) in the URL, so a reload or a shared link opens the same view. Once the approvers, signatories, or linked controls card holds more than one page of entries, it shows a search field.
+
+## Versions and publication
+
+Edit the document in place. Each change is saved to the document's history as a revision. Click **Publish** to create a version, a tag on the revision current at that moment:
+
+- **Changelog:** describe what changed in this version. It is required.
+- **Version number:** **Major** starts the next version number and cancels the signature requests of earlier major versions. **Minor** keeps the current major version and the signature requests open on it.
+- **Request approval:** add the approvers who must sign off before the version is published, for a minor or a major version. Without approval the version is published right away. Publishing a major version without approval clears the document's default approvers.
+
+When a minor version is approved, the signature requests open on the previous version carry over to it. A version ends its revision, so edits made after publishing go into a new revision and never move the version's tag.
+
+When you create a document, the optional **Starting version** field (`major.minor`, for example `3.2`) sets the number of its first published version, which helps when the document already has a version history outside Probo. Later versions count up from it. Without it, the first version is 1.0 for a major publish or 0.1 for a minor one.
+
+Open suggestions do not block publishing. The publish dialog warns about open comments and suggestions, and open suggestions are left out of the published version. They stay open on the document, so you can still accept or reject them later.
+
+In **Viewing** mode, open **History** to list the document's revisions, with each published version shown as a tag on its revision. Turn on **Versions only** to list the tagged revisions alone. Opening a revision shows it read only and adds a `revision` parameter to the URL, so you can share a link to that exact state. Older links with a `version` parameter still work and open the revision that version tags. Click **Show latest** to go back to the current version.
+
+The side column follows the version on screen. A previous version shows its own approval decisions, read only, and its own signatures, so you can see who approved and signed that exact version.
+
+Versions published before probod v0.363.0 appear in the history once the `link-document-versions` command has linked each one to the revision it was taken at. A version whose content matches no revision stays out of the history.
+
+Archived documents remain part of the record but are removed from active use. Avoid editing a document merely to change its approval history; create a new version when the controlled content changes.
+
+To share selected documents outside your workspace, configure their portal visibility separately. See [Publishing content in the Compliance Portal](/docs/product/compliance-portal/publishing-content).
+
+## Review with comments and suggestions
+
+Members can review a draft in place, on the document page:
+
+- **Comments:** select a passage, click **Comment**, and write a note. Comments support rich text and member mentions. Anyone who can comment can reply, **Resolve** a thread, or **Reopen** it later. Only the author of a comment can edit or delete it.
+- **Suggestions:** switch on **Suggesting** to record your edits as redlines instead of changing the document. A reviewer with the right permission accepts or rejects each suggestion in place.
+
+Suggesting mode tracks these changes:
+
+| Change           | What is tracked                                                                                                   |
+| ---------------- | ----------------------------------------------------------------------------------------------------------------- |
+| Text             | Insertions, deletions, and removed line breaks                                                                    |
+| Character styles | Bold, italic, underline, strikethrough, code, and links. Readers see the previous formatting until it is accepted |
+| Blocks           | Headings, lists and list nesting, quotes, code blocks, dividers, images, files, and mentions                      |
+| Tables           | Inserting or deleting a row, a column, or a whole table                                                           |
+
+Accepting a suggestion keeps the new text, style, or block. Rejecting it restores what was there before, including the previous formatting. Each margin card describes the change in words, such as `Add: "…"`, `Delete: "…"`, `Format: bold`, or `Add row: with text "…"`.
+
+Row suggestions are refused on tables with merged cells. Any other table structure edit made while suggesting is dropped with a message, rather than saved without a redline.
+
+Comments and suggestions show as cards beside the text they refer to, and stay in sync across open tabs. A suggestion card appears as soon as you make the change, without waiting for the server, and lists each change it makes. From a card you can resolve, edit, accept, or reject, and open the thread to reply. The comments view switches between **Open** threads and **All comments**, which also lists resolved threads.
+
+Each suggestion has its own comment thread, so reviewers can discuss a change before it is decided. Once a suggestion is accepted or rejected, the history keeps the changes it made. If the author undoes all the edits in a suggestion, Probo rejects it automatically; it reopens if those edits come back.
+
+Viewers and auditors can comment and suggest without being able to edit the document. Only owners and admins can accept or reject suggestions; see [Roles and permissions](/docs/product/roles-and-permissions).
+
+Members with read-only access open the same live document as editors, so they see other people's edits as they happen. Probo rejects any content change sent from a read-only session. To propose a change, a reviewer leaves a comment or switches on **Suggesting**.
+
+The document stays editable while suggestions are open. A direct edit outside a suggestion is applied; an edit that lands on an open suggestion is refused. Open suggestions do not block [publishing](#versions-and-publication) the document or restoring an earlier version.
+
+Comments and suggestions are also available through the GraphQL API (including each suggestion's thread and the changes a decision made), the [MCP server](/docs/developers/api/mcp/tools/catalog/documents-and-approvals), and the [n8n node](/docs/developers/api/n8n/resources/document-suggestion). An automation can start a suggestion from a quoted passage and its replacement, then add text, format, or table redlines to it. The `changeDocumentText`, `changeDocumentFormat`, `changeDocumentTable`, and `changeDocumentBlock` tools either apply a change directly (`APPLY`) or record it on an open suggestion (`SUGGEST`), without sending editor JSON.
+
+## Approval quorums
+
+An approval quorum defines who must decide before a document can proceed. Decisions are recorded against a specific version so later revisions do not rewrite the history of an earlier approval.
+
+## Electronic signatures
+
+Signature requests also belong to a document version. A request can be completed, cancelled, or voided according to its state. Confirm the signer identity and intended document version before requesting signatures.
+
+## Export and evidence
+
+Documents can be exported as PDF, one at a time from **Download PDF** or in bulk from the document list, and linked to controls and internal controls. A controlled document explains what the organization intends to do; evidence demonstrates that an internal control operated. Keeping those roles distinct makes audit review clearer.
+
+Access to drafts, approvals, and signatures follows organization authorization. Portal visitors use a separate access workflow for restricted published documents; see [Visitor access and NDA](/docs/product/compliance-portal/visitor-access-and-nda). Use the audit log when investigating changes to controlled records. See [Roles and permissions](/docs/product/roles-and-permissions).
+
+## Automation
+
+The history is one list in every interface: GraphQL `Document.history` and the MCP `listDocumentRevisions` tool take a `versioned` filter to return tagged revisions only, and the n8n **Get History** operation has an **Only Versioned** option. `publishDocument` requests approval for a minor or a major version when you pass approvers, and `bulkPublishDocuments` takes an optional `requestApproval`: each document with default approvers asks them first, which is the default for a major version, and the others publish directly. Bulk publishing never changes the default approvers; in the console, the **Publish documents** dialog shows this as **Request approval from the default approvers**. `createDocument` (MCP `addDocument`, n8n **Starting Version**) sets the starting version number.
+
+Approval decision and signature lists take a name search (`query`) on the approver or signatory, in GraphQL, MCP, and the n8n **Get Many Approval Decisions** and **Get Many Signatures** operations.
+
+<CardGrid>
+  <LinkCard
+    title="CLI document"
+    description="Manage documents and versions with prb document"
+    href="/docs/developers/cli/commands/document"
+  />
+  <LinkCard
+    title="MCP documents and approvals"
+    description="Operate documents, quorums, and signatures through MCP"
+    href="/docs/developers/api/mcp/tools/catalog/documents-and-approvals"
+  />
+  <LinkCard
+    title="n8n Document"
+    description="Automate document lifecycle workflows in n8n"
+    href="/docs/developers/api/n8n/resources/document"
+  />
+</CardGrid>

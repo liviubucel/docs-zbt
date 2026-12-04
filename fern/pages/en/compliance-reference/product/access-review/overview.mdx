@@ -1,0 +1,60 @@
+---
+title: Access Reviews Overview
+description: Learn how ZebraByte Compliance access reviews connect providers or CSV
+  data as sources, snapshot identities and permissions, and record reviewer decisions.
+---
+
+
+> **Documentation migration — early access.** This guide is adapted from the upstream Probo documentation. Feature availability depends on your ZebraByte service and version. Use [ZebraByte Compliance](https://app.zebrabyte.ro/) for your account; upstream example endpoints and service details are not ZebraByte service commitments.
+
+Access reviews let an organization take a point-in-time snapshot of identities and permissions, record reviewer decisions, and preserve the result of the campaign. Sources can be connected providers or CSV data exported from another system.
+
+## How It Works
+
+1. Connect a provider in **Settings** > **Connectors**, then add it as an access source in **Access Review** > **Sources** > **Add sources** (or add a CSV source).
+2. Create a campaign and attach the sources that define its scope.
+3. Start the campaign to fetch and snapshot available access entries.
+4. Review entries, add [flags](/en/compliance-reference/product/access-review/campaigns#flags) where useful, and record decisions.
+5. Complete the campaign after every entry has a decision.
+
+Campaign statistics describe the current review state. The snapshot remains separate from the provider’s live directory, so remediation in a provider does not silently rewrite the decision history.
+
+See [Run an Access Review Campaign](/en/compliance-reference/product/access-review/campaigns) for the complete console workflow.
+
+## What ZebraByte Compliance Collects
+
+For each account in a review, ZebraByte Compliance shows the following, wherever the provider exposes it. Fields the provider doesn't return are left blank.
+
+| Field      | What it tells reviewers                                 |
+| ---------- | ------------------------------------------------------- |
+| Name       | The account holder's name (service accounts are marked) |
+| Email      | The account's email address                             |
+| Role       | The role(s) the account holds in the provider           |
+| Admin      | Whether the account has administrator access            |
+| Status     | Whether the account is active or disabled               |
+| MFA        | Whether multi-factor authentication is enabled          |
+| Last login | When the account last signed in or was used             |
+
+## Connection Methods
+
+- **OAuth.** When a provider offers **OAuth** in the **Marketplace**, clicking **Connect** sends you to that provider's consent screen. Availability depends on the provider and your ZebraByte Compliance deployment.
+- **API key or client credentials.** You generate a credential on the provider and paste it into ZebraByte Compliance. The credential type and required permissions vary, so check the [Connector Directory](/en/compliance-reference/product/access-review/directory). Where a provider mints every key with a fixed prefix, ZebraByte Compliance refuses a value that does not match that shape, and names the expected form, before it calls the provider at all. That catches a half-copied key and the provider's other kinds of credential. It says nothing about whether the key itself works: only the provider can answer that.
+- **Workload identity.** Used by [Amazon Web Services](/en/compliance-reference/product/access-review/aws), [Google Cloud](/en/compliance-reference/product/access-review/gcp), and [Microsoft Azure](/en/compliance-reference/product/access-review/azure). For AWS, you create a read-only IAM role in your AWS account, and ZebraByte Compliance assumes it with a short-lived token. ZebraByte Compliance stores no AWS credentials.
+- **CSV.** Paste an exported account list for a system ZebraByte Compliance cannot connect to directly, from the **CSV** card in **Access Review** > **Sources** > **Add sources**. See [Create a CSV Access Source](/en/compliance-reference/product/access-review/csv-sources).
+
+Providers are connected under **Settings** > **Connectors**: click **Add more** to open the **Marketplace**, pick the provider, choose a connection method when it offers more than one, give the connector a **Name**, and click **Connect**. Access reviews live under **Access Review** in your organization sidebar: **Sources** turns connected providers into access sources, **Campaigns** runs reviews.
+
+See [How ZebraByte Compliance Protects Integration Credentials](/en/compliance-reference/product/access-review/integration-security) for encryption, access control, and data handling.
+
+## Review Boundaries
+
+Provider APIs expose different fields and may omit MFA, login, status, or role information. A blank value means the source did not provide it; it should not be interpreted as a passing or failing control. Reviewers remain responsible for deciding whether an identity and its access are appropriate.
+
+Recording a decision does not change the account in the provider. Complete revocations and role changes in the source system, then use the campaign record as evidence of the review.
+
+## Automation
+
+
+  - **[CLI access-review](/en/compliance-reference/developers/cli/commands/access-review)** — Manage sources and campaigns with prb access-review
+  - **[MCP access reviews](/en/compliance-reference/developers/api/mcp/tools/catalog/access-reviews)** — Operate access reviews from supported AI tools
+  - **[n8n Access Review](/en/compliance-reference/developers/api/n8n/resources/access-review)** — Automate campaign workflows in n8n

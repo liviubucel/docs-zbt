@@ -1,0 +1,64 @@
+---
+title: OpenRouter
+description: Connect OpenRouter as an access review source using an organization Management
+  API key so ZebraByte Compliance can list your organization's members.
+---
+
+
+> **Documentation migration — early access.** This guide is adapted from the upstream Probo documentation. Feature availability depends on your ZebraByte service and version. Use [ZebraByte Compliance](https://app.zebrabyte.ro/) for your account; upstream example endpoints and service details are not ZebraByte service commitments.
+
+ZebraByte Compliance reads your OpenRouter organization's members through the organization members API so you can review who has access.
+
+<Callout intent="warning">
+Use an organization **Management API key** (`sk-or-v1-…`) created at `openrouter.ai/settings/management-keys`. A **personal inference API key** will **not** work, because it is not an organization-owned management key and cannot list organization members.
+</Callout>
+## Prerequisites
+
+- ZebraByte Compliance organization administrator access
+- The **organization admin** (`org:admin`) role in OpenRouter (mint the management key from within the organization)
+- An OpenRouter **organization** (create one under **Settings** > **Preferences** before creating the key; this requires a verified email address)
+
+## Collected Fields
+
+| ZebraByte Compliance field | OpenRouter field                                         | Notes                                                                          |
+| ----------- | -------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| Name        | `first_name` `last_name`                                 | Combined into a full name; falls back to the email when neither is set         |
+| Email       | `email`                                                  | The member's email address                                                     |
+| Role        | `role`                                                   | `org:admin` maps to Admin, `org:member` maps to Member, otherwise the raw role |
+| Admin       | `role`                                                   | Flagged as an administrator when `role` is `org:admin`                         |
+| Status      | Not supported |                                                                                |
+| MFA         | Not supported |                                                                                |
+| Last login  | Not supported |                                                                                |
+| External ID | `id`                                                     | Stable identifier used to track the account across reviews                     |
+| Created at  | Not supported |                                                                                |
+
+## Step 1: Create an API Key
+
+
+![Creating a Management API key in OpenRouter settings](../../../../../assets/probo-docs/access-review/openrouter-create-api-key.webp)
+
+
+
+1. In OpenRouter (signed in as an organization **admin**), go to **Settings** > **Management API Keys** (`openrouter.ai/settings/management-keys`).
+2. Click **Create New Key**, name it (e.g. `Probo Access Review`), and confirm. Management keys have no per-scope toggles; the key type alone authorizes listing organization members.
+3. Copy the key (`sk-or-v1-…`) and store it securely. It's shown only once.
+
+
+
+## Step 2: Connect in ZebraByte Compliance
+
+
+
+1. In ZebraByte Compliance, go to **Settings** > **Connectors** and click **Add more** to open the **Marketplace**.
+2. Find **OpenRouter** and open it.
+3. Enter a **Name** for the connection (e.g. `main`), paste the management key into **API key**, and click **Connect**.
+4. Go to **Access Review** > **Sources**, click **Add sources**, tick **OpenRouter**, and click **Add**.
+
+
+
+ZebraByte Compliance names the source **OpenRouter** and pulls your organization's members into your campaigns.
+
+## Troubleshooting
+
+- **Key rejected.** Confirm it's an organization **Management API key** (`sk-or-v1-…`), not a personal inference key. A key that does not belong to an organization is rejected.
+- **No members appear.** The management key must belong to the organization you are reviewing and be created by an organization admin. A personal key returns no members.
