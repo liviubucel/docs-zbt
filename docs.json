@@ -4,9 +4,9 @@
   "name": "ZebraByte Documentation",
   "description": "Product documentation for ZebraByte Compliance, Cybersecurity and Hosting.",
   "colors": {
-    "primary": "#087443",
-    "light": "#51DDA0",
-    "dark": "#075D38"
+    "primary": "#000000",
+    "light": "#C4C4C4",
+    "dark": "#000100"
   },
   "logo": {
     "light": "/images/zbt-negru.svg",
@@ -681,5 +681,13 @@
       "source": "/my-collection/introduction",
       "destination": "/ro/index"
     }
-  ]
+  ],
+  "errors": {
+    "404": {
+      "redirect": true
+    }
+  },
+  "styling": {
+    "codeblocks": "system"
+  }
 }
