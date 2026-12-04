@@ -1,5 +1,9 @@
 # yaml-language-server: $schema=https://schema.buildwithfern.dev/docs-yml.json
 title: ZebraByte Documentation
+favicon: ../images/iconZebraByte.png
+logo:
+  href: https://www.zebrabyte.ro/
+  light: ../images/zbt-negru.svg
 instances:
   - url: zebrabyte.docs.buildwithfern.com
 colors:
@@ -22,8 +26,20 @@ navigation:
     contents:
       - page: Introducere
         path: ./pages/ro/introduction.mdx
+      - page: Managed Compliance
+        path: ./pages/ro/compliance.mdx
+      - page: Managed Cybersecurity
+        path: ./pages/ro/cybersecurity.mdx
+      - page: Managed Hosting
+        path: ./pages/ro/hosting.mdx
   - section: English
     slug: en
     contents:
       - page: Introduction
         path: ./pages/en/introduction.mdx
+      - page: Managed Compliance
+        path: ./pages/en/compliance.mdx
+      - page: Managed Cybersecurity
+        path: ./pages/en/cybersecurity.mdx
+      - page: Managed Hosting
+        path: ./pages/en/hosting.mdx
