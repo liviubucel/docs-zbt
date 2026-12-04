@@ -27,7 +27,7 @@ html.dark {
 .zbt-docs-languages { display:flex; gap:3px; padding:3px; border:1px solid var(--zbt-border); border-radius:8px; background:var(--zbt-surface); }
 .zbt-docs-languages a { padding:6px 12px; font-size:13px; color:var(--zbt-muted); border-radius:5px; }
 .zbt-docs-languages a[aria-current="page"] { background:var(--zbt-active); color:var(--zbt-ink); font-weight:600; }
-.zbt-docs-hero { display:grid; grid-template-columns:1.1fr 1fr; align-items:center; gap:clamp(28px,5vw,80px); min-height:380px; padding:36px 0 58px; border-bottom:1px solid var(--zbt-border); }
+.zbt-docs-hero { display:grid; grid-template-columns:1.1fr 1fr; align-items:center; gap:clamp(28px,5vw,80px); min-height:340px; padding:24px 0 44px; border-bottom:1px solid var(--zbt-border); }
 .zbt-docs-eyebrow { display:inline-flex; align-items:center; gap:9px; font-size:13px; font-weight:500; color:var(--zbt-muted); }
 .zbt-docs-dot { width:7px;height:7px;border-radius:50%;background:var(--zbt-accent); }
 .zbt-docs-hero h1 { font-size:clamp(38px,4.5vw,64px); font-weight:500; line-height:1.03; letter-spacing:-.045em; margin:24px 0 18px; color:var(--zbt-ink); }
@@ -45,7 +45,7 @@ html.dark {
 .zbt-docs-map small { display:block;font-size:12px;color:var(--zbt-muted);padding-top:5px; }
 .zbt-docs-section { padding:46px 0 32px;border-bottom:1px solid var(--zbt-border); }
 .zbt-docs-section-head>span { color:var(--zbt-muted);font:12px ui-monospace,monospace;letter-spacing:.05em; }
-.zbt-docs-section h2 { font-size:clamp(27px,3vw,38px);font-weight:500;letter-spacing:-.035em;margin:12px 0 24px;line-height:1.15; }
+.zbt-docs-section-head h2 { font-size:clamp(27px,3vw,38px);font-weight:500;letter-spacing:-.035em;margin:12px 0 24px;line-height:1.15; }
 .zbt-docs-home .card { background:var(--zbt-surface); border:1px solid var(--zbt-border);border-radius:10px; }
 .zbt-docs-home .card:hover { border-color:var(--zbt-accent); }
 .zbt-docs-footer { display:flex;gap:22px;flex-wrap:wrap;padding:30px 0;color:var(--zbt-muted);font-size:13px; }
@@ -59,3 +59,6 @@ html.dark {
  .zbt-docs-map { padding:16px; }
  .zbt-docs-map>a { gap:8px; padding:16px 4px; }
 }
+
+.zbt-docs-home .card [data-component-part="card-title"] { font-size:20px; font-weight:600; line-height:1.25; letter-spacing:-.025em; }
+.zbt-docs-home .card [data-component-part="card-content"] { font-size:15px; line-height:1.55; }
