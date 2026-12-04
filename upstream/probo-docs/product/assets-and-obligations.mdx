@@ -1,0 +1,64 @@
+---
+title: Assets and obligations
+description: Learn how Probo's asset inventory and obligation tracking capture systems, data stores, and legal or contractual requirements outside a framework.
+---
+
+import { LinkCard, CardGrid } from "@astrojs/starlight/components";
+
+Assets describe what your organization needs to protect. Obligations capture requirements specific to your organization, including those outside a framework. Together they provide context for [risk management](/docs/product/risk-management) and the [compliance program](/docs/product/compliance-program).
+
+## Assets
+
+An asset represents something the organization needs to understand and protect, such as a service, system, repository, device class, or data store. Record business impact and data sensitivity consistently so risk and control decisions can be compared.
+
+Link assets to the controls, internal controls, risks, and other records that explain how they are protected. An asset inventory is useful only while it reflects the systems the organization actually operates, so assign ownership and review it when architecture changes.
+
+Each asset keeps a change history, shown under **Change history** on the asset page. Every entry records when the asset was created, updated, or deactivated, who made the change (or **Sync** when an asset sync made it), and the values before and after. The history is append-only. It can also be read through GraphQL, [MCP](/docs/developers/api/mcp/tools/catalog/assets-and-data), the [CLI](/docs/developers/cli/commands/asset#prb-asset-change) (`prb asset change`), and the [n8n Asset Change Event](/docs/developers/api/n8n/resources/asset-change-event) resource, with the `core:asset:get` permission.
+
+## Obligations
+
+An obligation records a legal, regulatory, contractual, or customer requirement. It is separate from a framework control because the source and wording may be specific to the organization.
+
+Link obligations to:
+
+- controls that satisfy the requirement;
+- risks created by noncompliance;
+- internal controls and evidence showing implementation;
+- documents that formalize the organization’s response.
+
+Publishing asset and obligation lists creates reviewed snapshots for reporting. Continue to maintain the underlying records as systems and requirements change.
+
+## Automation
+
+<CardGrid>
+  <LinkCard
+    title="CLI asset"
+    description="Manage the asset inventory with prb asset"
+    href="/docs/developers/cli/commands/asset"
+  />
+  <LinkCard
+    title="CLI obligation"
+    description="Track obligations outside a framework"
+    href="/docs/developers/cli/commands/obligation"
+  />
+  <LinkCard
+    title="MCP assets and data"
+    description="Operate assets and related records through MCP"
+    href="/docs/developers/api/mcp/tools/catalog/assets-and-data"
+  />
+  <LinkCard
+    title="MCP obligations"
+    description="Manage obligations from supported AI tools"
+    href="/docs/developers/api/mcp/tools/catalog/obligations"
+  />
+  <LinkCard
+    title="n8n Asset"
+    description="Automate asset inventory workflows in n8n"
+    href="/docs/developers/api/n8n/resources/asset"
+  />
+  <LinkCard
+    title="n8n Obligation"
+    description="Automate obligation workflows in n8n"
+    href="/docs/developers/api/n8n/resources/obligation"
+  />
+</CardGrid>
