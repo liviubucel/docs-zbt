@@ -4,5 +4,3 @@ upstream/
 tools/
 drafts/
 *.draft.mdx
-quickstart.mdx
-index.mdx
