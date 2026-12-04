@@ -4,6 +4,9 @@ description: Connect Slack as an access review source with OAuth so ZebraByte Co
   can list your workspace members with their role and two-factor authentication status.
 ---
 
+
+> **Documentation migration — early access.** This guide is adapted from the upstream Probo documentation. Feature availability depends on your ZebraByte service and version. Use [ZebraByte Compliance](https://app.zebrabyte.ro/) for your account; upstream example endpoints and service details are not ZebraByte service commitments.
+
 ZebraByte Compliance reads your Slack workspace members through the `users.list` API. For each member it records the role and whether two-factor authentication is turned on. Slack connects through OAuth only, so there is no API key to create or paste.
 
 <Callout intent="warning">

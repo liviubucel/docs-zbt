@@ -5,6 +5,9 @@ description: Stand up a ZebraByte Compliance webhook receiver, create a subscrip
   handlers.
 ---
 
+
+> **Upstream technical reference — not an active ZebraByte interface.** This adapted Probo reference describes upstream capabilities, commands and deployment examples. ZebraByte APIs are not currently available; self-hosting is an Enterprise option subject to agreement. Upstream endpoints, infrastructure, regions and security claims do not describe the ZebraByte managed service. Contact [ZebraByte](https://www.zebrabyte.ro/) for service availability.
+
 This guide takes you from an empty HTTPS endpoint to a confirmed ZebraByte Compliance delivery. The handlers verify the signature on the raw body, parse the envelope, ignore duplicate `eventId` values, enqueue work, and return `2xx` quickly.
 
 You need:

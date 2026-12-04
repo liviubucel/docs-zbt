@@ -5,6 +5,9 @@ description: Connect Google Cloud as an access review source using Workload Iden
   service account keys.
 ---
 
+
+> **Documentation migration — early access.** This guide is adapted from the upstream Probo documentation. Feature availability depends on your ZebraByte service and version. Use [ZebraByte Compliance](https://app.zebrabyte.ro/) for your account; upstream example endpoints and service details are not ZebraByte service commitments.
+
 ZebraByte Compliance reads the identities of one Google Cloud project so you can review who has access. It lists the IAM users, groups, and service accounts of that project. Each source covers a single project, so ZebraByte Compliance does not list the other projects in your organization.
 
 Workload Identity Federation is the strongest access pattern ZebraByte Compliance uses for your Google Cloud project. You create a read-only service account and keep control of it. ZebraByte Compliance never stores Google Cloud service account keys or permanent credentials. The only values it stores are the workload identity provider resource and the service account email, which are not secrets.

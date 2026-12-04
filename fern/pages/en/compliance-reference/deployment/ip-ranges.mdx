@@ -5,6 +5,9 @@ description: Fixed ZebraByte Compliance Cloud outbound addresses for the EU and 
   webhooks, and provider API-key IP restrictions.
 ---
 
+
+> **Upstream technical reference — not an active ZebraByte interface.** This adapted Probo reference describes upstream capabilities, commands and deployment examples. ZebraByte APIs are not currently available; self-hosting is an Enterprise option subject to agreement. Upstream endpoints, infrastructure, regions and security claims do not describe the ZebraByte managed service. Contact [ZebraByte](https://www.zebrabyte.ro/) for service availability.
+
 ZebraByte Compliance Cloud uses a fixed public source address when it makes outbound HTTPS requests from each region. Allowlist that address when a provider, firewall, or webhook receiver restricts inbound traffic by IP.
 
 These addresses are **egress only**. They are not the IPs your browser or API clients use to reach `eu.probo.com` or `us.probo.com`.

@@ -5,6 +5,9 @@ description: Connect Microsoft Azure as an access review source using Workload I
   without storing client secrets.
 ---
 
+
+> **Documentation migration — early access.** This guide is adapted from the upstream Probo documentation. Feature availability depends on your ZebraByte service and version. Use [ZebraByte Compliance](https://app.zebrabyte.ro/) for your account; upstream example endpoints and service details are not ZebraByte service commitments.
+
 ZebraByte Compliance reads the identities of one Azure subscription so you can review who has access. It lists the users, groups, and service principals that hold Azure RBAC roles on that subscription. Each source covers a single subscription, so ZebraByte Compliance does not list the other subscriptions in your tenant.
 
 Workload Identity Federation is the strongest access pattern ZebraByte Compliance uses for your Azure subscription. You configure an app registration with a federated credential and grant read-only Azure RBAC access to ZebraByte Compliance's identity. ZebraByte Compliance never stores Azure client secrets or permanent credentials. The only values it stores are your tenant ID, application (client) ID, subscription ID, and environment, which are not secrets.

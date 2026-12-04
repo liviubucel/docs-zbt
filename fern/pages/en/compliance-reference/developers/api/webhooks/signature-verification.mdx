@@ -5,6 +5,9 @@ description: Verify ZebraByte Compliance webhook signatures with HMAC-SHA256 ove
   raw-body notes.
 ---
 
+
+> **Upstream technical reference — not an active ZebraByte interface.** This adapted Probo reference describes upstream capabilities, commands and deployment examples. ZebraByte APIs are not currently available; self-hosting is an Enterprise option subject to agreement. Upstream endpoints, infrastructure, regions and security claims do not describe the ZebraByte managed service. Contact [ZebraByte](https://www.zebrabyte.ro/) for service availability.
+
 Every ZebraByte Compliance webhook includes an HMAC signature. Verify it before parsing the body or performing side effects. Signature verification proves that the payload and timestamp were produced with your subscription's signing secret. A timestamp freshness check limits replay attacks.
 
 <Callout intent="error" title="Verify the raw request body">

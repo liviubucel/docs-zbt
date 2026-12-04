@@ -5,6 +5,9 @@ description: Receive signed HTTPS notifications when ZebraByte Compliance resour
   production receiver.
 ---
 
+
+> **Upstream technical reference — not an active ZebraByte interface.** This adapted Probo reference describes upstream capabilities, commands and deployment examples. ZebraByte APIs are not currently available; self-hosting is an Enterprise option subject to agreement. Upstream endpoints, infrastructure, regions and security claims do not describe the ZebraByte managed service. Contact [ZebraByte](https://www.zebrabyte.ro/) for service availability.
+
 Webhooks let your application react when records change in ZebraByte Compliance without polling. A subscription connects one HTTPS endpoint to a set of events in one organization. When a subscribed event occurs, ZebraByte Compliance sends a signed `POST` request with a JSON snapshot of the affected resource.
 
 Use webhooks to synchronize users and third parties, start document approval or signature workflows, and record privacy or compliance events in another system.

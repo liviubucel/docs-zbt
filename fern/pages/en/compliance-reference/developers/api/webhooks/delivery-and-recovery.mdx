@@ -5,6 +5,9 @@ description: Operate a production ZebraByte Compliance webhook receiver, coverin
   and failed-job recovery.
 ---
 
+
+> **Upstream technical reference — not an active ZebraByte interface.** This adapted Probo reference describes upstream capabilities, commands and deployment examples. ZebraByte APIs are not currently available; self-hosting is an Enterprise option subject to agreement. Upstream endpoints, infrastructure, regions and security claims do not describe the ZebraByte managed service. Contact [ZebraByte](https://www.zebrabyte.ro/) for service availability.
+
 Treat each ZebraByte Compliance webhook as an at-least-once notification of a change that already happened. Acknowledge quickly, make your handler idempotent, and reconcile with the API when a delivery ends as `FAILED`.
 
 ## Root envelope

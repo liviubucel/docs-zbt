@@ -4,6 +4,9 @@ description: Explains how probod loads its JSON/YAML config file at startup, the
   of probod-bootstrap, and which secrets must stay persistent across restarts.
 ---
 
+
+> **Upstream technical reference — not an active ZebraByte interface.** This adapted Probo reference describes upstream capabilities, commands and deployment examples. ZebraByte APIs are not currently available; self-hosting is an Enterprise option subject to agreement. Upstream endpoints, infrastructure, regions and security claims do not describe the ZebraByte managed service. Contact [ZebraByte](https://www.zebrabyte.ro/) for service availability.
+
 `probod` loads a JSON or YAML configuration file passed with `-cfg-file`.
 Configuration is read at startup and is not hot-reloaded. After changing the
 file, restart every application instance for the new settings to take effect.

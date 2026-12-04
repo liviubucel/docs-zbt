@@ -5,6 +5,9 @@ description: Install Device Agent on FreeBSD servers, run it as an rc.d service 
   ntpd, login.conf).
 ---
 
+
+> **Documentation migration — early access.** This guide is adapted from the upstream Probo documentation. Feature availability depends on your ZebraByte service and version. Use [ZebraByte Compliance](https://app.zebrabyte.ro/) for your account; upstream example endpoints and service details are not ZebraByte service commitments.
+
 Install and enroll Device Agent on FreeBSD hosts from the command line. FreeBSD has no tray app or browser enrollment: the agent is a single binary in `/usr/local/bin` that runs under `daemon(8)` from an `rc.d` script, and you manage it with `service(8)` like any other FreeBSD daemon.
 
 Release archives are published for FreeBSD on `amd64` and `arm64` (`probo-agent_Freebsd_x86_64.tar.gz` and `probo-agent_Freebsd_arm64.tar.gz`). Download them from the [Download page](/download) or from [GitHub Releases](https://github.com/getprobo/probo/releases) under the `probo-agent/v*` tag.

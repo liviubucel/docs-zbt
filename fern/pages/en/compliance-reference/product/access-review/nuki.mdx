@@ -5,6 +5,9 @@ description: Connect Nuki as an access review source using a Nuki Web API token 
   Nuki Web account.
 ---
 
+
+> **Documentation migration — early access.** This guide is adapted from the upstream Probo documentation. Feature availability depends on your ZebraByte service and version. Use [ZebraByte Compliance](https://app.zebrabyte.ro/) for your account; upstream example endpoints and service details are not ZebraByte service commitments.
+
 ZebraByte Compliance uses the Nuki Web API to read the users of your Nuki Web account together with the device authorizations attached to them, so you can review who has access. Authorizations that belong to no account user, such as keypad codes, fobs and bridges, appear as service accounts without an email address. An account user Nuki records as a company is listed as a service account too, but keeps its name and email. Nuki exposes no administrator flag on an account user, so ZebraByte Compliance marks no Nuki account as an administrator.
 
 <Callout intent="warning">

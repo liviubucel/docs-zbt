@@ -1,15 +1,33 @@
 # yaml-language-server: $schema=https://schema.buildwithfern.dev/docs-yml.json
-title: ZebraByte Documentation
+title: ZebraByte | Documentation
 favicon: ../images/iconZebraByte.png
 logo:
   href: https://www.zebrabyte.ro/
   light: ../images/zbt-negru.svg
+  dark: ../images/zbt-alb.svg
+  height: 42
+  right-text: Docs
 instances:
 - url: zebrabyte.docs.buildwithfern.com
 colors:
   accent-primary:
-    light: '#15803D'
-    dark: '#07C983'
+    light: '#087443'
+    dark: '#48D99A'
+  background:
+    light: '#FFFFFF'
+    dark: '#101114'
+  header-background:
+    light: '#FFFFFF'
+    dark: '#101114'
+  sidebar-background:
+    light: '#FAFAFB'
+    dark: '#141519'
+  border:
+    light: '#E4E6E9'
+    dark: '#292C32'
+  card-background:
+    light: '#F7F8F9'
+    dark: '#181A1F'
 navbar-links:
 - type: minimal
   text: Website
@@ -21,11 +39,11 @@ navbar-links:
   text: Customer portal
   href: https://portal.zebrabyte.ro/
 navigation:
-- section: Română
-  slug: ro
-  contents:
+- tab: ro
+  layout:
   - page: Introducere
     path: ./pages/ro/introduction.mdx
+    slug: introducere
   - page: Acces și suport
     path: ./pages/ro/account-support.mdx
   - section: ZebraByte Compliance
@@ -37,7 +55,7 @@ navigation:
     - section: Ghiduri de produs
       slug: product
       contents:
-      - section: Getting Started
+      - section: Primii pași
         slug: getting-started
         contents:
         - page: Prezentarea produsului
@@ -49,15 +67,19 @@ navigation:
     path: ./pages/ro/hosting.mdx
   - page: API și integrări
     path: ./pages/ro/developers.mdx
+    slug: api-and-integrations
   - page: Enterprise și găzduire proprie
     path: ./pages/ro/enterprise.mdx
   - page: Actualizări și versiuni
     path: ./pages/ro/releases.mdx
-- section: English
-  slug: en
-  contents:
+  - page: Notificări legale
+    slug: legal-notices
+    path: ./pages/ro/legal-notices.mdx
+- tab: en
+  layout:
   - page: Introduction
     path: ./pages/en/introduction.mdx
+    slug: introduction
   - page: Account and support
     path: ./pages/en/account-support.mdx
   - section: ZebraByte Compliance
@@ -1011,7 +1033,41 @@ navigation:
     path: ./pages/en/hosting.mdx
   - page: API and integrations
     path: ./pages/en/developers.mdx
+    slug: api-and-integrations
   - page: Enterprise and self-hosting
     path: ./pages/en/enterprise.mdx
   - page: Updates and releases
     path: ./pages/en/releases.mdx
+  - page: Legal notices
+    slug: legal-notices
+    path: ./pages/en/legal-notices.mdx
+layout:
+  header-height: 72px
+  page-width: 1440px
+  content-width: 760px
+  sidebar-width: 288px
+  searchbar-placement: header
+  tabs-placement: header
+theme:
+  sidebar: minimal
+  tabs:
+    style: default
+    placement: header
+  footer-nav: minimal
+tabs:
+  ro:
+    display-name: Română
+    slug: ro
+  en:
+    display-name: English
+    slug: en
+redirects:
+- source: /my-collection/introduction
+  destination: /ro/introducere
+  permanent: false
+- source: /my-collection/get-data
+  destination: /en/api-and-integrations
+  permanent: false
+- source: /my-collection/post-data
+  destination: /en/api-and-integrations
+  permanent: false

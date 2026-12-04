@@ -4,6 +4,9 @@ description: Step-by-step guide to deploying ZebraByte Compliance on Kubernetes 
   the Helm chart, external PostgreSQL and S3 storage, ingress, monitoring, and upgrades.
 ---
 
+
+> **Upstream technical reference — not an active ZebraByte interface.** This adapted Probo reference describes upstream capabilities, commands and deployment examples. ZebraByte APIs are not currently available; self-hosting is an Enterprise option subject to agreement. Upstream endpoints, infrastructure, regions and security claims do not describe the ZebraByte managed service. Contact [ZebraByte](https://www.zebrabyte.ro/) for service availability.
+
 The ZebraByte Compliance Helm chart deploys the ZebraByte Compliance application and headless Chrome. For production, connect the chart to an external PostgreSQL database and S3-compatible object storage that your team already operates and backs up.
 
 Use Kubernetes when your team already has established practices for ingress, certificates, secrets, monitoring, and database operations. Kubernetes does not make ZebraByte Compliance highly available by itself.
