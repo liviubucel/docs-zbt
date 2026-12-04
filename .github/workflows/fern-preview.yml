@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   preview:
-    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'fern/bootstrap-zebrabyte'
+    if: github.event.pull_request.head.repo.full_name == github.repository && (github.event.pull_request.head.ref == 'fern/bootstrap-zebrabyte' || github.event.pull_request.head.ref == 'fern/portal-design')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -37,6 +37,6 @@ jobs:
             echo 'FERN_TOKEN is not configured' >&2
             exit 1
           fi
-          npx --yes --package=fern-api@5.240.0 fern generate --docs --preview --id zebrabyte-docs-review --no-prompt 2>&1 | tee "$RUNNER_TEMP/fern-preview.log"
+          npx --yes --package=fern-api@5.240.0 fern generate --docs --preview --id zebrabyte-portal-design --no-prompt 2>&1 | tee "$RUNNER_TEMP/fern-preview.log"
           printf '### Fern draft preview\n\n' >> "$GITHUB_STEP_SUMMARY"
           grep -Eo 'https://[^[:space:]()]+\.docs\.buildwithfern\.com[^[:space:]()]*' "$RUNNER_TEMP/fern-preview.log" | sort -u >> "$GITHUB_STEP_SUMMARY" || true
