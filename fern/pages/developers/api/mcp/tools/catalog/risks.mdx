@@ -17,2591 +17,2591 @@ Select a tool to inspect its schemas and behavior. Schema links open the exact d
   <li>
     <details className="mcp-tool" id="listRisks" open>
       <summary>
-        
+
           <code>listRisks</code>
           List Risks
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List risks for the organization, or unplanned scenario-linked risks
           when risk_analysis_id is set.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListRisksInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L2187-L2212)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListRisksOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L2214-L2225)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L20679–L20690 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L20679-L20690)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getRisk">
       <summary>
-        
+
           <code>getRisk</code>
           Get Risk
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">Get a risk by ID.</p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetRiskInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L2227-L2234)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetRiskOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L2236-L2242)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L20691–L20702 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L20691-L20702)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="addRisk">
       <summary>
-        
+
           <code>addRisk</code>
           Add Risk
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Add a new risk to the organization.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>AddRiskInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L2244-L2265)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>AddRiskOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L2267-L2273)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L20703–L20714 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L20703-L20714)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="updateRisk">
       <summary>
-        
+
           <code>updateRisk</code>
           Update Risk
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">Update an existing risk.</p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>UpdateRiskInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L2275-L2295)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>UpdateRiskOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L2297-L2303)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L20715–L20726 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L20715-L20726)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="deleteRisk">
       <summary>
-        
+
           <code>deleteRisk</code>
           Delete Risk
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Delete a risk. Deleting a risk also deletes its history in risk
           analyses.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>DeleteRiskInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L2305-L2312)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>DeleteRiskOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L2314-L2321)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L20727–L20738 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L20727-L20738)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="listRiskObligations">
       <summary>
-        
+
           <code>listRiskObligations</code>
           List Risk Obligations
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List obligations linked to a risk.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListRiskObligationsInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L7638-L7654)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListRiskObligationsOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L7656-L7667)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L21927–L21938 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L21927-L21938)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="linkRisk">
       <summary>
-        
+
           <code>linkRisk</code>
           Link Risk
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Link a risk to a resource (document, internal control, or obligation).
           The resource type is determined from the resource_id GID.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>LinkRiskInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L7700-L7711)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>LinkRiskOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L7713-L7714)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L21951–L21962 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L21951-L21962)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="unlinkRisk">
       <summary>
-        
+
           <code>unlinkRisk</code>
           Unlink Risk
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Unlink a risk from a resource (document, internal control, or
           obligation). The resource type is determined from the resource_id GID.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>UnlinkRiskInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L7716-L7727)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>UnlinkRiskOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L7729-L7730)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L21963–L21974 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L21963-L21974)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="publishRiskList">
       <summary>
-        
+
           <code>publishRiskList</code>
           Publish Risk List
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Publish the risk register for an organization as a document. If a
           document already exists, a new version is created.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>PublishRiskListInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L12164-L12180)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>PublishRiskListOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L12182-L12193)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22971–L22982 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22971-L22982)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="publishRiskAnalysis">
       <summary>
-        
+
           <code>publishRiskAnalysis</code>
           Publish Risk Analysis
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Publish a risk analysis as a document. If a document already exists, a
           new version is created.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>PublishRiskAnalysisInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L12226-L12242)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>PublishRiskAnalysisOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L12244-L12255)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22995–L23006 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22995-L23006)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="listRiskAnalyses">
       <summary>
-        
+
           <code>listRiskAnalyses</code>
           List Risk Analyses
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List all risk assessments for an organization.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListRiskAnalysesInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L18811-L18827)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListRiskAnalysesOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L18829-L18840)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L24886–L24897 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L24886-L24897)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getRiskAnalysis">
       <summary>
-        
+
           <code>getRiskAnalysis</code>
           Get Risk Analysis
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           Get a risk assessment by ID. Optionally reconstruct matrix cells as of
           a given instant.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetRiskAnalysisInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L18842-L18854)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetRiskAnalysisOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L18856-L18862)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L24898–L24909 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L24898-L24909)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="addRiskAnalysis">
       <summary>
-        
+
           <code>addRiskAnalysis</code>
           Add Risk Analysis
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">Create a new risk assessment.</p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>AddRiskAnalysisInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L18864-L18893)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>AddRiskAnalysisOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L18895-L18901)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L24910–L24921 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L24910-L24921)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="updateRiskAnalysis">
       <summary>
-        
+
           <code>updateRiskAnalysis</code>
           Update Risk Analysis
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Update an existing risk assessment.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>UpdateRiskAnalysisInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L18903-L18928)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>UpdateRiskAnalysisOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L18930-L18936)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L24922–L24933 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L24922-L24933)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="deleteRiskAnalysis">
       <summary>
-        
+
           <code>deleteRiskAnalysis</code>
           Delete Risk Analysis
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">Delete a risk assessment.</p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>DeleteRiskAnalysisInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L18938-L18945)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>DeleteRiskAnalysisOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L18947-L18954)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L24934–L24945 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L24934-L24945)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="forkRiskAnalysis">
       <summary>
-        
+
           <code>forkRiskAnalysis</code>
           Fork Risk Analysis
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Fork a risk analysis, copying diagrams, treatment plans, and their
           relations.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ForkRiskAnalysisInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L18956-L18973)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ForkRiskAnalysisOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L18975-L18981)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L24946–L24957 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L24946-L24957)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="listRiskAnalysisDiagrams">
       <summary>
-        
+
           <code>listRiskAnalysisDiagrams</code>
           List Risk Analysis Diagrams
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List all diagrams for a risk analysis.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListRiskAnalysisDiagramsInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L18983-L18999)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListRiskAnalysisDiagramsOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19001-L19012)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L24958–L24969 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L24958-L24969)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getRiskAnalysisDiagram">
       <summary>
-        
+
           <code>getRiskAnalysisDiagram</code>
           Get Risk Analysis Diagram
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           Get a risk analysis diagram by ID.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetRiskAnalysisDiagramInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19014-L19021)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetRiskAnalysisDiagramOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19023-L19029)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L24970–L24981 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L24970-L24981)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getRiskAnalysisDiagramMermaidChart">
       <summary>
-        
+
           <code>getRiskAnalysisDiagramMermaidChart</code>
           Get Risk Analysis Diagram Mermaid Chart
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           Get the Mermaid chart for a risk analysis diagram.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetRiskAnalysisDiagramMermaidChartInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19031-L19038)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetRiskAnalysisDiagramMermaidChartOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19040-L19047)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L24982–L24993 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L24982-L24993)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="addRiskAnalysisDiagram">
       <summary>
-        
+
           <code>addRiskAnalysisDiagram</code>
           Add Risk Analysis Diagram
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Create a new risk analysis diagram.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>AddRiskAnalysisDiagramInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19049-L19060)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>AddRiskAnalysisDiagramOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19062-L19068)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L24994–L25005 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L24994-L25005)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="updateRiskAnalysisDiagram">
       <summary>
-        
+
           <code>updateRiskAnalysisDiagram</code>
           Update Risk Analysis Diagram
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Update an existing risk analysis diagram.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>UpdateRiskAnalysisDiagramInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19070-L19080)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>UpdateRiskAnalysisDiagramOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19082-L19088)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25006–L25017 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25006-L25017)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="deleteRiskAnalysisDiagram">
       <summary>
-        
+
           <code>deleteRiskAnalysisDiagram</code>
           Delete Risk Analysis Diagram
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">Delete a risk analysis diagram.</p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>DeleteRiskAnalysisDiagramInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19090-L19097)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>DeleteRiskAnalysisDiagramOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19099-L19106)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25018–L25029 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25018-L25029)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="listRiskAnalysisNodes">
       <summary>
-        
+
           <code>listRiskAnalysisNodes</code>
           List Risk Analysis Nodes
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List all nodes for a risk analysis diagram.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListRiskAnalysisNodesInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19108-L19124)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListRiskAnalysisNodesOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19126-L19137)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25030–L25041 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25030-L25041)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getRiskAnalysisNode">
       <summary>
-        
+
           <code>getRiskAnalysisNode</code>
           Get Risk Analysis Node
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           Get a risk assessment node by ID.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetRiskAnalysisNodeInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19139-L19146)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetRiskAnalysisNodeOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19148-L19154)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25042–L25053 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25042-L25053)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="addRiskAnalysisNode">
       <summary>
-        
+
           <code>addRiskAnalysisNode</code>
           Add Risk Analysis Node
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Create a new risk assessment node.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>AddRiskAnalysisNodeInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19156-L19174)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>AddRiskAnalysisNodeOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19176-L19182)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25054–L25065 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25054-L25065)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="updateRiskAnalysisNode">
       <summary>
-        
+
           <code>updateRiskAnalysisNode</code>
           Update Risk Analysis Node
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Update an existing risk assessment node.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>UpdateRiskAnalysisNodeInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19184-L19200)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>UpdateRiskAnalysisNodeOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19202-L19208)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25066–L25077 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25066-L25077)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="deleteRiskAnalysisNode">
       <summary>
-        
+
           <code>deleteRiskAnalysisNode</code>
           Delete Risk Analysis Node
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">Delete a risk assessment node.</p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>DeleteRiskAnalysisNodeInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19210-L19217)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>DeleteRiskAnalysisNodeOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19219-L19226)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25078–L25089 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25078-L25089)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="listRiskAnalysisBoundaries">
       <summary>
-        
+
           <code>listRiskAnalysisBoundaries</code>
           List Risk Analysis Boundaries
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List all boundaries for a risk analysis diagram.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListRiskAnalysisBoundariesInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19228-L19244)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListRiskAnalysisBoundariesOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19246-L19257)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25090–L25101 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25090-L25101)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getRiskAnalysisBoundary">
       <summary>
-        
+
           <code>getRiskAnalysisBoundary</code>
           Get Risk Analysis Boundary
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           Get a risk assessment boundary by ID.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetRiskAnalysisBoundaryInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19259-L19266)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetRiskAnalysisBoundaryOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19268-L19274)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25102–L25113 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25102-L25113)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="addRiskAnalysisBoundary">
       <summary>
-        
+
           <code>addRiskAnalysisBoundary</code>
           Add Risk Analysis Boundary
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Create a new risk assessment boundary.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>AddRiskAnalysisBoundaryInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19276-L19290)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>AddRiskAnalysisBoundaryOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19292-L19298)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25114–L25125 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25114-L25125)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="updateRiskAnalysisBoundary">
       <summary>
-        
+
           <code>updateRiskAnalysisBoundary</code>
           Update Risk Analysis Boundary
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Update an existing risk assessment boundary.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>UpdateRiskAnalysisBoundaryInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19300-L19313)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>UpdateRiskAnalysisBoundaryOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19315-L19321)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25126–L25137 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25126-L25137)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="deleteRiskAnalysisBoundary">
       <summary>
-        
+
           <code>deleteRiskAnalysisBoundary</code>
           Delete Risk Analysis Boundary
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Delete a risk assessment boundary.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>DeleteRiskAnalysisBoundaryInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19323-L19330)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>DeleteRiskAnalysisBoundaryOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19332-L19339)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25138–L25149 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25138-L25149)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="listRiskAnalysisProcesses">
       <summary>
-        
+
           <code>listRiskAnalysisProcesses</code>
           List Risk Analysis Processes
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List all processes for a risk analysis diagram.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListRiskAnalysisProcessesInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19341-L19357)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListRiskAnalysisProcessesOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19359-L19370)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25150–L25161 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25150-L25161)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getRiskAnalysisProcess">
       <summary>
-        
+
           <code>getRiskAnalysisProcess</code>
           Get Risk Analysis Process
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           Get a risk assessment process by ID.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetRiskAnalysisProcessInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19372-L19379)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetRiskAnalysisProcessOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19381-L19387)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25162–L25173 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25162-L25173)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="addRiskAnalysisProcess">
       <summary>
-        
+
           <code>addRiskAnalysisProcess</code>
           Add Risk Analysis Process
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Create a new risk assessment process.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>AddRiskAnalysisProcessInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19389-L19408)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>AddRiskAnalysisProcessOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19410-L19416)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25174–L25185 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25174-L25185)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="updateRiskAnalysisProcess">
       <summary>
-        
+
           <code>updateRiskAnalysisProcess</code>
           Update Risk Analysis Process
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Update an existing risk assessment process.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>UpdateRiskAnalysisProcessInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19418-L19434)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>UpdateRiskAnalysisProcessOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19436-L19442)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25186–L25197 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25186-L25197)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="deleteRiskAnalysisProcess">
       <summary>
-        
+
           <code>deleteRiskAnalysisProcess</code>
           Delete Risk Analysis Process
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Delete a risk assessment process.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>DeleteRiskAnalysisProcessInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19444-L19451)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>DeleteRiskAnalysisProcessOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19453-L19460)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25198–L25209 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25198-L25209)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="listRiskAnalysisThreats">
       <summary>
-        
+
           <code>listRiskAnalysisThreats</code>
           List Risk Analysis Threats
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List all threats for a risk analysis diagram.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListRiskAnalysisThreatsInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19462-L19478)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListRiskAnalysisThreatsOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19480-L19491)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25210–L25221 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25210-L25221)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getRiskAnalysisThreat">
       <summary>
-        
+
           <code>getRiskAnalysisThreat</code>
           Get Risk Analysis Threat
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           Get a risk assessment threat by ID.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetRiskAnalysisThreatInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19493-L19500)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetRiskAnalysisThreatOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19502-L19508)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25222–L25233 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25222-L25233)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="addRiskAnalysisThreat">
       <summary>
-        
+
           <code>addRiskAnalysisThreat</code>
           Add Risk Analysis Threat
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Create a new risk assessment threat.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>AddRiskAnalysisThreatInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19510-L19529)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>AddRiskAnalysisThreatOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19531-L19537)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25234–L25245 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25234-L25245)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="updateRiskAnalysisThreat">
       <summary>
-        
+
           <code>updateRiskAnalysisThreat</code>
           Update Risk Analysis Threat
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Update an existing risk assessment threat.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>UpdateRiskAnalysisThreatInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19539-L19555)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>UpdateRiskAnalysisThreatOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19557-L19563)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25246–L25257 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25246-L25257)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="deleteRiskAnalysisThreat">
       <summary>
-        
+
           <code>deleteRiskAnalysisThreat</code>
           Delete Risk Analysis Threat
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Delete a risk assessment threat.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>DeleteRiskAnalysisThreatInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19565-L19572)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>DeleteRiskAnalysisThreatOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19574-L19581)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25258–L25269 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25258-L25269)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="listRiskAnalysisScenarios">
       <summary>
-        
+
           <code>listRiskAnalysisScenarios</code>
           List Risk Analysis Scenarios
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List all scenarios for a risk analysis diagram.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListRiskAnalysisScenariosInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19583-L19599)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListRiskAnalysisScenariosOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19601-L19612)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25270–L25281 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25270-L25281)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getRiskAnalysisScenario">
       <summary>
-        
+
           <code>getRiskAnalysisScenario</code>
           Get Risk Analysis Scenario
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           Get a risk assessment scenario by ID.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetRiskAnalysisScenarioInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19614-L19621)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetRiskAnalysisScenarioOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19623-L19629)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25282–L25293 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25282-L25293)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="addRiskAnalysisScenario">
       <summary>
-        
+
           <code>addRiskAnalysisScenario</code>
           Add Risk Analysis Scenario
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Create a new risk assessment scenario.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>AddRiskAnalysisScenarioInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19631-L19645)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>AddRiskAnalysisScenarioOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19647-L19653)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25294–L25305 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25294-L25305)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="updateRiskAnalysisScenario">
       <summary>
-        
+
           <code>updateRiskAnalysisScenario</code>
           Update Risk Analysis Scenario
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Update an existing risk assessment scenario.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>UpdateRiskAnalysisScenarioInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19655-L19669)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>UpdateRiskAnalysisScenarioOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19671-L19677)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25306–L25317 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25306-L25317)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="deleteRiskAnalysisScenario">
       <summary>
-        
+
           <code>deleteRiskAnalysisScenario</code>
           Delete Risk Analysis Scenario
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Delete a risk assessment scenario.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>DeleteRiskAnalysisScenarioInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19679-L19686)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>DeleteRiskAnalysisScenarioOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19688-L19695)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25318–L25329 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25318-L25329)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="linkRiskAnalysisScenarioThreat">
       <summary>
-        
+
           <code>linkRiskAnalysisScenarioThreat</code>
           Link Risk Analysis Scenario Threat
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Link a threat to a risk assessment scenario.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>LinkRiskAnalysisScenarioThreatInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19697-L19708)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>LinkRiskAnalysisScenarioThreatOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19710-L19711)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25330–L25341 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25330-L25341)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="unlinkRiskAnalysisScenarioThreat">
       <summary>
-        
+
           <code>unlinkRiskAnalysisScenarioThreat</code>
           Unlink Risk Analysis Scenario Threat
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Unlink a threat from a risk assessment scenario.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>UnlinkRiskAnalysisScenarioThreatInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19713-L19724)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>UnlinkRiskAnalysisScenarioThreatOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19726-L19727)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25342–L25353 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25342-L25353)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="linkRiskAnalysisScenarioRisk">
       <summary>
-        
+
           <code>linkRiskAnalysisScenarioRisk</code>
           Link Risk Analysis Scenario Risk
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Link a risk to a risk assessment scenario.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>LinkRiskAnalysisScenarioRiskInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19729-L19740)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>LinkRiskAnalysisScenarioRiskOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19742-L19743)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25354–L25365 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25354-L25365)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="unlinkRiskAnalysisScenarioRisk">
       <summary>
-        
+
           <code>unlinkRiskAnalysisScenarioRisk</code>
           Unlink Risk Analysis Scenario Risk
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Unlink a risk from a risk assessment scenario.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>UnlinkRiskAnalysisScenarioRiskInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19745-L19756)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>UnlinkRiskAnalysisScenarioRiskOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L19758-L19761)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25366–L25377 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25366-L25377)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="listTreatmentPlans">
       <summary>
-        
+
           <code>listTreatmentPlans</code>
           List Treatment Plans
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List treatment plans for an organization, risk, or risk analysis.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListTreatmentPlansInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L2485-L2515)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListTreatmentPlansOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L2517-L2528)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25378–L25389 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25378-L25389)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getTreatmentPlan">
       <summary>
-        
+
           <code>getTreatmentPlan</code>
           Get Treatment Plan
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">Get a treatment plan by ID.</p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetTreatmentPlanInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L2530-L2537)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetTreatmentPlanOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L2539-L2545)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25390–L25401 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25390-L25401)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="addTreatmentPlan">
       <summary>
-        
+
           <code>addTreatmentPlan</code>
           Add Treatment Plan
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Create a treatment plan for a risk on a risk analysis.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>AddTreatmentPlanInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L2547-L2580)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>AddTreatmentPlanOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L2582-L2588)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25402–L25413 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25402-L25413)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="updateTreatmentPlan">
       <summary>
-        
+
           <code>updateTreatmentPlan</code>
           Update Treatment Plan
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Update an existing treatment plan.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>UpdateTreatmentPlanInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L2590-L2619)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>UpdateTreatmentPlanOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L2621-L2627)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25414–L25425 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25414-L25425)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="deleteTreatmentPlan">
       <summary>
-        
+
           <code>deleteTreatmentPlan</code>
           Delete Treatment Plan
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">Delete a treatment plan.</p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>DeleteTreatmentPlanInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L2629-L2636)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>DeleteTreatmentPlanOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L2638-L2645)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25426–L25437 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25426-L25437)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
 </ol>

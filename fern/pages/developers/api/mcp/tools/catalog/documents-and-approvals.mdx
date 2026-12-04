@@ -17,709 +17,709 @@ Select a tool to inspect its schemas and behavior. Schema links open the exact d
   <li>
     <details className="mcp-tool" id="listControlDocuments" open>
       <summary>
-        
+
           <code>listControlDocuments</code>
           List Control Documents
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List documents linked to a control.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListControlDocumentsInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L7576-L7592)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListControlDocumentsOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L7594-L7605)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L21903–L21914 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L21903-L21914)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="listDocuments">
       <summary>
-        
+
           <code>listDocuments</code>
           List Documents
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List documents for the organization. By default only ACTIVE documents
           are returned; pass status filter to include ARCHIVED.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListDocumentsInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L9599-L9644)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListDocumentsOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L9646-L9657)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22323–L22334 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22323-L22334)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getDocument">
       <summary>
-        
+
           <code>getDocument</code>
           Get Document
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">Get a document by ID.</p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetDocumentInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L9659-L9666)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetDocumentOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L9668-L9674)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22335–L22346 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22335-L22346)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="listDocumentCommentThreads">
       <summary>
-        
+
           <code>listDocumentCommentThreads</code>
           List Document Comment Threads
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List comment threads on a live document. Pass resolved to show only
           open or only resolved threads.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListDocumentCommentThreadsInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10064-L10086)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListDocumentCommentThreadsOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10088-L10099)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22347–L22358 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22347-L22358)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getDocumentCommentThread">
       <summary>
-        
+
           <code>getDocumentCommentThread</code>
           Get Document Comment Thread
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           Get a document comment thread by ID.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetDocumentCommentThreadInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10101-L10108)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetDocumentCommentThreadOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10110-L10116)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22359–L22370 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22359-L22370)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="listDocumentComments">
       <summary>
-        
+
           <code>listDocumentComments</code>
           List Document Comments
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List comments in a document comment thread.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListDocumentCommentsInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10118-L10134)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListDocumentCommentsOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10136-L10147)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22371–L22382 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22371-L22382)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getDocumentComment">
       <summary>
-        
+
           <code>getDocumentComment</code>
           Get Document Comment
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">Get a document comment by ID.</p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetDocumentCommentInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10149-L10156)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetDocumentCommentOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10158-L10164)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22383–L22394 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22383-L22394)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="createDocumentCommentThread">
       <summary>
-        
+
           <code>createDocumentCommentThread</code>
           Create Document Comment Thread
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Start a comment thread from a quote, or comment on an open suggestion
           by passing suggestion_id, which adds the comment to the suggestion's
           thread.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>CreateDocumentCommentThreadInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10166-L10186)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>CreateDocumentCommentThreadOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10188-L10197)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22395–L22406 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22395-L22406)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="createDocumentComment">
       <summary>
-        
+
           <code>createDocumentComment</code>
           Create Document Comment
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Reply on a document comment thread.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>CreateDocumentCommentInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10199-L10210)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>CreateDocumentCommentOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10212-L10218)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22407–L22418 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22407-L22418)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="updateDocumentComment">
       <summary>
-        
+
           <code>updateDocumentComment</code>
           Update Document Comment
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">Edit your own document comment.</p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>UpdateDocumentCommentInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10220-L10231)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>UpdateDocumentCommentOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10233-L10239)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22419–L22430 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22419-L22430)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="deleteDocumentComment">
       <summary>
-        
+
           <code>deleteDocumentComment</code>
           Delete Document Comment
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Delete your own document comment. The thread is deleted when it has no
           comments left, unless it belongs to a suggestion.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>DeleteDocumentCommentInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10241-L10248)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>DeleteDocumentCommentOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10250-L10263)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22431–L22442 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22431-L22442)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="resolveDocumentCommentThread">
       <summary>
-        
+
           <code>resolveDocumentCommentThread</code>
           Resolve Document Comment Thread
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Resolve a document comment thread. A suggestion's thread is resolved
           by accepting or rejecting the suggestion instead.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ResolveDocumentCommentThreadInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10265-L10272)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ResolveDocumentCommentThreadOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10274-L10280)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22443–L22454 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22443-L22454)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="reopenDocumentCommentThread">
       <summary>
-        
+
           <code>reopenDocumentCommentThread</code>
           Reopen Document Comment Thread
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Reopen a resolved document comment thread. Suggestion threads cannot
           be reopened.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ReopenDocumentCommentThreadInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10282-L10289)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ReopenDocumentCommentThreadOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10291-L10297)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22455–L22466 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22455-L22466)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="listDocumentSuggestions">
       <summary>
-        
+
           <code>listDocumentSuggestions</code>
           List Document Suggestions
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List redline suggestions on a live document. Pass status OPEN to list
           suggestions that still need a decision.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListDocumentSuggestionsInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10299-L10318)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListDocumentSuggestionsOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10320-L10331)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22467–L22478 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22467-L22478)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getDocumentSuggestion">
       <summary>
-        
+
           <code>getDocumentSuggestion</code>
           Get Document Suggestion
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           Get a document suggestion by ID.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetDocumentSuggestionInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10333-L10340)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetDocumentSuggestionOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10342-L10348)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22479–L22490 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22479-L22490)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="startDocumentSuggestion">
       <summary>
-        
+
           <code>startDocumentSuggestion</code>
           Start Document Suggestion
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Start a redline. Pass quote and replacement to mark that text in the
           document the way the editor does: the quote becomes a deletion, the
@@ -729,50 +729,50 @@ Select a tool to inspect its schemas and behavior. Schema links open the exact d
           updateDocument.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>StartDocumentSuggestionInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10350-L10386)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>StartDocumentSuggestionOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10388-L10394)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22491–L22502 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22491-L22502)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="changeDocumentText">
       <summary>
-        
+
           <code>changeDocumentText</code>
           Change Document Text
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Replace quoted text. mode APPLY writes it. mode SUGGEST stores it on
           an open suggestion started with startDocumentSuggestion: the quote
@@ -782,48 +782,48 @@ Select a tool to inspect its schemas and behavior. Schema links open the exact d
           updateDocument for this change.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ChangeDocumentTextInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10407-L10432)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ChangeDocumentOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10396-L10405)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Non-idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22503–L22514 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22503-L22514)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="changeDocumentFormat">
       <summary>
-        
+
           <code>changeDocumentFormat</code>
           Change Document Format
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Add or remove bold, italic, underline, strikethrough, code, or a link
           on quoted text. mode APPLY writes the style. mode SUGGEST stores it on
@@ -832,50 +832,50 @@ Select a tool to inspect its schemas and behavior. Schema links open the exact d
           Do not paint formatting marks with updateDocument.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ChangeDocumentFormatInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10434-L10466)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ChangeDocumentOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10396-L10405)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22515–L22526 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22515-L22526)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="changeDocumentTable">
       <summary>
-        
+
           <code>changeDocumentTable</code>
           Change Document Table
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Insert or delete a table row, column, or table. mode APPLY writes the
           table. mode SUGGEST stores the change on an open suggestion: accepting
@@ -884,48 +884,48 @@ Select a tool to inspect its schemas and behavior. Schema links open the exact d
           tables with updateDocument.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ChangeDocumentTableInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10468-L10514)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ChangeDocumentOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10396-L10405)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Non-idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22527–L22538 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22527-L22538)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="changeDocumentBlock">
       <summary>
-        
+
           <code>changeDocumentBlock</code>
           Change Document Block
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Change a heading, list, quote, code block, divider, image, file, or
           mention. mode APPLY writes the block. mode SUGGEST stores it on an
@@ -934,190 +934,190 @@ Select a tool to inspect its schemas and behavior. Schema links open the exact d
           updateDocument for these changes.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ChangeDocumentBlockInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10516-L10583)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ChangeDocumentOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10396-L10405)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Non-idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22539–L22550 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22539-L22550)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="acceptDocumentSuggestion">
       <summary>
-        
+
           <code>acceptDocumentSuggestion</code>
           Accept Document Suggestion
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Keep suggested insertions, drop suggested deletions, and resolve the
           suggestion thread.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>AcceptDocumentSuggestionInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10585-L10592)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>AcceptDocumentSuggestionOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10594-L10600)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22551–L22562 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22551-L22562)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="rejectDocumentSuggestion">
       <summary>
-        
+
           <code>rejectDocumentSuggestion</code>
           Reject Document Suggestion
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Drop suggested insertions, keep the original text, and resolve the
           suggestion thread.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>RejectDocumentSuggestionInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10602-L10609)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>RejectDocumentSuggestionOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10611-L10617)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22563–L22574 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22563-L22574)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="addDocument">
       <summary>
-        
+
           <code>addDocument</code>
           Add Document
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Add a new document to the organization.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>AddDocumentInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10619-L10662)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>AddDocumentOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10664-L10671)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22575–L22586 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22575-L22586)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="updateDocument">
       <summary>
-        
+
           <code>updateDocument</code>
           Update Document
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Update a document's title, classification, and other fields. Change
           text, formatting, tables, and blocks with changeDocumentText,
@@ -1125,188 +1125,188 @@ Select a tool to inspect its schemas and behavior. Schema links open the exact d
           instead of sending ProseMirror here.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>UpdateDocumentInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10691-L10727)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>UpdateDocumentOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10729-L10737)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22587–L22598 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22587-L22598)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="archiveDocument">
       <summary>
-        
+
           <code>archiveDocument</code>
           Archive Document
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Archive a document to prevent further modifications.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ArchiveDocumentInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10739-L10746)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ArchiveDocumentOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10748-L10754)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22599–L22610 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22599-L22610)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="unarchiveDocument">
       <summary>
-        
+
           <code>unarchiveDocument</code>
           Unarchive Document
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Unarchive a document to allow modifications again.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>UnarchiveDocumentInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10756-L10763)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>UnarchiveDocumentOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10765-L10771)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22611–L22622 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22611-L22622)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getDocumentVersion">
       <summary>
-        
+
           <code>getDocumentVersion</code>
           Get Document Version
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           Get a document version by ID. Versions are tags on the document
           history; discover them with listDocumentRevisions (set
           filter.versioned to list only the revisions that carry a version).
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetDocumentVersionInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10773-L10780)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetDocumentVersionOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10782-L10791)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22623–L22634 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22623-L22634)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="listDocumentRevisions">
       <summary>
-        
+
           <code>listDocumentRevisions</code>
           List Document Revisions
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List the history of a document, newest first. This is the only
           history. Each entry is a revision of the live document. A published
@@ -1314,143 +1314,143 @@ Select a tool to inspect its schemas and behavior. Schema links open the exact d
           Set filter.versioned to list only tagged revisions.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListDocumentRevisionsInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10939-L10961)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListDocumentRevisionsOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10963-L10982)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22635–L22646 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22635-L22646)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getDocumentHistorySnapshot">
       <summary>
-        
+
           <code>getDocumentHistorySnapshot</code>
           Get Document History Snapshot
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           Materialize document content at given Automerge heads with edit
           highlights.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetDocumentHistorySnapshotInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L10984-L11002)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetDocumentHistorySnapshotOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11004-L11018)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22647–L22658 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22647-L22658)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="restoreDocumentHistory">
       <summary>
-        
+
           <code>restoreDocumentHistory</code>
           Restore Document History
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Restore a draft document to a prior history point.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>RestoreDocumentHistoryInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11020-L11033)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>RestoreDocumentHistoryOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11035-L11041)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22659–L22670 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22659-L22670)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="publishDocument">
       <summary>
-        
+
           <code>publishDocument</code>
           Publish Document
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Publish the latest draft of a document. minor picks the version number
           and approver_ids picks whether an approval is requested first,
@@ -1461,688 +1461,688 @@ Select a tool to inspect its schemas and behavior. Schema links open the exact d
           publishes directly.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>PublishDocumentInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11043-L11063)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>PublishDocumentOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11065-L11078)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22671–L22682 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22671-L22682)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="deleteDocument">
       <summary>
-        
+
           <code>deleteDocument</code>
           Delete Document
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">Delete a document.</p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>DeleteDocumentInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11080-L11087)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>DeleteDocumentOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11089-L11096)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22683–L22694 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22683-L22694)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="listDocumentVersionSignatures">
       <summary>
-        
+
           <code>listDocumentVersionSignatures</code>
           List Document Version Signatures
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List all signatures for a document version.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListDocumentVersionSignaturesInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11098-L11133)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListDocumentVersionSignaturesOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11135-L11146)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22695–L22706 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22695-L22706)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getDocumentVersionSignature">
       <summary>
-        
+
           <code>getDocumentVersionSignature</code>
           Get Document Version Signature
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           Get a document version signature by ID.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetDocumentVersionSignatureInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11148-L11155)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetDocumentVersionSignatureOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11157-L11163)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22707–L22718 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22707-L22718)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="requestDocumentVersionSignature">
       <summary>
-        
+
           <code>requestDocumentVersionSignature</code>
           Request Document Version Signature
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Request a signature for a document version.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>RequestDocumentVersionSignatureInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11165-L11176)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>RequestDocumentVersionSignatureOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11178-L11184)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22719–L22730 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22719-L22730)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="cancelSignatureRequest">
       <summary>
-        
+
           <code>cancelSignatureRequest</code>
           Cancel Signature Request
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Cancel a document version signature request.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>CancelSignatureRequestInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11186-L11193)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>CancelSignatureRequestOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11195-L11202)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22731–L22742 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22731-L22742)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="voidDocumentVersionApproval">
       <summary>
-        
+
           <code>voidDocumentVersionApproval</code>
           Void Document Version Approval
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Void a pending document version approval request.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>VoidDocumentVersionApprovalInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11204-L11211)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>VoidDocumentVersionApprovalOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11213-L11219)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22743–L22754 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22743-L22754)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="approveDocumentVersion">
       <summary>
-        
+
           <code>approveDocumentVersion</code>
           Approve Document Version
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Approve a document version pending approval as the authenticated user.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ApproveDocumentVersionInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11221-L11231)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ApproveDocumentVersionOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11233-L11239)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22755–L22766 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22755-L22766)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="rejectDocumentVersion">
       <summary>
-        
+
           <code>rejectDocumentVersion</code>
           Reject Document Version
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Reject a document version pending approval as the authenticated user.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>RejectDocumentVersionInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11241-L11251)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>RejectDocumentVersionOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11253-L11259)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22767–L22778 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22767-L22778)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="signDocument">
       <summary>
-        
+
           <code>signDocument</code>
           Sign Document
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Sign a document version as the authenticated user.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>SignDocumentInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11261-L11268)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>SignDocumentOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11270-L11276)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22779–L22790 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22779-L22790)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="listDocumentVersionApprovalQuorums">
       <summary>
-        
+
           <code>listDocumentVersionApprovalQuorums</code>
           List Document Version Approval Quorums
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List approval quorums for a document version.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListDocumentVersionApprovalQuorumsInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11278-L11294)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListDocumentVersionApprovalQuorumsOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11296-L11307)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L23554–L23565 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L23554-L23565)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getDocumentVersionApprovalQuorum">
       <summary>
-        
+
           <code>getDocumentVersionApprovalQuorum</code>
           Get Document Version Approval Quorum
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           Get a document version approval quorum by ID.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetDocumentVersionApprovalQuorumInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11309-L11316)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetDocumentVersionApprovalQuorumOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11318-L11324)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L23566–L23577 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L23566-L23577)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="listDocumentVersionApprovalDecisions">
       <summary>
-        
+
           <code>listDocumentVersionApprovalDecisions</code>
           List Document Version Approval Decisions
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List approval decisions for an approval quorum.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListDocumentVersionApprovalDecisionsInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11326-L11353)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListDocumentVersionApprovalDecisionsOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11355-L11366)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L23578–L23589 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L23578-L23589)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getDocumentVersionApprovalDecision">
       <summary>
-        
+
           <code>getDocumentVersionApprovalDecision</code>
           Get Document Version Approval Decision
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           Get a document version approval decision by ID.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetDocumentVersionApprovalDecisionInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11368-L11375)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetDocumentVersionApprovalDecisionOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11377-L11383)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L23590–L23601 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L23590-L23601)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="uploadFile">
       <summary>
-        
+
           <code>uploadFile</code>
           Upload File
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Upload a private file for an image or file node in rich text.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>UploadFileInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L20249-L20267)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>UploadFileOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L20269-L20285)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L25618–L25629 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L25618-L25629)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
 </ol>

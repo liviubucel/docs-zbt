@@ -103,7 +103,7 @@ Give each subscription its own URL path (or its own endpoint) and load the match
 
 
 
-  
+
 
 **Go**
 
@@ -158,9 +158,9 @@ func verifyWebhook(r *http.Request, signingSecret string) ([]byte, error) {
 }
 ```
 
-  
 
-  
+
+
 
 **Python**
 
@@ -200,9 +200,9 @@ def verify_webhook(
     return abs(time.time() - signed_at) <= 300
 ```
 
-  
 
-  
+
+
 
 **TypeScript**
 
@@ -248,7 +248,7 @@ function verifyWebhook(
 }
 ```
 
-  
+
 
 
 
@@ -284,16 +284,16 @@ ZebraByte treats most `4xx` responses as terminal failures and does not retry th
 
 
 
-  
+
 
 - [Quickstart](/developers/api/webhooks/quickstart) — Copy a complete receiver that verifies, deduplicates, and acknowledges
 
 
-  
+
 
 - [Event types](/developers/api/webhooks/event-types) — Inspect data and updatedFrom for each event
 
 
-  
+
 
 - [Delivery and recovery](/developers/api/webhooks/delivery-and-recovery) — Handle retries, idempotency, and failed deliveries

@@ -17,13 +17,13 @@ Select a tool to inspect its schemas and behavior. Schema links open the exact d
   <li>
     <details className="mcp-tool" id="listDevices" open>
       <summary>
-        
+
           <code>listDevices</code>
           List Devices
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           include_postures defaults to false. When it is false,
           postures_included is false and latest_postures is empty. List ITAM
@@ -41,48 +41,48 @@ Select a tool to inspect its schemas and behavior. Schema links open the exact d
           call.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListDevicesInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L4149-L4189)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListDevicesOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L4191-L4202)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L21051–L21062 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L21051-L21062)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getDevice">
       <summary>
-        
+
           <code>getDevice</code>
           Get Device
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           include_postures defaults to false. When it is false,
           postures_included is false and latest_postures is empty. Get one ITAM
@@ -94,48 +94,48 @@ Select a tool to inspect its schemas and behavior. Schema links open the exact d
           check_key and is empty for PENDING devices.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetDeviceInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L4204-L4214)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetDeviceOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L4216-L4222)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L21063–L21074 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L21063-L21074)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="createDevice">
       <summary>
-        
+
           <code>createDevice</code>
           Create Device
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Create a PENDING ITAM device and return a one-shot enrollment token
           (plus server_url and enrollment_url) for the agent installer. The
@@ -149,50 +149,50 @@ Select a tool to inspect its schemas and behavior. Schema links open the exact d
           organization).
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>CreateDeviceInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L4224-L4234)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>CreateDeviceOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L4236-L4254)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L21075–L21086 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L21075-L21086)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="revokeDevices">
       <summary>
-        
+
           <code>revokeDevices</code>
           Revoke Devices
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Irreversibly revoke one or more device enrollments in one call.
           Immediately invalidates each device agent API key so the agent stops
@@ -202,48 +202,48 @@ Select a tool to inspect its schemas and behavior. Schema links open the exact d
           missing, none are revoked. Call this before deleteDevices.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>RevokeDevicesInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L4256-L4267)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>RevokeDevicesOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L4269-L4277)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L21087–L21098 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L21087-L21098)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="deleteDevices">
       <summary>
-        
+
           <code>deleteDevices</code>
           Delete Devices
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Soft-delete one or more devices in one call. Every device must already
           be REVOKED — call revokeDevices first, otherwise the call fails with
@@ -254,84 +254,84 @@ Select a tool to inspect its schemas and behavior. Schema links open the exact d
           garbage collector.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>DeleteDevicesInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L4279-L4290)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>DeleteDevicesOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L4292-L4301)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L21099–L21110 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L21099-L21110)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="setDeviceOwner">
       <summary>
-        
+
           <code>setDeviceOwner</code>
           Set Device Owner
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Set or clear the owner of an ITAM device. owner_id is required: pass a
           MembershipProfile GID belonging to the same organization as the device
           to assign, or null to clear. Omitting the field is invalid.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>SetDeviceOwnerInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L4303-L4317)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>SetDeviceOwnerOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L4319-L4325)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L21111–L21122 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L21111-L21122)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
 </ol>

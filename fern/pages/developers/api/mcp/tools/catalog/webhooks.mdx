@@ -17,280 +17,280 @@ Select a tool to inspect its schemas and behavior. Schema links open the exact d
   <li>
     <details className="mcp-tool" id="listWebhookSubscriptions" open>
       <summary>
-        
+
           <code>listWebhookSubscriptions</code>
           List Webhook Subscriptions
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List all webhook subscriptions for the organization.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListWebhookSubscriptionsInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11537-L11553)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListWebhookSubscriptionsOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11555-L11569)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L23482–L23493 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L23482-L23493)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getWebhookSubscription">
       <summary>
-        
+
           <code>getWebhookSubscription</code>
           Get Webhook Subscription
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           Get a webhook subscription by ID.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetWebhookSubscriptionInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11571-L11578)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetWebhookSubscriptionOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11580-L11586)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L23494–L23505 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L23494-L23505)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="createWebhookSubscription">
       <summary>
-        
+
           <code>createWebhookSubscription</code>
           Create Webhook Subscription
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Create a new webhook subscription for the organization. The endpoint
           URL must use HTTPS. Selected events determine which events trigger
           webhook deliveries.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>CreateWebhookSubscriptionInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11588-L11605)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>CreateWebhookSubscriptionOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11607-L11613)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L23506–L23517 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L23506-L23517)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="updateWebhookSubscription">
       <summary>
-        
+
           <code>updateWebhookSubscription</code>
           Update Webhook Subscription
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Update a webhook subscription's endpoint URL or selected events.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>UpdateWebhookSubscriptionInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11615-L11630)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>UpdateWebhookSubscriptionOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11632-L11638)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L23518–L23529 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L23518-L23529)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="deleteWebhookSubscription">
       <summary>
-        
+
           <code>deleteWebhookSubscription</code>
           Delete Webhook Subscription
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">Delete a webhook subscription.</p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>DeleteWebhookSubscriptionInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11640-L11647)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>DeleteWebhookSubscriptionOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11649-L11656)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L23530–L23541 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L23530-L23541)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="listWebhookEvents">
       <summary>
-        
+
           <code>listWebhookEvents</code>
           List Webhook Events
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List webhook delivery events for a subscription. Shows delivery status
           (PENDING, SUCCEEDED, FAILED) and response details.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListWebhookEventsInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11658-L11677)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListWebhookEventsOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11679-L11693)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L23542–L23553 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L23542-L23553)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
 </ol>

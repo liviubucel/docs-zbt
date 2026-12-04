@@ -17,643 +17,643 @@ Select a tool to inspect its schemas and behavior. Schema links open the exact d
   <li>
     <details className="mcp-tool" id="listAssets" open>
       <summary>
-        
+
           <code>listAssets</code>
           List Assets
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List all assets for the organization.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListAssetsInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L3648-L3664)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListAssetsOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L3666-L3677)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L20967–L20978 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L20967-L20978)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getAsset">
       <summary>
-        
+
           <code>getAsset</code>
           Get Asset
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">Get an asset by ID.</p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetAssetInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L3679-L3686)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetAssetOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L3688-L3694)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L20979–L20990 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L20979-L20990)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="addAsset">
       <summary>
-        
+
           <code>addAsset</code>
           Add Asset
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Add a new asset to the organization.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>AddAssetInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L3696-L3726)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>AddAssetOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L3728-L3734)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L20991–L21002 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L20991-L21002)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="updateAsset">
       <summary>
-        
+
           <code>updateAsset</code>
           Update Asset
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">Update an existing asset.</p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>UpdateAssetInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L3736-L3770)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>UpdateAssetOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L3772-L3778)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L21003–L21014 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L21003-L21014)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="deleteAsset">
       <summary>
-        
+
           <code>deleteAsset</code>
           Delete Asset
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Deactivate an asset. The row stays and can still be loaded by ID. The
           default asset list omits it.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>DeleteAssetInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L3780-L3787)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>DeleteAssetOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L3789-L3796)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L21015–L21026 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L21015-L21026)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="listAssetChangeEvents">
       <summary>
-        
+
           <code>listAssetChangeEvents</code>
           List Asset Change Events
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List change events for an asset, newest first by default; order_by can
           change the direction.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListAssetChangeEventsInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L3879-L3895)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListAssetChangeEventsOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L3897-L3911)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L21027–L21038 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L21027-L21038)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getAssetChangeEvent">
       <summary>
-        
+
           <code>getAssetChangeEvent</code>
           Get Asset Change Event
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           Get an asset change event by ID.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetAssetChangeEventInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L3913-L3920)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetAssetChangeEventOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L3922-L3928)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L21039–L21050 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L21039-L21050)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="listData">
       <summary>
-        
+
           <code>listData</code>
           List Data
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">
           List all data for the organization.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>ListDataInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L4414-L4430)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>ListDataOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L4431-L4442)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L21135–L21146 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L21135-L21146)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="getDatum">
       <summary>
-        
+
           <code>getDatum</code>
           Get Datum
-        
+
         Read only
       </summary>
-      
+
         <p className="mcp-tool__description">Get a datum by ID.</p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>GetDatumInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L4444-L4451)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>GetDatumOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L4453-L4459)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Read only · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L21147–L21158 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L21147-L21158)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="addDatum">
       <summary>
-        
+
           <code>addDatum</code>
           Add Datum
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Add a new datum to the organization.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>AddDatumInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L4461-L4485)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>AddDatumOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L4487-L4493)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>
               Writes data · Non-destructive · Non-idempotent · Closed world
             </dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L21159–L21170 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L21159-L21170)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="updateDatum">
       <summary>
-        
+
           <code>updateDatum</code>
           Update Datum
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">Update an existing datum.</p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>UpdateDatumInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L4495-L4519)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>UpdateDatumOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L4521-L4527)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L21171–L21182 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L21171-L21182)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="deleteDatum">
       <summary>
-        
+
           <code>deleteDatum</code>
           Delete Datum
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">Delete a datum.</p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>DeleteDatumInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L4529-L4536)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>DeleteDatumOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L4538-L4545)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L21183–L21194 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L21183-L21194)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="publishDataList">
       <summary>
-        
+
           <code>publishDataList</code>
           Publish Data List
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Publish the data list for an organization as a document. If a document
           already exists, a new version is created.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>PublishDataListInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11854-L11870)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>PublishDataListOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11872-L11883)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22851–L22862 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22851-L22862)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
   <li>
     <details className="mcp-tool" id="publishAssetList">
       <summary>
-        
+
           <code>publishAssetList</code>
           Publish Asset List
-        
+
         Writes data
       </summary>
-      
+
         <p className="mcp-tool__description">
           Publish the asset list for an organization as a document. If a
           document already exists, a new version is created.
         </p>
         <dl className="mcp-tool__meta">
-          
+
             <dt>Input</dt>
             <dd>
               [
                 <code>PublishAssetListInput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11885-L11901)
             </dd>
-          
-          
+
+
             <dt>Output</dt>
             <dd>
               [
                 <code>PublishAssetListOutput</code>
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L11903-L11914)
             </dd>
-          
-          
+
+
             <dt>Behavior</dt>
             <dd>Writes data · Non-destructive · Idempotent · Closed world</dd>
-          
-          
+
+
             <dt>Source</dt>
             <dd>
               [
                 specification.yaml · L22863–L22874 ↗
               ](https://github.com/getprobo/probo/blob/main/pkg/server/api/mcp/v1/specification.yaml#L22863-L22874)
             </dd>
-          
+
         </dl>
-      
+
     </details>
   </li>
 </ol>

@@ -1893,5 +1893,11 @@
       "sourceType": "upstream",
       "status": "REVIEW_REQUIRED"
     }
-  ]
+  ],
+  "linkRemediation": {
+    "contact": 6,
+    "download": 18,
+    "blog": 2
+  },
+  "strictLinkValidation": "PASS_LOCAL"
 }
