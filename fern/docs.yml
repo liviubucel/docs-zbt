@@ -1,0 +1,47 @@
+instances:
+- url: zebrabyte.docs.buildwithfern.com
+title: ZEBRABYTE | Documentation
+layout:
+  searchbar-placement: sidebar
+  page-width: full
+navigation:
+- api: My Collection
+  slug: my-collection
+  flattened: true
+  layout:
+  - page: Introduction
+    path: docs/pages/introduction.mdx
+colors:
+  accent-primary:
+    light: '#000000'
+    dark: '#1D75B5'
+  background:
+    light: '#F8FBFD'
+    dark: '#010609'
+  card-background:
+    dark: '#1a1a1c'
+    light: '#FFFFFF'
+  border:
+    light: '#CAD0D5'
+    dark: '#272D32'
+theme:
+  page-actions: toolbar
+  footer-nav: minimal
+  body: canvas
+  tabs: bubble
+  sidebar: minimal
+logo:
+  dark: docs/assets/logo-dark.png
+  light: docs/assets/logo-light.png
+  height: 20
+favicon: docs/assets/favicon.png
+css:
+- styles.css
+- docs/assets/onboarding-theme.css
+- ./styles/brand.css
+typography:
+  headingsFont:
+    name: Geist
+  bodyFont:
+    name: Geist
+ai-search: {}
