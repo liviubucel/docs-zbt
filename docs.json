@@ -13,14 +13,6 @@
     "dark": "/images/zbt-logo-white.svg"
   },
   "favicon": "/images/iconZebraByte.png",
-  "fonts": {
-    "heading": {
-      "family": "Inter"
-    },
-    "body": {
-      "family": "Inter"
-    }
-  },
   "icons": {
     "library": "lucide"
   },
