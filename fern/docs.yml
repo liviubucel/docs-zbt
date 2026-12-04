@@ -40,6 +40,8 @@ navigation:
         path: ./pages/ro/developers.mdx
       - page: Enterprise și găzduire proprie
         path: ./pages/ro/enterprise.mdx
+      - page: Actualizări și versiuni
+        path: ./pages/ro/releases.mdx
   - section: English
     slug: en
     contents:
@@ -59,3 +61,5 @@ navigation:
         path: ./pages/en/developers.mdx
       - page: Enterprise and self-hosting
         path: ./pages/en/enterprise.mdx
+      - page: Updates and releases
+        path: ./pages/en/releases.mdx
