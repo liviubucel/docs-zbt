@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=https://schema.buildwithfern.dev/docs-yml.json
+title: ZebraByte Documentation
+instances:
+  - url: zebrabyte.docs.buildwithfern.com
+colors:
+  accent-primary:
+    light: "#15803D"
+    dark: "#07C983"
+navbar-links:
+  - type: minimal
+    text: Website
+    href: https://www.zebrabyte.ro/
+  - type: minimal
+    text: Support
+    href: https://help.zebrabyte.ro/
+  - type: filled
+    text: Customer portal
+    href: https://portal.zebrabyte.ro/
+navigation:
+  - section: Română
+    slug: ro
+    contents:
+      - page: Introducere
+        path: ./pages/ro/introduction.mdx
+  - section: English
+    slug: en
+    contents:
+      - page: Introduction
+        path: ./pages/en/introduction.mdx
