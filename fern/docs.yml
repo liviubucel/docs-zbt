@@ -5,61 +5,1013 @@ logo:
   href: https://www.zebrabyte.ro/
   light: ../images/zbt-negru.svg
 instances:
-  - url: zebrabyte.docs.buildwithfern.com
+- url: zebrabyte.docs.buildwithfern.com
 colors:
   accent-primary:
-    light: "#15803D"
-    dark: "#07C983"
+    light: '#15803D'
+    dark: '#07C983'
 navbar-links:
-  - type: minimal
-    text: Website
-    href: https://www.zebrabyte.ro/
-  - type: minimal
-    text: Support
-    href: https://help.zebrabyte.ro/
-  - type: filled
-    text: Customer portal
-    href: https://portal.zebrabyte.ro/
+- type: minimal
+  text: Website
+  href: https://www.zebrabyte.ro/
+- type: minimal
+  text: Support
+  href: https://help.zebrabyte.ro/
+- type: filled
+  text: Customer portal
+  href: https://portal.zebrabyte.ro/
 navigation:
-  - section: Română
-    slug: ro
+- section: Română
+  slug: ro
+  contents:
+  - page: Introducere
+    path: ./pages/ro/introduction.mdx
+  - page: Acces și suport
+    path: ./pages/ro/account-support.mdx
+  - section: ZebraByte Compliance
+    slug: compliance-reference
     contents:
-      - page: Introducere
-        path: ./pages/ro/introduction.mdx
-      - page: Acces și suport
-        path: ./pages/ro/account-support.mdx
-      - page: Managed Compliance
-        path: ./pages/ro/compliance.mdx
-      - page: Fluxuri de conformitate
-        path: ./pages/ro/compliance-workflows.mdx
-      - page: Managed Cybersecurity
-        path: ./pages/ro/cybersecurity.mdx
-      - page: Managed Hosting
-        path: ./pages/ro/hosting.mdx
-      - page: API și integrări
-        path: ./pages/ro/developers.mdx
-      - page: Enterprise și găzduire proprie
-        path: ./pages/ro/enterprise.mdx
-      - page: Actualizări și versiuni
-        path: ./pages/ro/releases.mdx
-  - section: English
-    slug: en
+    - page: Documentația ZebraByte Compliance
+      slug: index
+      path: ./pages/ro/compliance-reference/index.mdx
+    - section: Ghiduri de produs
+      slug: product
+      contents:
+      - section: Getting Started
+        slug: getting-started
+        contents:
+        - page: Prezentarea produsului
+          slug: product-overview
+          path: ./pages/ro/compliance-reference/product/getting-started/product-overview.mdx
+  - page: Managed Cybersecurity
+    path: ./pages/ro/cybersecurity.mdx
+  - page: Managed Hosting
+    path: ./pages/ro/hosting.mdx
+  - page: API și integrări
+    path: ./pages/ro/developers.mdx
+  - page: Enterprise și găzduire proprie
+    path: ./pages/ro/enterprise.mdx
+  - page: Actualizări și versiuni
+    path: ./pages/ro/releases.mdx
+- section: English
+  slug: en
+  contents:
+  - page: Introduction
+    path: ./pages/en/introduction.mdx
+  - page: Account and support
+    path: ./pages/en/account-support.mdx
+  - section: ZebraByte Compliance
+    slug: compliance-reference
     contents:
-      - page: Introduction
-        path: ./pages/en/introduction.mdx
-      - page: Account and support
-        path: ./pages/en/account-support.mdx
-      - page: Managed Compliance
-        path: ./pages/en/compliance.mdx
-      - page: Compliance workflows
-        path: ./pages/en/compliance-workflows.mdx
-      - page: Managed Cybersecurity
-        path: ./pages/en/cybersecurity.mdx
-      - page: Managed Hosting
-        path: ./pages/en/hosting.mdx
-      - page: API and integrations
-        path: ./pages/en/developers.mdx
-      - page: Enterprise and self-hosting
-        path: ./pages/en/enterprise.mdx
-      - page: Updates and releases
-        path: ./pages/en/releases.mdx
+    - page: ZebraByte Compliance documentation
+      slug: index
+      path: ./pages/en/compliance-reference/index.mdx
+    - section: Product guides
+      slug: product
+      contents:
+      - page: Use ZebraByte Compliance
+        slug: index
+        path: ./pages/en/compliance-reference/product/index.mdx
+      - page: Assets and obligations
+        slug: assets-and-obligations
+        path: ./pages/en/compliance-reference/product/assets-and-obligations.mdx
+      - page: Audit log
+        slug: audit-log
+        path: ./pages/en/compliance-reference/product/audit-log.mdx
+      - page: Audits and findings
+        slug: audits-and-findings
+        path: ./pages/en/compliance-reference/product/audits-and-findings.mdx
+      - page: Compliance Portal
+        slug: compliance-portal
+        path: ./pages/en/compliance-reference/product/compliance-portal.mdx
+      - page: Compliance program
+        slug: compliance-program
+        path: ./pages/en/compliance-reference/product/compliance-program.mdx
+      - page: Document management
+        slug: document-management
+        path: ./pages/en/compliance-reference/product/document-management.mdx
+      - page: Employee portal
+        slug: employee-portal
+        path: ./pages/en/compliance-reference/product/employee-portal.mdx
+      - page: Identity and access
+        slug: identity-and-access
+        path: ./pages/en/compliance-reference/product/identity-and-access.mdx
+      - page: Notifications
+        slug: notifications
+        path: ./pages/en/compliance-reference/product/notifications.mdx
+      - page: Privacy management
+        slug: privacy-management
+        path: ./pages/en/compliance-reference/product/privacy-management.mdx
+      - page: Risk management in ZebraByte Compliance
+        slug: risk-management
+        path: ./pages/en/compliance-reference/product/risk-management.mdx
+      - page: Roles and permissions
+        slug: roles-and-permissions
+        path: ./pages/en/compliance-reference/product/roles-and-permissions.mdx
+      - page: Third-party management
+        slug: third-party-management
+        path: ./pages/en/compliance-reference/product/third-party-management.mdx
+      - section: Getting Started
+        slug: getting-started
+        contents:
+        - page: Get started
+          slug: index
+          path: ./pages/en/compliance-reference/product/getting-started/index.mdx
+        - page: Choose a deployment
+          slug: choose-deployment
+          path: ./pages/en/compliance-reference/product/getting-started/choose-deployment.mdx
+        - page: First steps with ZebraByte Compliance Cloud
+          slug: cloud-first-steps
+          path: ./pages/en/compliance-reference/product/getting-started/cloud-first-steps.mdx
+        - page: Core concepts
+          slug: core-concepts
+          path: ./pages/en/compliance-reference/product/getting-started/core-concepts.mdx
+        - page: Set up your first organization and framework
+          slug: first-organization-and-framework
+          path: ./pages/en/compliance-reference/product/getting-started/first-organization-and-framework.mdx
+        - page: Glossary
+          slug: glossary
+          path: ./pages/en/compliance-reference/product/getting-started/glossary.mdx
+        - page: Product overview
+          slug: product-overview
+          path: ./pages/en/compliance-reference/product/getting-started/product-overview.mdx
+        - page: Self-Hosted Quickstart
+          slug: quickstart
+          path: ./pages/en/compliance-reference/product/getting-started/quickstart.mdx
+      - section: Access Review
+        slug: access-review
+        contents:
+        - page: Anthropic
+          slug: anthropic
+          path: ./pages/en/compliance-reference/product/access-review/anthropic.mdx
+        - page: Apollo.io
+          slug: apollo
+          path: ./pages/en/compliance-reference/product/access-review/apollo.mdx
+        - page: Attio
+          slug: attio
+          path: ./pages/en/compliance-reference/product/access-review/attio.mdx
+        - page: authentik
+          slug: authentik
+          path: ./pages/en/compliance-reference/product/access-review/authentik.mdx
+        - page: Amazon Web Services
+          slug: aws
+          path: ./pages/en/compliance-reference/product/access-review/aws.mdx
+        - page: Microsoft Azure
+          slug: azure
+          path: ./pages/en/compliance-reference/product/access-review/azure.mdx
+        - page: Better Stack
+          slug: better-stack
+          path: ./pages/en/compliance-reference/product/access-review/better-stack.mdx
+        - page: Brevo
+          slug: brevo
+          path: ./pages/en/compliance-reference/product/access-review/brevo.mdx
+        - page: Brex
+          slug: brex
+          path: ./pages/en/compliance-reference/product/access-review/brex.mdx
+        - page: Cal.com
+          slug: calcom
+          path: ./pages/en/compliance-reference/product/access-review/calcom.mdx
+        - page: Calendly
+          slug: calendly
+          path: ./pages/en/compliance-reference/product/access-review/calendly.mdx
+        - page: Run an Access Review Campaign
+          slug: campaigns
+          path: ./pages/en/compliance-reference/product/access-review/campaigns.mdx
+        - page: ClickHouse Cloud
+          slug: clickhouse
+          path: ./pages/en/compliance-reference/product/access-review/clickhouse.mdx
+        - page: Cloudflare
+          slug: cloudflare
+          path: ./pages/en/compliance-reference/product/access-review/cloudflare.mdx
+        - page: Crisp
+          slug: crisp
+          path: ./pages/en/compliance-reference/product/access-review/crisp.mdx
+        - page: Create a CSV Access Source
+          slug: csv-sources
+          path: ./pages/en/compliance-reference/product/access-review/csv-sources.mdx
+        - page: Review Cursor access in ZebraByte Compliance
+          slug: cursor
+          path: ./pages/en/compliance-reference/product/access-review/cursor.mdx
+        - page: Datadog
+          slug: datadog
+          path: ./pages/en/compliance-reference/product/access-review/datadog.mdx
+        - page: Daytona
+          slug: daytona
+          path: ./pages/en/compliance-reference/product/access-review/daytona.mdx
+        - page: Deepgram
+          slug: deepgram
+          path: ./pages/en/compliance-reference/product/access-review/deepgram.mdx
+        - page: Connector Directory
+          slug: directory
+          path: ./pages/en/compliance-reference/product/access-review/directory.mdx
+        - page: Dotfile
+          slug: dotfile
+          path: ./pages/en/compliance-reference/product/access-review/dotfile.mdx
+        - page: Elastic Cloud
+          slug: elastic-cloud
+          path: ./pages/en/compliance-reference/product/access-review/elastic-cloud.mdx
+        - page: ElevenLabs
+          slug: elevenlabs
+          path: ./pages/en/compliance-reference/product/access-review/elevenlabs.mdx
+        - page: Front
+          slug: front
+          path: ./pages/en/compliance-reference/product/access-review/front.mdx
+        - page: Google Cloud
+          slug: gcp
+          path: ./pages/en/compliance-reference/product/access-review/gcp.mdx
+        - page: GitHub
+          slug: github
+          path: ./pages/en/compliance-reference/product/access-review/github.mdx
+        - page: Grafana
+          slug: grafana
+          path: ./pages/en/compliance-reference/product/access-review/grafana.mdx
+        - page: HubSpot
+          slug: hubspot
+          path: ./pages/en/compliance-reference/product/access-review/hubspot.mdx
+        - page: incident.io
+          slug: incident-io
+          path: ./pages/en/compliance-reference/product/access-review/incident-io.mdx
+        - page: How ZebraByte Compliance Protects Integration Credentials
+          slug: integration-security
+          path: ./pages/en/compliance-reference/product/access-review/integration-security.mdx
+        - page: Langfuse
+          slug: langfuse
+          path: ./pages/en/compliance-reference/product/access-review/langfuse.mdx
+        - page: Mercury
+          slug: mercury
+          path: ./pages/en/compliance-reference/product/access-review/mercury.mdx
+        - page: Metabase
+          slug: metabase
+          path: ./pages/en/compliance-reference/product/access-review/metabase.mdx
+        - page: MongoDB Atlas
+          slug: mongodb-atlas
+          path: ./pages/en/compliance-reference/product/access-review/mongodb-atlas.mdx
+        - page: Neon
+          slug: neon
+          path: ./pages/en/compliance-reference/product/access-review/neon.mdx
+        - page: New Relic
+          slug: new-relic
+          path: ./pages/en/compliance-reference/product/access-review/new-relic.mdx
+        - page: Nuki
+          slug: nuki
+          path: ./pages/en/compliance-reference/product/access-review/nuki.mdx
+        - page: Okta
+          slug: okta
+          path: ./pages/en/compliance-reference/product/access-review/okta.mdx
+        - page: 1Password
+          slug: one-password
+          path: ./pages/en/compliance-reference/product/access-review/one-password.mdx
+        - page: OpenAI
+          slug: openai
+          path: ./pages/en/compliance-reference/product/access-review/openai.mdx
+        - page: OpenRouter
+          slug: openrouter
+          path: ./pages/en/compliance-reference/product/access-review/openrouter.mdx
+        - page: Access Reviews Overview
+          slug: overview
+          path: ./pages/en/compliance-reference/product/access-review/overview.mdx
+        - page: OVHcloud
+          slug: ovhcloud
+          path: ./pages/en/compliance-reference/product/access-review/ovhcloud.mdx
+        - page: PlanetScale
+          slug: planetscale
+          path: ./pages/en/compliance-reference/product/access-review/planetscale.mdx
+        - page: Pylon
+          slug: pylon
+          path: ./pages/en/compliance-reference/product/access-review/pylon.mdx
+        - page: Qovery
+          slug: qovery
+          path: ./pages/en/compliance-reference/product/access-review/qovery.mdx
+        - page: Railway
+          slug: railway
+          path: ./pages/en/compliance-reference/product/access-review/railway.mdx
+        - page: Render
+          slug: render
+          path: ./pages/en/compliance-reference/product/access-review/render.mdx
+        - page: Resend
+          slug: resend
+          path: ./pages/en/compliance-reference/product/access-review/resend.mdx
+        - page: Retool
+          slug: retool
+          path: ./pages/en/compliance-reference/product/access-review/retool.mdx
+        - page: Scaleway
+          slug: scaleway
+          path: ./pages/en/compliance-reference/product/access-review/scaleway.mdx
+        - page: Segment
+          slug: segment
+          path: ./pages/en/compliance-reference/product/access-review/segment.mdx
+        - page: SendGrid
+          slug: sendgrid
+          path: ./pages/en/compliance-reference/product/access-review/sendgrid.mdx
+        - page: SigNoz
+          slug: signoz
+          path: ./pages/en/compliance-reference/product/access-review/signoz.mdx
+        - page: Slack
+          slug: slack
+          path: ./pages/en/compliance-reference/product/access-review/slack.mdx
+        - page: Supabase
+          slug: supabase
+          path: ./pages/en/compliance-reference/product/access-review/supabase.mdx
+        - page: Tailscale
+          slug: tailscale
+          path: ./pages/en/compliance-reference/product/access-review/tailscale.mdx
+        - page: Tally
+          slug: tally
+          path: ./pages/en/compliance-reference/product/access-review/tally.mdx
+        - page: Twingate
+          slug: twingate
+          path: ./pages/en/compliance-reference/product/access-review/twingate.mdx
+        - page: UniFi
+          slug: unifi
+          path: ./pages/en/compliance-reference/product/access-review/unifi.mdx
+        - page: UpCloud
+          slug: upcloud
+          path: ./pages/en/compliance-reference/product/access-review/upcloud.mdx
+        - page: Yousign
+          slug: yousign
+          path: ./pages/en/compliance-reference/product/access-review/yousign.mdx
+      - section: Compliance Portal
+        slug: compliance-portal
+        contents:
+        - page: Branding
+          slug: branding-and-domains
+          path: ./pages/en/compliance-reference/product/compliance-portal/branding-and-domains.mdx
+        - page: Commitments
+          slug: commitments
+          path: ./pages/en/compliance-reference/product/compliance-portal/commitments.mdx
+        - page: Multiple portals
+          slug: multiple-portals
+          path: ./pages/en/compliance-reference/product/compliance-portal/multiple-portals.mdx
+        - page: Permissions and integrations
+          slug: permissions-and-integrations
+          path: ./pages/en/compliance-reference/product/compliance-portal/permissions-and-integrations.mdx
+        - page: Publishing content
+          slug: publishing-content
+          path: ./pages/en/compliance-reference/product/compliance-portal/publishing-content.mdx
+        - page: Compliance Portal quickstart
+          slug: quickstart
+          path: ./pages/en/compliance-reference/product/compliance-portal/quickstart.mdx
+        - page: Rights requests
+          slug: rights-requests
+          path: ./pages/en/compliance-reference/product/compliance-portal/rights-requests.mdx
+        - page: SEO and discoverability
+          slug: seo-and-discoverability
+          path: ./pages/en/compliance-reference/product/compliance-portal/seo-and-discoverability.mdx
+        - page: Publish subprocessors
+          slug: subprocessors
+          path: ./pages/en/compliance-reference/product/compliance-portal/subprocessors.mdx
+        - page: Updates and mailing list
+          slug: updates-and-mailing-list
+          path: ./pages/en/compliance-reference/product/compliance-portal/updates-and-mailing-list.mdx
+        - page: Visitor access and NDA
+          slug: visitor-access-and-nda
+          path: ./pages/en/compliance-reference/product/compliance-portal/visitor-access-and-nda.mdx
+      - section: Cookie Banner
+        slug: cookie-banner
+        contents:
+        - page: Blocking Third-Party Resources
+          slug: blocking-resources
+          path: ./pages/en/compliance-reference/product/cookie-banner/blocking-resources.mdx
+        - page: Consent Manager API
+          slug: consent-manager
+          path: ./pages/en/compliance-reference/product/cookie-banner/consent-manager.mdx
+        - page: Geolocation and Regulations
+          slug: geolocation
+          path: ./pages/en/compliance-reference/product/cookie-banner/geolocation.mdx
+        - page: JavaScript SDK
+          slug: javascript-sdk
+          path: ./pages/en/compliance-reference/product/cookie-banner/javascript-sdk.mdx
+        - page: Cookie consent
+          slug: overview
+          path: ./pages/en/compliance-reference/product/cookie-banner/overview.mdx
+        - page: Cookie Banner Quickstart
+          slug: quickstart
+          path: ./pages/en/compliance-reference/product/cookie-banner/quickstart.mdx
+        - page: React Integration
+          slug: react
+          path: ./pages/en/compliance-reference/product/cookie-banner/react.mdx
+        - page: Theming
+          slug: theming
+          path: ./pages/en/compliance-reference/product/cookie-banner/theming.mdx
+      - section: Device Agent
+        slug: device-agent
+        contents:
+        - page: Device Agent Commands
+          slug: commands
+          path: ./pages/en/compliance-reference/product/device-agent/commands.mdx
+        - page: FreeBSD
+          slug: freebsd
+          path: ./pages/en/compliance-reference/product/device-agent/freebsd.mdx
+        - page: Install Device Agent
+          slug: install
+          path: ./pages/en/compliance-reference/product/device-agent/install.mdx
+        - page: Linux
+          slug: linux
+          path: ./pages/en/compliance-reference/product/device-agent/linux.mdx
+        - page: macOS
+          slug: macos
+          path: ./pages/en/compliance-reference/product/device-agent/macos.mdx
+        - page: Device Agent Overview
+          slug: overview
+          path: ./pages/en/compliance-reference/product/device-agent/overview.mdx
+        - page: Security
+          slug: security
+          path: ./pages/en/compliance-reference/product/device-agent/security.mdx
+        - page: Windows
+          slug: windows
+          path: ./pages/en/compliance-reference/product/device-agent/windows.mdx
+      - section: Risk Management
+        slug: risk-management
+        contents:
+        - page: Record and review a risk
+          slug: first-risk
+          path: ./pages/en/compliance-reference/product/risk-management/first-risk.mdx
+      - section: Scim
+        slug: scim
+        contents:
+        - page: Google Workspace SCIM Bridge
+          slug: google-workspace
+          path: ./pages/en/compliance-reference/product/scim/google-workspace.mdx
+        - page: Microsoft 365 SCIM
+          slug: microsoft-365
+          path: ./pages/en/compliance-reference/product/scim/microsoft-365.mdx
+        - page: Okta SCIM
+          slug: okta
+          path: ./pages/en/compliance-reference/product/scim/okta.mdx
+        - page: SCIM provisioning
+          slug: overview
+          path: ./pages/en/compliance-reference/product/scim/overview.mdx
+      - section: Sso
+        slug: sso
+        contents:
+        - page: Google Workspace SSO
+          slug: google-workspace
+          path: ./pages/en/compliance-reference/product/sso/google-workspace.mdx
+        - page: Microsoft Entra ID SSO
+          slug: microsoft-entra-id
+          path: ./pages/en/compliance-reference/product/sso/microsoft-entra-id.mdx
+        - page: Okta SSO
+          slug: okta
+          path: ./pages/en/compliance-reference/product/sso/okta.mdx
+        - page: Single sign-on
+          slug: overview
+          path: ./pages/en/compliance-reference/product/sso/overview.mdx
+      - section: Tasks
+        slug: tasks
+        contents:
+        - page: Tasks
+          slug: overview
+          path: ./pages/en/compliance-reference/product/tasks/overview.mdx
+    - section: Developer reference — upstream, not enabled
+      slug: developers
+      contents:
+      - page: Developers
+        slug: index
+        path: ./pages/en/compliance-reference/developers/index.mdx
+      - page: API fundamentals
+        slug: api-overview
+        path: ./pages/en/compliance-reference/developers/api-overview.mdx
+      - page: GraphQL API
+        slug: graphql
+        path: ./pages/en/compliance-reference/developers/graphql.mdx
+      - section: Api
+        slug: api
+        contents:
+        - section: Agent
+          slug: agent
+          contents:
+          - page: Device Agent Authentication
+            slug: authentication
+            path: ./pages/en/compliance-reference/developers/api/agent/authentication.mdx
+          - page: Contributing
+            slug: contributing
+            path: ./pages/en/compliance-reference/developers/api/agent/contributing.mdx
+          - page: Device Agent Endpoints
+            slug: endpoints
+            path: ./pages/en/compliance-reference/developers/api/agent/endpoints.mdx
+          - page: Device Agent API
+            slug: overview
+            path: ./pages/en/compliance-reference/developers/api/agent/overview.mdx
+        - section: Mcp
+          slug: mcp
+          contents:
+          - page: MCP authentication
+            slug: authentication
+            path: ./pages/en/compliance-reference/developers/api/mcp/authentication.mdx
+          - page: Claude.ai Configuration
+            slug: claude-ai
+            path: ./pages/en/compliance-reference/developers/api/mcp/claude-ai.mdx
+          - page: Claude Code Configuration
+            slug: claude-code
+            path: ./pages/en/compliance-reference/developers/api/mcp/claude-code.mdx
+          - page: Claude Desktop Configuration
+            slug: claude-desktop
+            path: ./pages/en/compliance-reference/developers/api/mcp/claude-desktop.mdx
+          - page: Connect Cursor to ZebraByte Compliance MCP
+            slug: cursor
+            path: ./pages/en/compliance-reference/developers/api/mcp/cursor.mdx
+          - page: Dust Configuration
+            slug: dust
+            path: ./pages/en/compliance-reference/developers/api/mcp/dust.mdx
+          - page: Integrations
+            slug: integrations
+            path: ./pages/en/compliance-reference/developers/api/mcp/integrations.mdx
+          - page: OpenAI API
+            slug: openai
+            path: ./pages/en/compliance-reference/developers/api/mcp/openai.mdx
+          - page: Opencode AI
+            slug: opencode
+            path: ./pages/en/compliance-reference/developers/api/mcp/opencode.mdx
+          - page: ZebraByte Compliance MCP server
+            slug: overview
+            path: ./pages/en/compliance-reference/developers/api/mcp/overview.mdx
+          - page: Paginate MCP tool results
+            slug: pagination
+            path: ./pages/en/compliance-reference/developers/api/mcp/pagination.mdx
+          - page: Visual Studio Code
+            slug: vscode
+            path: ./pages/en/compliance-reference/developers/api/mcp/vscode.mdx
+          - page: Windsurf
+            slug: windsurf
+            path: ./pages/en/compliance-reference/developers/api/mcp/windsurf.mdx
+          - page: Zed
+            slug: zed
+            path: ./pages/en/compliance-reference/developers/api/mcp/zed.mdx
+          - section: Tools
+            slug: tools
+            contents:
+            - page: MCP tool reference
+              slug: index
+              path: ./pages/en/compliance-reference/developers/api/mcp/tools/index.mdx
+            - section: Catalog
+              slug: catalog
+              contents:
+              - page: Access reviews MCP tools
+                slug: access-reviews
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/access-reviews.mdx
+              - page: AI systems MCP tools
+                slug: ai-systems
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/ai-systems.mdx
+              - page: Assets and data MCP tools
+                slug: assets-and-data
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/assets-and-data.mdx
+              - page: Audit logs MCP tools
+                slug: audit-logs
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/audit-logs.mdx
+              - page: Audits and findings MCP tools
+                slug: audits-and-findings
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/audits-and-findings.mdx
+              - page: Business functions MCP tools
+                slug: business-functions
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/business-functions.mdx
+              - page: Compliance portal MCP tools
+                slug: compliance-portal
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/compliance-portal.mdx
+              - page: Cookie consent MCP tools
+                slug: cookie-consent
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/cookie-consent.mdx
+              - page: Devices MCP tools
+                slug: devices
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/devices.mdx
+              - page: Documents and approvals MCP tools
+                slug: documents-and-approvals
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/documents-and-approvals.mdx
+              - page: Employee portal MCP tools
+                slug: employee-portal
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/employee-portal.mdx
+              - page: Frameworks and controls MCP tools
+                slug: frameworks-and-controls
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/frameworks-and-controls.mdx
+              - page: Identity and provisioning MCP tools
+                slug: identity-and-provisioning
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/identity-and-provisioning.mdx
+              - page: Internal controls, tasks, and evidence MCP tools
+                slug: internal-controls-tasks-and-evidence
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/internal-controls-tasks-and-evidence.mdx
+              - page: Obligations MCP tools
+                slug: obligations
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/obligations.mdx
+              - page: Organizations MCP tools
+                slug: organizations
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/organizations.mdx
+              - page: Privacy MCP tools
+                slug: privacy
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/privacy.mdx
+              - page: Product feedback MCP tools
+                slug: product-feedback
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/product-feedback.mdx
+              - page: Risk assessments MCP tools
+                slug: risk-assessments
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/risk-assessments.mdx
+              - page: Risks MCP tools
+                slug: risks
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/risks.mdx
+              - page: Statements of applicability MCP tools
+                slug: statements-of-applicability
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/statements-of-applicability.mdx
+              - page: Tags and search MCP tools
+                slug: tags-and-search
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/tags-and-search.mdx
+              - page: Third parties MCP tools
+                slug: third-parties
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/third-parties.mdx
+              - page: Webhooks MCP tools
+                slug: webhooks
+                path: ./pages/en/compliance-reference/developers/api/mcp/tools/catalog/webhooks.mdx
+        - section: N8N
+          slug: n8n
+          contents:
+          - page: n8n authentication
+            slug: authentication
+            path: ./pages/en/compliance-reference/developers/api/n8n/authentication.mdx
+          - page: Install the ZebraByte Compliance n8n nodes
+            slug: installation
+            path: ./pages/en/compliance-reference/developers/api/n8n/installation.mdx
+          - page: ZebraByte Compliance nodes for n8n
+            slug: overview
+            path: ./pages/en/compliance-reference/developers/api/n8n/overview.mdx
+          - page: ZebraByte Compliance Trigger for n8n
+            slug: trigger
+            path: ./pages/en/compliance-reference/developers/api/n8n/trigger.mdx
+          - section: Resources
+            slug: resources
+            contents:
+            - page: n8n resource reference
+              slug: index
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/index.mdx
+            - page: Access Review Source n8n operations
+              slug: access-review-source
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/access-review-source.mdx
+            - page: Access Review n8n operations
+              slug: access-review
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/access-review.mdx
+            - page: AI System n8n operations
+              slug: ai-system
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/ai-system.mdx
+            - page: Asset Change Event n8n operations
+              slug: asset-change-event
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/asset-change-event.mdx
+            - page: Asset n8n operations
+              slug: asset
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/asset.mdx
+            - page: Attachment n8n operations
+              slug: attachment
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/attachment.mdx
+            - page: Audit Log n8n operations
+              slug: audit-log
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/audit-log.mdx
+            - page: Audit n8n operations
+              slug: audit
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/audit.mdx
+            - page: Business Function n8n operations
+              slug: business-function
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/business-function.mdx
+            - page: Compliance Portal n8n operations
+              slug: compliance-portal
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/compliance-portal.mdx
+            - page: Connector n8n operations
+              slug: connector
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/connector.mdx
+            - page: Control n8n operations
+              slug: control
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/control.mdx
+            - page: Cookie Banner n8n operations
+              slug: cookie-banner
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/cookie-banner.mdx
+            - page: Cookie Category n8n operations
+              slug: cookie-category
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/cookie-category.mdx
+            - page: Cookie Consent Record n8n operations
+              slug: cookie-consent-record
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/cookie-consent-record.mdx
+            - page: Data n8n operations
+              slug: data
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/data.mdx
+            - page: Device n8n operations
+              slug: device
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/device.mdx
+            - page: Document Comment n8n operations
+              slug: document-comment
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/document-comment.mdx
+            - page: Document Suggestion n8n operations
+              slug: document-suggestion
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/document-suggestion.mdx
+            - page: Document n8n operations
+              slug: document
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/document.mdx
+            - page: DPIA n8n operations
+              slug: dpia
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/dpia.mdx
+            - page: Employee Portal n8n operations
+              slug: employee-portal
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/employee-portal.mdx
+            - page: Evidence n8n operations
+              slug: evidence
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/evidence.mdx
+            - page: Execute n8n operations
+              slug: execute
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/execute.mdx
+            - page: Finding n8n operations
+              slug: finding
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/finding.mdx
+            - page: Framework n8n operations
+              slug: framework
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/framework.mdx
+            - page: Internal Control n8n operations
+              slug: internal-control
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/internal-control.mdx
+            - page: Obligation n8n operations
+              slug: obligation
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/obligation.mdx
+            - page: Organization Context n8n operations
+              slug: organization-context
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/organization-context.mdx
+            - page: Organization n8n operations
+              slug: organization
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/organization.mdx
+            - page: Processing Activity n8n operations
+              slug: processing-activity
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/processing-activity.mdx
+            - page: Resource Alias n8n operations
+              slug: resource-alias
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/resource-alias.mdx
+            - page: Rights Request n8n operations
+              slug: rights-request
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/rights-request.mdx
+            - page: Risk Analysis n8n operations
+              slug: risk-analysis
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/risk-analysis.mdx
+            - page: Risk n8n operations
+              slug: risk
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/risk.mdx
+            - page: Statement of Applicability n8n operations
+              slug: statement-of-applicability
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/statement-of-applicability.mdx
+            - page: Tag n8n operations
+              slug: tag
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/tag.mdx
+            - page: Task Activity n8n operations
+              slug: task-activity
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/task-activity.mdx
+            - page: Task Comment n8n operations
+              slug: task-comment
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/task-comment.mdx
+            - page: Task n8n operations
+              slug: task
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/task.mdx
+            - page: Third Party n8n operations
+              slug: third-party
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/third-party.mdx
+            - page: TIA n8n operations
+              slug: tia
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/tia.mdx
+            - page: Tracker Pattern n8n operations
+              slug: tracker-pattern
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/tracker-pattern.mdx
+            - page: Treatment Plan n8n operations
+              slug: treatment-plan
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/treatment-plan.mdx
+            - page: User n8n operations
+              slug: user
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/user.mdx
+            - page: Webhook n8n operations
+              slug: webhook
+              path: ./pages/en/compliance-reference/developers/api/n8n/resources/webhook.mdx
+        - section: Webhooks
+          slug: webhooks
+          contents:
+          - page: Webhook Delivery and Recovery
+            slug: delivery-and-recovery
+            path: ./pages/en/compliance-reference/developers/api/webhooks/delivery-and-recovery.mdx
+          - page: Webhook Event Types
+            slug: event-types
+            path: ./pages/en/compliance-reference/developers/api/webhooks/event-types.mdx
+          - page: Webhooks Overview
+            slug: overview
+            path: ./pages/en/compliance-reference/developers/api/webhooks/overview.mdx
+          - page: Webhooks Quickstart
+            slug: quickstart
+            path: ./pages/en/compliance-reference/developers/api/webhooks/quickstart.mdx
+          - page: Signature Verification
+            slug: signature-verification
+            path: ./pages/en/compliance-reference/developers/api/webhooks/signature-verification.mdx
+      - section: Cli
+        slug: cli
+        contents:
+        - page: CLI authentication
+          slug: authentication
+          path: ./pages/en/compliance-reference/developers/cli/authentication.mdx
+        - page: CLI autocomplete
+          slug: autocomplete
+          path: ./pages/en/compliance-reference/developers/cli/autocomplete.mdx
+        - page: CLI configuration
+          slug: configuration
+          path: ./pages/en/compliance-reference/developers/cli/configuration.mdx
+        - page: ZebraByte Compliance CLI
+          slug: overview
+          path: ./pages/en/compliance-reference/developers/cli/overview.mdx
+        - section: Commands
+          slug: commands
+          contents:
+          - page: CLI command reference
+            slug: index
+            path: ./pages/en/compliance-reference/developers/cli/commands/index.mdx
+          - page: prb access-review command reference
+            slug: access-review
+            path: ./pages/en/compliance-reference/developers/cli/commands/access-review.mdx
+          - page: prb ai-system command reference
+            slug: ai-system
+            path: ./pages/en/compliance-reference/developers/cli/commands/ai-system.mdx
+          - page: prb api command reference
+            slug: api
+            path: ./pages/en/compliance-reference/developers/cli/commands/api.mdx
+          - page: prb asset command reference
+            slug: asset
+            path: ./pages/en/compliance-reference/developers/cli/commands/asset.mdx
+          - page: prb audit-log command reference
+            slug: audit-log
+            path: ./pages/en/compliance-reference/developers/cli/commands/audit-log.mdx
+          - page: prb audit command reference
+            slug: audit
+            path: ./pages/en/compliance-reference/developers/cli/commands/audit.mdx
+          - page: prb auth command reference
+            slug: auth
+            path: ./pages/en/compliance-reference/developers/cli/commands/auth.mdx
+          - page: prb browse command reference
+            slug: browse
+            path: ./pages/en/compliance-reference/developers/cli/commands/browse.mdx
+          - page: prb business-function command reference
+            slug: business-function
+            path: ./pages/en/compliance-reference/developers/cli/commands/business-function.mdx
+          - page: prb completion command reference
+            slug: completion
+            path: ./pages/en/compliance-reference/developers/cli/commands/completion.mdx
+          - page: prb compliance-portal command reference
+            slug: compliance-portal
+            path: ./pages/en/compliance-reference/developers/cli/commands/compliance-portal.mdx
+          - page: prb config command reference
+            slug: config
+            path: ./pages/en/compliance-reference/developers/cli/commands/config.mdx
+          - page: prb connector command reference
+            slug: connector
+            path: ./pages/en/compliance-reference/developers/cli/commands/connector.mdx
+          - page: prb consent-record command reference
+            slug: consent-record
+            path: ./pages/en/compliance-reference/developers/cli/commands/consent-record.mdx
+          - page: prb context command reference
+            slug: context
+            path: ./pages/en/compliance-reference/developers/cli/commands/context.mdx
+          - page: prb control command reference
+            slug: control
+            path: ./pages/en/compliance-reference/developers/cli/commands/control.mdx
+          - page: prb cookie-banner command reference
+            slug: cookie-banner
+            path: ./pages/en/compliance-reference/developers/cli/commands/cookie-banner.mdx
+          - page: prb cookie-category command reference
+            slug: cookie-category
+            path: ./pages/en/compliance-reference/developers/cli/commands/cookie-category.mdx
+          - page: prb datum command reference
+            slug: datum
+            path: ./pages/en/compliance-reference/developers/cli/commands/datum.mdx
+          - page: prb device command reference
+            slug: device
+            path: ./pages/en/compliance-reference/developers/cli/commands/device.mdx
+          - page: prb document command reference
+            slug: document
+            path: ./pages/en/compliance-reference/developers/cli/commands/document.mdx
+          - page: prb dpia command reference
+            slug: dpia
+            path: ./pages/en/compliance-reference/developers/cli/commands/dpia.mdx
+          - page: prb employee-portal command reference
+            slug: employee-portal
+            path: ./pages/en/compliance-reference/developers/cli/commands/employee-portal.mdx
+          - page: prb evidence command reference
+            slug: evidence
+            path: ./pages/en/compliance-reference/developers/cli/commands/evidence.mdx
+          - page: prb file command reference
+            slug: file
+            path: ./pages/en/compliance-reference/developers/cli/commands/file.mdx
+          - page: prb finding command reference
+            slug: finding
+            path: ./pages/en/compliance-reference/developers/cli/commands/finding.mdx
+          - page: prb framework command reference
+            slug: framework
+            path: ./pages/en/compliance-reference/developers/cli/commands/framework.mdx
+          - page: prb internal-control command reference
+            slug: internal-control
+            path: ./pages/en/compliance-reference/developers/cli/commands/internal-control.mdx
+          - page: prb obligation command reference
+            slug: obligation
+            path: ./pages/en/compliance-reference/developers/cli/commands/obligation.mdx
+          - page: prb org command reference
+            slug: org
+            path: ./pages/en/compliance-reference/developers/cli/commands/org.mdx
+          - page: prb processing-activity command reference
+            slug: processing-activity
+            path: ./pages/en/compliance-reference/developers/cli/commands/processing-activity.mdx
+          - page: prb resource-alias command reference
+            slug: resource-alias
+            path: ./pages/en/compliance-reference/developers/cli/commands/resource-alias.mdx
+          - page: prb rights-request command reference
+            slug: rights-request
+            path: ./pages/en/compliance-reference/developers/cli/commands/rights-request.mdx
+          - page: prb risk-analysis command reference
+            slug: risk-analysis
+            path: ./pages/en/compliance-reference/developers/cli/commands/risk-analysis.mdx
+          - page: prb risk command reference
+            slug: risk
+            path: ./pages/en/compliance-reference/developers/cli/commands/risk.mdx
+          - page: prb scim command reference
+            slug: scim
+            path: ./pages/en/compliance-reference/developers/cli/commands/scim.mdx
+          - page: prb search command reference
+            slug: search
+            path: ./pages/en/compliance-reference/developers/cli/commands/search.mdx
+          - page: prb soa command reference
+            slug: soa
+            path: ./pages/en/compliance-reference/developers/cli/commands/soa.mdx
+          - page: prb tag command reference
+            slug: tag
+            path: ./pages/en/compliance-reference/developers/cli/commands/tag.mdx
+          - page: prb task command reference
+            slug: task
+            path: ./pages/en/compliance-reference/developers/cli/commands/task.mdx
+          - page: prb third-party command reference
+            slug: third-party
+            path: ./pages/en/compliance-reference/developers/cli/commands/third-party.mdx
+          - page: prb tia command reference
+            slug: tia
+            path: ./pages/en/compliance-reference/developers/cli/commands/tia.mdx
+          - page: prb tracker-pattern command reference
+            slug: tracker-pattern
+            path: ./pages/en/compliance-reference/developers/cli/commands/tracker-pattern.mdx
+          - page: prb tracker-resource command reference
+            slug: tracker-resource
+            path: ./pages/en/compliance-reference/developers/cli/commands/tracker-resource.mdx
+          - page: prb treatment-plan command reference
+            slug: treatment-plan
+            path: ./pages/en/compliance-reference/developers/cli/commands/treatment-plan.mdx
+          - page: prb user command reference
+            slug: user
+            path: ./pages/en/compliance-reference/developers/cli/commands/user.mdx
+          - page: prb version command reference
+            slug: version
+            path: ./pages/en/compliance-reference/developers/cli/commands/version.mdx
+          - page: prb webhook command reference
+            slug: webhook
+            path: ./pages/en/compliance-reference/developers/cli/commands/webhook.mdx
+    - section: Deployment reference — subject to verification
+      slug: deployment
+      contents:
+      - page: Deploy ZebraByte Compliance
+        slug: index
+        path: ./pages/en/compliance-reference/deployment/index.mdx
+      - page: ZebraByte Compliance Cloud
+        slug: cloud
+        path: ./pages/en/compliance-reference/deployment/cloud.mdx
+      - page: ZebraByte Compliance Cloud Infrastructure Security
+        slug: infrastructure-security
+        path: ./pages/en/compliance-reference/deployment/infrastructure-security.mdx
+      - page: Public egress IP addresses
+        slug: ip-ranges
+        path: ./pages/en/compliance-reference/deployment/ip-ranges.mdx
+      - section: Configuration
+        slug: configuration
+        contents:
+        - page: JSON and YAML Configuration
+          slug: config-file
+          path: ./pages/en/compliance-reference/deployment/configuration/config-file.mdx
+        - page: Configuration file reference
+          slug: config-reference
+          path: ./pages/en/compliance-reference/deployment/configuration/config-reference.mdx
+        - page: Environment variable reference
+          slug: environment-reference
+          path: ./pages/en/compliance-reference/deployment/configuration/environment-reference.mdx
+        - page: Container Environment
+          slug: environment-variables
+          path: ./pages/en/compliance-reference/deployment/configuration/environment-variables.mdx
+        - page: Configuration
+          slug: overview
+          path: ./pages/en/compliance-reference/deployment/configuration/overview.mdx
+      - section: Self Hosting
+        slug: self-hosting
+        contents:
+        - page: Self-hosting
+          slug: index
+          path: ./pages/en/compliance-reference/deployment/self-hosting/index.mdx
+        - page: Docker Compose
+          slug: docker-compose
+          path: ./pages/en/compliance-reference/deployment/self-hosting/docker-compose.mdx
+        - page: Kubernetes
+          slug: kubernetes
+          path: ./pages/en/compliance-reference/deployment/self-hosting/kubernetes.mdx
+  - page: Managed Cybersecurity
+    path: ./pages/en/cybersecurity.mdx
+  - page: Managed Hosting
+    path: ./pages/en/hosting.mdx
+  - page: API and integrations
+    path: ./pages/en/developers.mdx
+  - page: Enterprise and self-hosting
+    path: ./pages/en/enterprise.mdx
+  - page: Updates and releases
+    path: ./pages/en/releases.mdx
