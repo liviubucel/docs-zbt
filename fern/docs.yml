@@ -2,10 +2,10 @@
 title: ZebraByte | Documentation
 favicon: ../images/iconZebraByte.png
 logo:
-  href: https://www.zebrabyte.ro/
+  href: /
   light: ../images/zbt-negru.svg
   dark: ../images/zbt-alb.svg
-  height: 42
+  height: 36
   right-text: Docs
 instances:
 - url: zebrabyte.docs.buildwithfern.com
@@ -1044,8 +1044,8 @@ navigation:
 layout:
   header-height: 72px
   page-width: 1440px
-  content-width: 760px
-  sidebar-width: 288px
+  content-width: 800px
+  sidebar-width: 280px
   searchbar-placement: header
   tabs-placement: header
 theme:
@@ -1071,3 +1071,7 @@ redirects:
 - source: /my-collection/post-data
   destination: /en/api-and-integrations
   permanent: false
+landing-page:
+  page: ZebraByte Documentation
+  path: ./pages/home.mdx
+  slug: /
