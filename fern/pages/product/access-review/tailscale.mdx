@@ -1,0 +1,44 @@
+---
+title: Tailscale
+description: Connect Tailscale as an access review source using an API access token
+  so ZebraByte can list every user of your tailnet and their assigned role.
+slug: product/access-review/tailscale
+---
+
+> **Migration review — not a published ZebraByte feature reference.** Adapted from upstream documentation. Product availability, examples, endpoints, screenshots and operational claims must be verified against ZebraByte before publication.
+
+> Screenshot to replace with ZebraByte capture: The Generate API access token dialog in the Tailscale admin console (source: `/docs/access-review/tailscale-create-api-key.webp`).
+
+
+
+
+
+
+1. In the Tailscale admin console, signed in as an **Owner**, **Admin**, **IT admin**, or **Network admin**, open the [Keys](https://console.tailscale.com/admin/settings/keys) page and go to the **API access tokens** section.
+2. Select **Generate access token**, add a **Description** (e.g. `Probo Access Review`), and set the **Expiration**. Tailscale allows between 1 and 90 days.
+3. Copy the token (`tskey-api-…`) and store it securely. Tailscale displays a secret in full only once.
+
+
+
+
+## Step 2: Connect in ZebraByte
+
+
+
+
+1. In ZebraByte, go to **Settings** > **Connectors** and click **Add more** to open the **Marketplace**.
+2. Find **Tailscale** and open it.
+3. Enter a **Name** for the connection (e.g. `main`), paste the access token into **API key**, and click **Connect**.
+4. Go to **Access Review** > **Sources**, click **Add sources**, tick **Tailscale**, and click **Add**.
+
+
+
+
+ZebraByte names the source after the most common login domain among the imported users, then pulls those users into your campaigns. That name is only a ZebraByte label, so it can differ from how Tailscale identifies your tailnet.
+
+## Troubleshooting
+
+- **Token rejected.** Confirm it is an API access token (`tskey-api-…`). Neither an auth key (`tskey-auth-…`) nor an OAuth client secret (`tskey-client-…`) authenticates a Tailscale API request.
+- **The source stops syncing after a few weeks.** A Tailscale access token expires after the 1 to 90 days chosen when it was generated. Generate a new token, then click **Update API key** (the key icon) on the Tailscale connector in **Settings** > **Connectors**, paste the new token, and click **Save API key**. The connector keeps its name and its source.
+- **No members appear.** An access token has the same permissions as the user who created it, and the users endpoint returns 404 when that user cannot read the tailnet's users. Generate the token from an Owner, Admin, IT admin, or Network admin account, and confirm that account can still read the tailnet's users.
+- **A user shared in from another tailnet is missing.** The users endpoint returns tailnet members by default, so ZebraByte does not import users shared in from elsewhere.

@@ -1,0 +1,42 @@
+---
+title: Anthropic
+description: Connect Anthropic as an access review source using a Claude Console Admin
+  API key so ZebraByte can list your organization's members and roles.
+slug: product/access-review/anthropic
+---
+
+> **Migration review — not a published ZebraByte feature reference.** Adapted from upstream documentation. Product availability, examples, endpoints, screenshots and operational claims must be verified against ZebraByte before publication.
+
+> Screenshot to replace with ZebraByte capture: Creating an Admin API key in the Claude Console (source: `/docs/access-review/anthropic-create-api-key.webp`).
+
+
+
+
+
+
+1. In the [Claude Console](https://platform.claude.com/settings/admin-keys), go to **Settings** > **Admin keys** as an organization **admin**.
+2. Click **+ Create admin key**, enter a name (e.g. `Probo Access Review`), and click **Add**. Console admin keys have no scopes, so every key carries full Admin API access.
+3. Copy the key (`sk-ant-admin01-…`) and store it securely. It's shown only once.
+
+
+
+
+## Step 2: Connect in ZebraByte
+
+
+
+
+1. In ZebraByte, go to **Settings** > **Connectors** and click **Add more** to open the **Marketplace**.
+2. Find **Anthropic** and open it.
+3. Enter a **Name** for the connection (e.g. `main`), paste the key into **API key**, and click **Connect**.
+4. Go to **Access Review** > **Sources**, click **Add sources**, tick **Anthropic**, and click **Add**.
+
+
+
+
+ZebraByte names the source after your Anthropic organization and pulls its members into your campaigns.
+
+## Troubleshooting
+
+- **Key rejected.** Confirm it's a Console admin key (`sk-ant-admin01-…`) created by an admin. A standard Console API key (`sk-ant-api03-…`) won't work.
+- **"Admin API unavailable for individual accounts".** Set up an organization in the Console under **Settings** > **Organization** first.

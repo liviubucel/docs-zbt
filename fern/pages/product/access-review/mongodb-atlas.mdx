@@ -1,0 +1,49 @@
+---
+title: MongoDB Atlas
+description: Connect MongoDB Atlas as an access source using an organization service
+  account's client ID and secret, so ZebraByte can list the members, service accounts
+  and API keys that hold organization roles.
+slug: product/access-review/mongodb-atlas
+---
+
+> **Migration review — not a published ZebraByte feature reference.** Adapted from upstream documentation. Product availability, examples, endpoints, screenshots and operational claims must be verified against ZebraByte before publication.
+
+> Screenshot to replace with ZebraByte capture: Creating a service account in the MongoDB Atlas console (source: `/docs/access-review/mongodb-atlas-create-service-account.webp`).
+
+
+
+
+
+
+1. In the Atlas console, select the organization you want to review from the **Organizations** menu, then click **Applications** in the sidebar, under **Identity & Access**.
+2. Click **Add new** > **Service Account** to open the **Create Service Account** wizard, and give the account a **Name**, for example `Probo Access Review`, and a **Description**.
+3. Select a duration from the **Client Secret Expiration** menu. It starts on 90 days and runs to 365 days, capped by your organization's settings. The value cannot be changed once the secret exists, so choose the longest duration your policy allows.
+4. From the **Organization Permissions** menu, select **Organization Read Only**.
+5. Click **Create**, then copy the **Client ID** and the **Client Secret**. The secret is shown only on this screen.
+6. The second step of the wizard, **Add Access List**, takes IP addresses and CIDR blocks. Leave it empty unless your organization requires an access list, in which case it has to cover the addresses ZebraByte calls from. Atlas turns that requirement on for organizations created through its console.
+
+
+
+
+## Step 2: Connect in ZebraByte
+
+
+
+
+1. In ZebraByte, go to **Settings** > **Connectors** and click **Add more** to open the **Marketplace**.
+2. Find **MongoDB Atlas** and open it.
+3. Enter a **Name** for the connection (e.g. `main`), paste the values into **Client ID** and **Client secret**, leave **Scope** empty, and click **Connect**.
+4. Go to **Access Review** > **Sources**, click **Add sources**, tick **MongoDB Atlas**, and click **Add**.
+
+
+
+
+ZebraByte names the source after your Atlas organization and pulls its members, service accounts and API keys into your campaigns.
+
+## Troubleshooting
+
+- **Credentials rejected.** Confirm both halves were copied whole, that the service account still exists, and that the client secret has not passed its expiry. A public and private API key pair is not a service account and cannot authenticate here.
+- **A source that worked stops syncing.** The client secret reached the expiry chosen when it was created. Generate a new client secret on the same service account in Atlas, on its **Service Accounts** page under **Applications**, then **Delete** the source in **Access Review** > **Sources**, click the trash icon on the MongoDB Atlas connector in **Settings** > **Connectors** and confirm **Disconnect**, and connect again with the new secret, since a client-credentials connector cannot take a new secret in place.
+- **Every call is refused although the credential is valid.** Check the service account's **API Access List**. Atlas answers 403 to a request from any address outside it, even though the token itself can be minted from anywhere, and the organization setting **Require IP Access List for the Atlas Administration API** makes an access list mandatory. Atlas turns that setting on for every organization created through its console. Either turn it off and leave the list empty, or add ZebraByte's addresses to it: the [egress address](/deployment/ip-ranges) for your region on ZebraByte Cloud, or your deployment's fixed egress addresses when self-hosted.
+- **The source syncs nothing and keeps a generic name.** ZebraByte expects the credential to reach exactly one organization, and gives up when it reaches none or several. Create the service account inside the organization you want to review, and check that it still holds an organization permission there.
+- **No members appear.** The service account needs at least **Organization Read Only**. One holding a narrower permission, or none at all, can still mint a token, but Atlas refuses the reads and the sync fails rather than returning an empty roster.

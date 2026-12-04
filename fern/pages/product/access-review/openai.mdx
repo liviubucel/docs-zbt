@@ -1,0 +1,42 @@
+---
+title: OpenAI
+description: Connect OpenAI as an access review source using an organization Admin
+  API key so ZebraByte can list every member of your OpenAI organization.
+slug: product/access-review/openai
+---
+
+> **Migration review — not a published ZebraByte feature reference.** Adapted from upstream documentation. Product availability, examples, endpoints, screenshots and operational claims must be verified against ZebraByte before publication.
+
+> Screenshot to replace with ZebraByte capture: Creating an Admin key in the OpenAI API platform (source: `/docs/access-review/openai-create-api-key.webp`).
+
+
+
+
+
+
+1. In the [OpenAI API platform](https://platform.openai.com/settings/organization/admin-keys), go to **Settings** > **Admin keys** as an organization **Owner**.
+2. Click **Create new Admin key**, name it (e.g. `Probo Access Review`), and set **Permissions** to **Read only**, since ZebraByte only reads your members.
+3. Copy the key (`sk-admin-…`) and store it securely. It's shown only once.
+
+
+
+
+## Step 2: Connect in ZebraByte
+
+
+
+
+1. In ZebraByte, go to **Settings** > **Connectors** and click **Add more** to open the **Marketplace**.
+2. Find **OpenAI** and open it.
+3. Enter a **Name** for the connection (e.g. `main`), paste the key into **API key**, and click **Connect**.
+4. Go to **Access Review** > **Sources**, click **Add sources**, tick **OpenAI**, and click **Add**.
+
+
+
+
+ZebraByte names the source after your OpenAI organization and pulls its members into your campaigns.
+
+## Troubleshooting
+
+- **Key rejected.** Confirm it's an admin key (`sk-admin-…`) with at least **Read only** permission. A project key (`sk-proj-…`) won't work.
+- **No members appear.** The key must be created by an organization **Owner** and belong to the organization you're reviewing.

@@ -1,0 +1,47 @@
+---
+title: Elastic Cloud
+description: Connect Elastic Cloud as an access source using an Elastic Cloud API
+  key with the Organization owner role, so ZebraByte can list the members and API
+  keys that hold roles in your organization.
+slug: product/access-review/elastic-cloud
+---
+
+> **Migration review — not a published ZebraByte feature reference.** Adapted from upstream documentation. Product availability, examples, endpoints, screenshots and operational claims must be verified against ZebraByte before publication.
+
+> Screenshot to replace with ZebraByte capture: The Assign roles step of the Create API key form in Elastic Cloud, with Organization owner turned on and API Access set to Cloud API (source: `/docs/access-review/elastic-cloud-create-api-key.webp`).
+
+
+
+
+
+
+1. In the [Elastic Cloud console](https://cloud.elastic.co), signed in as an **Organization owner**, open **Organization** > **API keys** and click **Create API key**.
+2. Enter a **Name**, for example `Probo Access Review`, and pick the longest duration your policy allows under **Expires**.
+3. Under **Assign roles**, turn on **Organization owner** and leave **API Access** on **Cloud API**. The other option, **Cloud, Elasticsearch, and Kibana API**, also grants access to every Serverless project's APIs, which ZebraByte does not need.
+4. Click **Create API key**, then copy the key from the **API key created** message. Elastic shows it only once.
+
+
+
+
+## Step 2: Connect in ZebraByte
+
+
+
+
+1. In ZebraByte, go to **Settings** > **Connectors** and click **Add more** to open the **Marketplace**.
+2. Find **Elastic Cloud** and open it.
+3. Enter a **Name** for the connection (e.g. `main`), paste the key into **API key**, and click **Connect**.
+4. Go to **Access Review** > **Sources**, click **Add sources**, tick **Elastic Cloud**, and click **Add**.
+
+
+
+
+ZebraByte names the source after your Elastic Cloud organization and pulls its members and API keys into your campaigns.
+
+## Troubleshooting
+
+To replace a key, create a new one with the **Organization owner** role **in the same Elastic Cloud organization**. Then, on **Settings** > **Connectors**, click the key icon (**Update API key**) on the Elastic Cloud connector, paste the new key, and click **Save API key**. The connector keeps its name and its sources. ZebraByte reads the organization from the key on every sync, so a key from another organization would review that organization under the existing source.
+
+- **The connector shows Disconnected.** Elastic rejected the key: it was not copied whole, or it was revoked in Elastic Cloud. Confirm it was created under **Organization** > **API keys** in the Elastic Cloud console, then replace it if needed.
+- **The connector shows Not authorized, or a sync fails with "This Elastic Cloud API key cannot see your organization's role assignments".** The key does not hold the **Organization owner** role. Replace it with a key that does.
+- **A source that worked stops syncing.** Check whether the key has expired or been revoked, and replace it if so. A network error or an Elastic outage clears on a later sync without a new key.

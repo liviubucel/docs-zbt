@@ -1,0 +1,44 @@
+---
+title: Render
+description: Connect Render as an access review source using an account API key and
+  workspace ID so ZebraByte can list the members of that workspace.
+slug: product/access-review/render
+---
+
+> **Migration review — not a published ZebraByte feature reference.** Adapted from upstream documentation. Product availability, examples, endpoints, screenshots and operational claims must be verified against ZebraByte before publication.
+
+> Screenshot to replace with ZebraByte capture: The Create API Key dialog in Render account settings (source: `/docs/access-review/render-create-api-key.webp`).
+
+
+
+
+
+
+1. In the Render Dashboard (signed in with an account that belongs to the workspace you want to review), open your [Account Settings](https://dashboard.render.com/u/settings?add-api-key) from the account menu in the top right.
+2. On the Account Settings page, create an API key. In the **Create API Key** dialog, name the key (the name is optional, e.g. `Probo Access Review`) and click **Create API Key**. Render API keys have no scopes, so the key authorizes everything its creator can do in the Dashboard.
+3. On the **Copy API Key** step, copy the key and store it securely. Render shows the full key only once, when you create it.
+
+
+
+
+## Step 2: Connect in ZebraByte
+
+
+
+
+1. In ZebraByte, go to **Settings** > **Connectors** and click **Add more** to open the **Marketplace**.
+2. Find **Render** and open it.
+3. Enter a **Name** for the connection (e.g. `main`), paste the key into **API key**, enter your **Workspace ID** (the identifier at the top of the workspace's **Settings** page), and click **Connect**.
+4. Go to **Access Review** > **Sources**, click **Add sources**, tick **Render**, and click **Add**.
+
+
+
+
+ZebraByte names the source after your workspace and pulls its members into your campaigns.
+
+## Troubleshooting
+
+- **Key rejected.** Confirm the key was created on the Account Settings page of an account that belongs to the workspace, and that the **Workspace ID** identifies that same workspace. A key created by an account outside the workspace cannot read its members. If the workspace enforces 2FA, Google login, or SAML SSO, the key also stays unusable until its owner meets that requirement: 2FA enabled on the owner's account, the key created while signed in through Google, or the owner logged in through SSO.
+- **No members appear.** A Hobby workspace cannot have additional members, so it lists only its owner. Inviting members requires the Pro plan or higher.
+- **Workspace ID unknown.** Open the workspace's **Settings** page in the Render Dashboard; the ID sits at the top and starts with `tea-`, or with `usr-` for a personal workspace. Alternatively, call `GET https://api.render.com/v1/owners` with the key to list every workspace it can reach.
+- **Syncs stop returning members.** A Render API key authorizes the same actions as the account that created it and reaches only the workspaces that account belongs to. If that account leaves the workspace, create a new key from an account that is still a member, then click **Update API key** (the key icon) on the Render connector in **Settings** > **Connectors**, paste the new key, and click **Save API key**. The connector keeps its name and its source.

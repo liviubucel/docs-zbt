@@ -1,0 +1,1897 @@
+{
+  "sourceEntries": 314,
+  "navigablePages": 302,
+  "editorialTemplates": 1,
+  "diagrams": 11,
+  "uniqueSlugs": 303,
+  "sourceCodeFences": 986,
+  "sourceFenceMismatches": [],
+  "published": false,
+  "contentVerified": false,
+  "records": [
+    {
+      "sourcePath": "deployment/cloud.mdx",
+      "destination": "fern/pages/deployment/cloud.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "deployment/configuration/config-file.mdx",
+      "destination": "fern/pages/deployment/configuration/config-file.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "deployment/configuration/config-reference.mdx",
+      "destination": "fern/pages/deployment/configuration/config-reference.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "deployment/configuration/environment-reference.mdx",
+      "destination": "fern/pages/deployment/configuration/environment-reference.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "deployment/configuration/environment-variables.mdx",
+      "destination": "fern/pages/deployment/configuration/environment-variables.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "deployment/configuration/overview.mdx",
+      "destination": "fern/pages/deployment/configuration/overview.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "deployment/configuration/runtime-configuration.mermaid",
+      "destination": "fern/assets/diagrams/deployment/configuration/runtime-configuration.mermaid",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "deployment/index.mdx",
+      "destination": "fern/pages/deployment/index.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "deployment/infrastructure-security.mdx",
+      "destination": "fern/pages/deployment/infrastructure-security.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "deployment/ip-ranges.mdx",
+      "destination": "fern/pages/deployment/ip-ranges.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "deployment/self-hosting/docker-compose.mdx",
+      "destination": "fern/pages/deployment/self-hosting/docker-compose.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "deployment/self-hosting/index.mdx",
+      "destination": "fern/pages/deployment/self-hosting/index.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "deployment/self-hosting/kubernetes.mdx",
+      "destination": "fern/pages/deployment/self-hosting/kubernetes.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api-overview.mdx",
+      "destination": "fern/pages/developers/api-overview.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/agent/authentication.mdx",
+      "destination": "fern/pages/developers/api/agent/authentication.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/agent/contributing.mdx",
+      "destination": "fern/pages/developers/api/agent/contributing.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/agent/endpoints.mdx",
+      "destination": "fern/pages/developers/api/agent/endpoints.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/agent/overview.mdx",
+      "destination": "fern/pages/developers/api/agent/overview.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/agent/protocol-lifecycle.mermaid",
+      "destination": "fern/assets/diagrams/developers/api/agent/protocol-lifecycle.mermaid",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/authentication.mdx",
+      "destination": "fern/pages/developers/api/mcp/authentication.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/claude-ai.mdx",
+      "destination": "fern/pages/developers/api/mcp/claude-ai.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/claude-code.mdx",
+      "destination": "fern/pages/developers/api/mcp/claude-code.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/claude-desktop.mdx",
+      "destination": "fern/pages/developers/api/mcp/claude-desktop.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/cursor.mdx",
+      "destination": "fern/pages/developers/api/mcp/cursor.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/dust.mdx",
+      "destination": "fern/pages/developers/api/mcp/dust.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/integrations.mdx",
+      "destination": "fern/pages/developers/api/mcp/integrations.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/openai.mdx",
+      "destination": "fern/pages/developers/api/mcp/openai.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/opencode.mdx",
+      "destination": "fern/pages/developers/api/mcp/opencode.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/overview.mdx",
+      "destination": "fern/pages/developers/api/mcp/overview.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/pagination.mdx",
+      "destination": "fern/pages/developers/api/mcp/pagination.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/access-reviews.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/access-reviews.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/ai-systems.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/ai-systems.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/assets-and-data.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/assets-and-data.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/audit-logs.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/audit-logs.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/audits-and-findings.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/audits-and-findings.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/business-functions.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/business-functions.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/compliance-portal.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/compliance-portal.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/cookie-consent.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/cookie-consent.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/devices.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/devices.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/documents-and-approvals.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/documents-and-approvals.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/employee-portal.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/employee-portal.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/frameworks-and-controls.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/frameworks-and-controls.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/identity-and-provisioning.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/identity-and-provisioning.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/internal-controls-tasks-and-evidence.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/internal-controls-tasks-and-evidence.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/measures-tasks-and-evidence.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/measures-tasks-and-evidence.mdx",
+      "sourceType": "historical",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/obligations.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/obligations.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/organizations.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/organizations.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/privacy.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/privacy.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/product-feedback.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/product-feedback.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/risk-assessments.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/risk-assessments.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/risks.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/risks.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/statements-of-applicability.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/statements-of-applicability.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/tags-and-search.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/tags-and-search.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/third-parties.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/third-parties.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/catalog/webhooks.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/catalog/webhooks.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/tools/index.mdx",
+      "destination": "fern/pages/developers/api/mcp/tools/index.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/vscode.mdx",
+      "destination": "fern/pages/developers/api/mcp/vscode.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/windsurf.mdx",
+      "destination": "fern/pages/developers/api/mcp/windsurf.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/mcp/zed.mdx",
+      "destination": "fern/pages/developers/api/mcp/zed.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/authentication.mdx",
+      "destination": "fern/pages/developers/api/n8n/authentication.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/installation.mdx",
+      "destination": "fern/pages/developers/api/n8n/installation.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/overview.mdx",
+      "destination": "fern/pages/developers/api/n8n/overview.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/access-review-source.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/access-review-source.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/access-review.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/access-review.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/ai-system.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/ai-system.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/asset-change-event.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/asset-change-event.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/asset.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/asset.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/attachment.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/attachment.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/audit-log.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/audit-log.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/audit.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/audit.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/business-function.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/business-function.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/compliance-portal.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/compliance-portal.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/connector.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/connector.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/control.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/control.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/cookie-banner.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/cookie-banner.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/cookie-category.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/cookie-category.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/cookie-consent-record.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/cookie-consent-record.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/data.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/data.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/device.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/device.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/document-comment.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/document-comment.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/document-suggestion.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/document-suggestion.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/document.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/document.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/dpia.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/dpia.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/employee-portal.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/employee-portal.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/evidence.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/evidence.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/execute.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/execute.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/finding.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/finding.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/framework.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/framework.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/index.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/index.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/internal-control.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/internal-control.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/measure.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/measure.mdx",
+      "sourceType": "historical",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/obligation.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/obligation.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/organization-context.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/organization-context.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/organization.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/organization.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/processing-activity.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/processing-activity.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/resource-alias.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/resource-alias.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/rights-request.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/rights-request.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/risk-analysis.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/risk-analysis.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/risk.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/risk.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/statement-of-applicability.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/statement-of-applicability.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/tag.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/tag.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/task-activity.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/task-activity.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/task-comment.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/task-comment.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/task.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/task.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/third-party.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/third-party.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/tia.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/tia.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/tracker-pattern.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/tracker-pattern.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/treatment-plan.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/treatment-plan.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/user.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/user.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/resources/webhook.mdx",
+      "destination": "fern/pages/developers/api/n8n/resources/webhook.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/n8n/trigger.mdx",
+      "destination": "fern/pages/developers/api/n8n/trigger.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/webhooks/delivery-and-recovery.mdx",
+      "destination": "fern/pages/developers/api/webhooks/delivery-and-recovery.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/webhooks/event-types.mdx",
+      "destination": "fern/pages/developers/api/webhooks/event-types.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/webhooks/overview.mdx",
+      "destination": "fern/pages/developers/api/webhooks/overview.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/webhooks/quickstart.mdx",
+      "destination": "fern/pages/developers/api/webhooks/quickstart.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/webhooks/signature-verification.mdx",
+      "destination": "fern/pages/developers/api/webhooks/signature-verification.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/api/webhooks/webhook-delivery.mermaid",
+      "destination": "fern/assets/diagrams/developers/api/webhooks/webhook-delivery.mermaid",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/authentication.mdx",
+      "destination": "fern/pages/developers/cli/authentication.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/autocomplete.mdx",
+      "destination": "fern/pages/developers/cli/autocomplete.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/access-review.mdx",
+      "destination": "fern/pages/developers/cli/commands/access-review.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/ai-system.mdx",
+      "destination": "fern/pages/developers/cli/commands/ai-system.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/api.mdx",
+      "destination": "fern/pages/developers/cli/commands/api.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/asset.mdx",
+      "destination": "fern/pages/developers/cli/commands/asset.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/audit-log.mdx",
+      "destination": "fern/pages/developers/cli/commands/audit-log.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/audit.mdx",
+      "destination": "fern/pages/developers/cli/commands/audit.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/auth.mdx",
+      "destination": "fern/pages/developers/cli/commands/auth.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/browse.mdx",
+      "destination": "fern/pages/developers/cli/commands/browse.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/business-function.mdx",
+      "destination": "fern/pages/developers/cli/commands/business-function.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/completion.mdx",
+      "destination": "fern/pages/developers/cli/commands/completion.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/compliance-portal.mdx",
+      "destination": "fern/pages/developers/cli/commands/compliance-portal.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/config.mdx",
+      "destination": "fern/pages/developers/cli/commands/config.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/connector.mdx",
+      "destination": "fern/pages/developers/cli/commands/connector.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/consent-record.mdx",
+      "destination": "fern/pages/developers/cli/commands/consent-record.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/context.mdx",
+      "destination": "fern/pages/developers/cli/commands/context.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/control.mdx",
+      "destination": "fern/pages/developers/cli/commands/control.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/cookie-banner.mdx",
+      "destination": "fern/pages/developers/cli/commands/cookie-banner.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/cookie-category.mdx",
+      "destination": "fern/pages/developers/cli/commands/cookie-category.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/datum.mdx",
+      "destination": "fern/pages/developers/cli/commands/datum.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/device.mdx",
+      "destination": "fern/pages/developers/cli/commands/device.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/document.mdx",
+      "destination": "fern/pages/developers/cli/commands/document.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/dpia.mdx",
+      "destination": "fern/pages/developers/cli/commands/dpia.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/employee-portal.mdx",
+      "destination": "fern/pages/developers/cli/commands/employee-portal.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/evidence.mdx",
+      "destination": "fern/pages/developers/cli/commands/evidence.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/file.mdx",
+      "destination": "fern/pages/developers/cli/commands/file.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/finding.mdx",
+      "destination": "fern/pages/developers/cli/commands/finding.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/framework.mdx",
+      "destination": "fern/pages/developers/cli/commands/framework.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/index.mdx",
+      "destination": "fern/pages/developers/cli/commands/index.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/internal-control.mdx",
+      "destination": "fern/pages/developers/cli/commands/internal-control.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/measure.mdx",
+      "destination": "fern/pages/developers/cli/commands/measure.mdx",
+      "sourceType": "historical",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/obligation.mdx",
+      "destination": "fern/pages/developers/cli/commands/obligation.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/org.mdx",
+      "destination": "fern/pages/developers/cli/commands/org.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/processing-activity.mdx",
+      "destination": "fern/pages/developers/cli/commands/processing-activity.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/resource-alias.mdx",
+      "destination": "fern/pages/developers/cli/commands/resource-alias.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/rights-request.mdx",
+      "destination": "fern/pages/developers/cli/commands/rights-request.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/risk-analysis.mdx",
+      "destination": "fern/pages/developers/cli/commands/risk-analysis.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/risk.mdx",
+      "destination": "fern/pages/developers/cli/commands/risk.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/scim.mdx",
+      "destination": "fern/pages/developers/cli/commands/scim.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/search.mdx",
+      "destination": "fern/pages/developers/cli/commands/search.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/soa.mdx",
+      "destination": "fern/pages/developers/cli/commands/soa.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/tag.mdx",
+      "destination": "fern/pages/developers/cli/commands/tag.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/task.mdx",
+      "destination": "fern/pages/developers/cli/commands/task.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/third-party.mdx",
+      "destination": "fern/pages/developers/cli/commands/third-party.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/thirdparty.mdx",
+      "destination": "fern/pages/developers/cli/commands/thirdparty.mdx",
+      "sourceType": "historical",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/tia.mdx",
+      "destination": "fern/pages/developers/cli/commands/tia.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/tracker-pattern.mdx",
+      "destination": "fern/pages/developers/cli/commands/tracker-pattern.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/tracker-resource.mdx",
+      "destination": "fern/pages/developers/cli/commands/tracker-resource.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/treatment-plan.mdx",
+      "destination": "fern/pages/developers/cli/commands/treatment-plan.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/user.mdx",
+      "destination": "fern/pages/developers/cli/commands/user.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/version.mdx",
+      "destination": "fern/pages/developers/cli/commands/version.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/commands/webhook.mdx",
+      "destination": "fern/pages/developers/cli/commands/webhook.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/configuration.mdx",
+      "destination": "fern/pages/developers/cli/configuration.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/cli/overview.mdx",
+      "destination": "fern/pages/developers/cli/overview.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/graphql.mdx",
+      "destination": "fern/pages/developers/graphql.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "developers/index.mdx",
+      "destination": "fern/pages/developers/index.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "index.mdx",
+      "destination": "fern/pages/index.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/_api-key-template.mdx",
+      "destination": "migration/editorial-templates/_api-key-template.mdx",
+      "sourceType": "upstream",
+      "status": "EDITORIAL_TEMPLATE"
+    },
+    {
+      "sourcePath": "product/access-review/anthropic.mdx",
+      "destination": "fern/pages/product/access-review/anthropic.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/apollo.mdx",
+      "destination": "fern/pages/product/access-review/apollo.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/attio.mdx",
+      "destination": "fern/pages/product/access-review/attio.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/authentik.mdx",
+      "destination": "fern/pages/product/access-review/authentik.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/aws.mdx",
+      "destination": "fern/pages/product/access-review/aws.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/azure.mdx",
+      "destination": "fern/pages/product/access-review/azure.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/better-stack.mdx",
+      "destination": "fern/pages/product/access-review/better-stack.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/brevo.mdx",
+      "destination": "fern/pages/product/access-review/brevo.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/brex.mdx",
+      "destination": "fern/pages/product/access-review/brex.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/calcom.mdx",
+      "destination": "fern/pages/product/access-review/calcom.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/calendly.mdx",
+      "destination": "fern/pages/product/access-review/calendly.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/campaign-lifecycle.mermaid",
+      "destination": "fern/assets/diagrams/product/access-review/campaign-lifecycle.mermaid",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/campaigns.mdx",
+      "destination": "fern/pages/product/access-review/campaigns.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/clickhouse.mdx",
+      "destination": "fern/pages/product/access-review/clickhouse.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/cloudflare.mdx",
+      "destination": "fern/pages/product/access-review/cloudflare.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/crisp.mdx",
+      "destination": "fern/pages/product/access-review/crisp.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/csv-sources.mdx",
+      "destination": "fern/pages/product/access-review/csv-sources.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/cursor.mdx",
+      "destination": "fern/pages/product/access-review/cursor.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/datadog.mdx",
+      "destination": "fern/pages/product/access-review/datadog.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/daytona.mdx",
+      "destination": "fern/pages/product/access-review/daytona.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/deepgram.mdx",
+      "destination": "fern/pages/product/access-review/deepgram.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/directory.mdx",
+      "destination": "fern/pages/product/access-review/directory.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/dotfile.mdx",
+      "destination": "fern/pages/product/access-review/dotfile.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/elastic-cloud.mdx",
+      "destination": "fern/pages/product/access-review/elastic-cloud.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/elevenlabs.mdx",
+      "destination": "fern/pages/product/access-review/elevenlabs.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/front.mdx",
+      "destination": "fern/pages/product/access-review/front.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/gcp.mdx",
+      "destination": "fern/pages/product/access-review/gcp.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/github.mdx",
+      "destination": "fern/pages/product/access-review/github.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/grafana.mdx",
+      "destination": "fern/pages/product/access-review/grafana.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/hubspot.mdx",
+      "destination": "fern/pages/product/access-review/hubspot.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/incident-io.mdx",
+      "destination": "fern/pages/product/access-review/incident-io.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/integration-credential-flow.mermaid",
+      "destination": "fern/assets/diagrams/product/access-review/integration-credential-flow.mermaid",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/integration-security.mdx",
+      "destination": "fern/pages/product/access-review/integration-security.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/langfuse.mdx",
+      "destination": "fern/pages/product/access-review/langfuse.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/mercury.mdx",
+      "destination": "fern/pages/product/access-review/mercury.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/metabase.mdx",
+      "destination": "fern/pages/product/access-review/metabase.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/mongodb-atlas.mdx",
+      "destination": "fern/pages/product/access-review/mongodb-atlas.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/neon.mdx",
+      "destination": "fern/pages/product/access-review/neon.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/new-relic.mdx",
+      "destination": "fern/pages/product/access-review/new-relic.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/nuki.mdx",
+      "destination": "fern/pages/product/access-review/nuki.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/okta.mdx",
+      "destination": "fern/pages/product/access-review/okta.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/one-password.mdx",
+      "destination": "fern/pages/product/access-review/one-password.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/openai.mdx",
+      "destination": "fern/pages/product/access-review/openai.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/openrouter.mdx",
+      "destination": "fern/pages/product/access-review/openrouter.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/overview.mdx",
+      "destination": "fern/pages/product/access-review/overview.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/ovhcloud.mdx",
+      "destination": "fern/pages/product/access-review/ovhcloud.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/planetscale.mdx",
+      "destination": "fern/pages/product/access-review/planetscale.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/pylon.mdx",
+      "destination": "fern/pages/product/access-review/pylon.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/qovery.mdx",
+      "destination": "fern/pages/product/access-review/qovery.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/railway.mdx",
+      "destination": "fern/pages/product/access-review/railway.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/render.mdx",
+      "destination": "fern/pages/product/access-review/render.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/resend.mdx",
+      "destination": "fern/pages/product/access-review/resend.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/retool.mdx",
+      "destination": "fern/pages/product/access-review/retool.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/scaleway.mdx",
+      "destination": "fern/pages/product/access-review/scaleway.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/segment.mdx",
+      "destination": "fern/pages/product/access-review/segment.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/sendgrid.mdx",
+      "destination": "fern/pages/product/access-review/sendgrid.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/signoz.mdx",
+      "destination": "fern/pages/product/access-review/signoz.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/slack.mdx",
+      "destination": "fern/pages/product/access-review/slack.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/supabase.mdx",
+      "destination": "fern/pages/product/access-review/supabase.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/tailscale.mdx",
+      "destination": "fern/pages/product/access-review/tailscale.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/tally.mdx",
+      "destination": "fern/pages/product/access-review/tally.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/twingate.mdx",
+      "destination": "fern/pages/product/access-review/twingate.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/unifi.mdx",
+      "destination": "fern/pages/product/access-review/unifi.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/upcloud.mdx",
+      "destination": "fern/pages/product/access-review/upcloud.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/access-review/yousign.mdx",
+      "destination": "fern/pages/product/access-review/yousign.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/assets-and-obligations.mdx",
+      "destination": "fern/pages/product/assets-and-obligations.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/audit-log.mdx",
+      "destination": "fern/pages/product/audit-log.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/audits-and-findings.mdx",
+      "destination": "fern/pages/product/audits-and-findings.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/compliance-portal.mdx",
+      "destination": "fern/pages/product/compliance-portal.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/compliance-portal/branding-and-domains.mdx",
+      "destination": "fern/pages/product/compliance-portal/branding-and-domains.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/compliance-portal/commitments.mdx",
+      "destination": "fern/pages/product/compliance-portal/commitments.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/compliance-portal/multiple-portals.mdx",
+      "destination": "fern/pages/product/compliance-portal/multiple-portals.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/compliance-portal/permissions-and-integrations.mdx",
+      "destination": "fern/pages/product/compliance-portal/permissions-and-integrations.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/compliance-portal/publishing-content.mdx",
+      "destination": "fern/pages/product/compliance-portal/publishing-content.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/compliance-portal/quickstart.mdx",
+      "destination": "fern/pages/product/compliance-portal/quickstart.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/compliance-portal/rights-requests.mdx",
+      "destination": "fern/pages/product/compliance-portal/rights-requests.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/compliance-portal/seo-and-discoverability.mdx",
+      "destination": "fern/pages/product/compliance-portal/seo-and-discoverability.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/compliance-portal/subprocessors.mdx",
+      "destination": "fern/pages/product/compliance-portal/subprocessors.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/compliance-portal/updates-and-mailing-list.mdx",
+      "destination": "fern/pages/product/compliance-portal/updates-and-mailing-list.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/compliance-portal/visitor-access-and-nda.mdx",
+      "destination": "fern/pages/product/compliance-portal/visitor-access-and-nda.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/compliance-program-chain.mermaid",
+      "destination": "fern/assets/diagrams/product/compliance-program-chain.mermaid",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/compliance-program.mdx",
+      "destination": "fern/pages/product/compliance-program.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/cookie-banner/blocking-resources.mdx",
+      "destination": "fern/pages/product/cookie-banner/blocking-resources.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/cookie-banner/consent-manager.mdx",
+      "destination": "fern/pages/product/cookie-banner/consent-manager.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/cookie-banner/geolocation.mdx",
+      "destination": "fern/pages/product/cookie-banner/geolocation.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/cookie-banner/javascript-sdk.mdx",
+      "destination": "fern/pages/product/cookie-banner/javascript-sdk.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/cookie-banner/overview.mdx",
+      "destination": "fern/pages/product/cookie-banner/overview.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/cookie-banner/quickstart.mdx",
+      "destination": "fern/pages/product/cookie-banner/quickstart.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/cookie-banner/react.mdx",
+      "destination": "fern/pages/product/cookie-banner/react.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/cookie-banner/theming.mdx",
+      "destination": "fern/pages/product/cookie-banner/theming.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/device-agent/commands.mdx",
+      "destination": "fern/pages/product/device-agent/commands.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/device-agent/freebsd.mdx",
+      "destination": "fern/pages/product/device-agent/freebsd.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/device-agent/install.mdx",
+      "destination": "fern/pages/product/device-agent/install.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/device-agent/linux.mdx",
+      "destination": "fern/pages/product/device-agent/linux.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/device-agent/macos.mdx",
+      "destination": "fern/pages/product/device-agent/macos.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/device-agent/overview.mdx",
+      "destination": "fern/pages/product/device-agent/overview.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/device-agent/security.mdx",
+      "destination": "fern/pages/product/device-agent/security.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/device-agent/windows.mdx",
+      "destination": "fern/pages/product/device-agent/windows.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/document-lifecycle.mermaid",
+      "destination": "fern/assets/diagrams/product/document-lifecycle.mermaid",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/document-management.mdx",
+      "destination": "fern/pages/product/document-management.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/employee-portal.mdx",
+      "destination": "fern/pages/product/employee-portal.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/getting-started/choose-deployment.mdx",
+      "destination": "fern/pages/product/getting-started/choose-deployment.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/getting-started/cloud-first-steps.mdx",
+      "destination": "fern/pages/product/getting-started/cloud-first-steps.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/getting-started/core-concepts.mdx",
+      "destination": "fern/pages/product/getting-started/core-concepts.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/getting-started/first-organization-and-framework.mdx",
+      "destination": "fern/pages/product/getting-started/first-organization-and-framework.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/getting-started/glossary.mdx",
+      "destination": "fern/pages/product/getting-started/glossary.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/getting-started/index.mdx",
+      "destination": "fern/pages/product/getting-started/index.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/getting-started/product-overview.mdx",
+      "destination": "fern/pages/product/getting-started/product-overview.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/getting-started/quickstart.mdx",
+      "destination": "fern/pages/product/getting-started/quickstart.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/getting-started/record-model.mermaid",
+      "destination": "fern/assets/diagrams/product/getting-started/record-model.mermaid",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/identity-and-access.mdx",
+      "destination": "fern/pages/product/identity-and-access.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/identity-responsibilities.mermaid",
+      "destination": "fern/assets/diagrams/product/identity-responsibilities.mermaid",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/index.mdx",
+      "destination": "fern/pages/product/index.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/notifications.mdx",
+      "destination": "fern/pages/product/notifications.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/privacy-management.mdx",
+      "destination": "fern/pages/product/privacy-management.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/probo-agent/commands.mdx",
+      "destination": "fern/pages/product/probo-agent/commands.mdx",
+      "sourceType": "historical",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/probo-agent/freebsd.mdx",
+      "destination": "fern/pages/product/probo-agent/freebsd.mdx",
+      "sourceType": "historical",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/probo-agent/install.mdx",
+      "destination": "fern/pages/product/probo-agent/install.mdx",
+      "sourceType": "historical",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/probo-agent/linux.mdx",
+      "destination": "fern/pages/product/probo-agent/linux.mdx",
+      "sourceType": "historical",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/probo-agent/macos.mdx",
+      "destination": "fern/pages/product/probo-agent/macos.mdx",
+      "sourceType": "historical",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/probo-agent/overview.mdx",
+      "destination": "fern/pages/product/probo-agent/overview.mdx",
+      "sourceType": "historical",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/probo-agent/security.mdx",
+      "destination": "fern/pages/product/probo-agent/security.mdx",
+      "sourceType": "historical",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/probo-agent/windows.mdx",
+      "destination": "fern/pages/product/probo-agent/windows.mdx",
+      "sourceType": "historical",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/risk-management.mdx",
+      "destination": "fern/pages/product/risk-management.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/risk-management/first-risk.mdx",
+      "destination": "fern/pages/product/risk-management/first-risk.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/roles-and-permissions.mdx",
+      "destination": "fern/pages/product/roles-and-permissions.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/scim/bridge.mermaid",
+      "destination": "fern/assets/diagrams/product/scim/bridge.mermaid",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/scim/google-workspace.mdx",
+      "destination": "fern/pages/product/scim/google-workspace.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/scim/microsoft-365.mdx",
+      "destination": "fern/pages/product/scim/microsoft-365.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/scim/native.mermaid",
+      "destination": "fern/assets/diagrams/product/scim/native.mermaid",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/scim/okta.mdx",
+      "destination": "fern/pages/product/scim/okta.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/scim/overview.mdx",
+      "destination": "fern/pages/product/scim/overview.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/sso/google-workspace.mdx",
+      "destination": "fern/pages/product/sso/google-workspace.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/sso/microsoft-entra-id.mdx",
+      "destination": "fern/pages/product/sso/microsoft-entra-id.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/sso/okta.mdx",
+      "destination": "fern/pages/product/sso/okta.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/sso/overview.mdx",
+      "destination": "fern/pages/product/sso/overview.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/tasks/overview.mdx",
+      "destination": "fern/pages/product/tasks/overview.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "sourcePath": "product/third-party-management.mdx",
+      "destination": "fern/pages/product/third-party-management.mdx",
+      "sourceType": "upstream",
+      "status": "REVIEW_REQUIRED"
+    }
+  ]
+}

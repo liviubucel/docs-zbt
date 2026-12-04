@@ -1,0 +1,44 @@
+---
+title: Resend
+description: Connect Resend as an access review source using a Full access API key
+  so ZebraByte can review the account's programmatic API-key credentials.
+slug: product/access-review/resend
+---
+
+> **Migration review — not a published ZebraByte feature reference.** Adapted from upstream documentation. Product availability, examples, endpoints, screenshots and operational claims must be verified against ZebraByte before publication.
+
+> Screenshot to replace with ZebraByte capture: Creating a Full access API key in the Resend dashboard (source: `/docs/access-review/resend-create-api-key.webp`).
+
+
+
+
+
+
+1. In the [Resend dashboard](https://resend.com/api-keys), go to **API Keys** in the sidebar.
+2. Click **Create API Key**, name it (e.g. `Probo Access Review`), and set **Permission** to **Full access**, since ZebraByte needs to read the account's API keys.
+3. Copy the key (`re_…`) and store it securely. It is shown only once.
+
+
+
+
+## Step 2: Connect in ZebraByte
+
+
+
+
+1. In ZebraByte, go to **Settings** > **Connectors** and click **Add more** to open the **Marketplace**.
+2. Find **Resend** and open it.
+3. Choose **API key**. ZebraByte registers the Resend OAuth client on every deployment, so Resend always asks how to connect and offers both **OAuth** and **API key**.
+4. Enter a **Name** for the connection (e.g. `main`), paste the key into **API key**, and click **Connect**.
+5. Go to **Access Review** > **Sources**, click **Add sources**, tick **Resend**, and click **Add**.
+
+
+
+
+ZebraByte lists the source as **Resend** and pulls the account's API keys into your campaigns.
+
+## Troubleshooting
+
+- **Key rejected.** Confirm it is a **Full access** key (`re_…`). A Sending access key only sends emails and will not connect.
+- **No API keys appear.** The key must have **Full access** and belong to the Resend account you are reviewing.
+- **Team members do not appear.** The Resend API returns no team members, so this source only ever contains API keys. Review the people on your team from **Settings** > **Team** in the Resend dashboard, and track them in ZebraByte with a [CSV source](/product/access-review/csv-sources).

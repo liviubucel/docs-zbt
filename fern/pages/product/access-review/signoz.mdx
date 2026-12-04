@@ -1,0 +1,46 @@
+---
+title: SigNoz
+description: Connect SigNoz as an access review source using a service account API
+  key with the SigNoz-Admin role so ZebraByte can list your organization's members
+  and service accounts.
+slug: product/access-review/signoz
+---
+
+> **Migration review — not a published ZebraByte feature reference.** Adapted from upstream documentation. Product availability, examples, endpoints, screenshots and operational claims must be verified against ZebraByte before publication.
+
+> Screenshot to replace with ZebraByte capture: The Overview tab of a SigNoz service account, with signoz-admin selected in the Roles dropdown (source: `/docs/access-review/signoz-service-account-role.webp`).
+
+
+
+
+
+
+1. In SigNoz, signed in with the **SigNoz-Admin** role, open **Settings** and go to **Service Accounts**.
+2. Click **New Service Account**, enter a **Name** in lowercase letters and hyphens, starting with a letter (e.g. `probo-access-review`), and click **Create Service Account**.
+3. Open the service account. In the **Overview** tab, select `signoz-admin` in the **Roles** dropdown, then click **Save Changes**.
+4. Open the **Keys** tab, click **Add Key**, enter a **Name** in lowercase letters and hyphens, starting with a letter (e.g. `probo-access-review`), keep **Expiration** on **No Expiration** so the key stays valid until it is revoked, and click **Create Key**. Copy the key and store it securely. SigNoz shows it only once.
+
+
+
+
+## Step 2: Connect in ZebraByte
+
+
+
+
+1. In ZebraByte, go to **Settings** > **Connectors** and click **Add more** to open the **Marketplace**.
+2. Find **SigNoz** and open it.
+3. Enter a **Name** for the connection (e.g. `main`), paste the key into **API key**, enter your **Base URL** (the address of the instance the key was created on), and click **Connect**.
+4. Go to **Access Review** > **Sources**, click **Add sources**, tick **SigNoz**, and click **Add**.
+
+
+
+
+ZebraByte names the source after your SigNoz organization and pulls its members and service accounts into your campaigns.
+
+## Troubleshooting
+
+- **The source says the SigNoz credentials are invalid.** SigNoz rejected the key, or ZebraByte did not reach the SigNoz API. Confirm it is a service account API key from **Settings** > **Service Accounts** rather than an ingestion key from **Settings** > **Ingestion**, that it has not expired or been revoked, and that the **Base URL** points at the instance the key was created on. On a self-hosted instance, also check that SigNoz runs v0.118.0 or later: an older version answers ZebraByte with its web page instead of the API, which the source reports the same way.
+- **The source says SigNoz refused this request.** The key is valid, but the service account does not hold the **SigNoz-Admin** role, which SigNoz requires to list members and their roles. ZebraByte saves the connection anyway and flags the source afterwards. Open the service account's **Overview** tab, select `signoz-admin` in **Roles** and click **Save Changes**. The existing key picks up the role, so you do not need to reconnect: reload the page in ZebraByte. The source keeps its generic name, though: SigNoz also refused the organization lookup that ZebraByte runs once after the source is created.
+- **Key creation is unavailable.** By default only the `signoz-admin` role can create service accounts and their keys. Ask a SigNoz admin to create the key. On SigNoz Cloud, and on Self-Hosted Enterprise versions that support custom roles for service accounts, an admin can instead grant a custom role scoped to that one service account. That needs an active SigNoz license and is not available on Self-Hosted Community.
+- **A self-hosted source cannot be reached.** ZebraByte calls the **Base URL** from its own infrastructure, so it cannot connect to a SigNoz deployment that is only reachable on a private network or on `localhost`.

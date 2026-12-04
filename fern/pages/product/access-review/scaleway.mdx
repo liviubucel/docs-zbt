@@ -1,0 +1,42 @@
+---
+title: Scaleway
+description: Connect Scaleway as an access review source using an IAM secret key and
+  Organization ID to review who has IAMReadOnly access to your account.
+slug: product/access-review/scaleway
+---
+
+> **Migration review — not a published ZebraByte feature reference.** Adapted from upstream documentation. Product availability, examples, endpoints, screenshots and operational claims must be verified against ZebraByte before publication.
+
+> Screenshot to replace with ZebraByte capture: Generating an API key in the Scaleway console (source: `/docs/access-review/scaleway-create-api-key.webp`).
+
+
+
+
+
+
+1. In the [Scaleway console](https://console.scaleway.com/iam/api-keys), open **IAM & API keys** from the top-right menu, then the **API keys** tab.
+2. Click **Generate API key**, choose the **bearer** (yourself, or an IAM application that holds the `IAMReadOnly` permission), add a description (e.g. `Probo Access Review`), and generate it.
+3. Copy the **secret key** (a UUID) and store it securely. It's shown only once.
+
+
+
+
+## Step 2: Connect in ZebraByte
+
+
+
+
+1. In ZebraByte, go to **Settings** > **Connectors** and click **Add more** to open the **Marketplace**.
+2. Find **Scaleway** and open it.
+3. Enter a **Name** for the connection (e.g. `main`), paste the **secret key** into **API key**, enter your **Organization ID** (from **Organization Settings**), and click **Connect**.
+4. Go to **Access Review** > **Sources**, click **Add sources**, tick **Scaleway**, and click **Add**.
+
+
+
+
+ZebraByte names the source after your Organization ID and pulls its IAM users into your campaigns.
+
+## Troubleshooting
+
+- **Key rejected.** Confirm you pasted the **secret key** (a UUID), not the access key (`SCW…`) or the Organization ID. Only the secret key authenticates in the `X-Auth-Token` header.
+- **No users appear.** The key's bearer needs the `IAMReadOnly` or `IAMUserReadOnly` permission, and the **Organization ID** must match the Organization you're reviewing.

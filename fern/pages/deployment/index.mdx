@@ -1,0 +1,73 @@
+---
+title: Deploy ZebraByte
+description: Choose managed ZebraByte Cloud or self-hosting, compare operational responsibilities,
+  and find deployment, configuration, and security guides.
+slug: deployment
+---
+
+> **Migration review — not a published ZebraByte feature reference.** Adapted from upstream documentation. Product availability, examples, endpoints, screenshots and operational claims must be verified against ZebraByte before publication.
+
+Use **ZebraByte Cloud** when you want a managed service. Choose **self-hosting** when your team needs to control the infrastructure and can operate it. Both run the same core product; your choice changes who owns availability, updates, backups, and connector configuration.
+
+If you already have access to an instance, go to [Get started](/product/getting-started). You do not need to deploy ZebraByte to use it.
+
+## ZebraByte Cloud or self-hosted?
+
+|                              | **ZebraByte Cloud**                                        | **Self-hosted**                                                        |
+| ---------------------------- | ------------------------------------------------------ | ---------------------------------------------------------------------- |
+| **Infrastructure**           | Hosted and operated by ZebraByte                           | Hosted and operated by your team                                       |
+| **Data location**            | EU or US region                                        | Any location supported by your infrastructure                          |
+| **Application updates**      | Released and applied by ZebraByte                          | Scheduled, tested, and applied by your team                            |
+| **Security patches**         | Monitored and deployed by ZebraByte                        | Monitored and deployed by your team                                    |
+| **Backups and recovery**     | Managed by ZebraByte                                       | Designed, monitored, and tested by your team                           |
+| **Monitoring and incidents** | Managed by ZebraByte                                       | Managed by your team                                                   |
+| **Availability and scaling** | Managed as part of the Cloud service                   | Determined by your architecture and operational practices              |
+| **OAuth connectors**         | Provider credentials are managed by ZebraByte              | You configure and maintain each provider's OAuth client and secret     |
+| **New OAuth connectors**     | Available without deployment-level OAuth configuration | Require deployment configuration before organizations can connect them |
+| **Deployment architecture**  | Managed regional platform                              | Docker Compose or Kubernetes                                           |
+
+Choose **ZebraByte Cloud** when you want ZebraByte to handle platform operations, updates, security patches, and connector infrastructure. Choose **self-hosting** when your organization needs direct control over hosting, data location, network boundaries, or infrastructure services—and has the capacity to operate them.
+
+For a more detailed comparison, see [Choose a deployment](/product/getting-started/choose-deployment).
+
+## Explore deployment options
+
+
+  
+
+- [ZebraByte Cloud](/deployment/cloud) — Review regions, managed operations, security, and shared responsibilities
+
+
+  
+
+- [Self-hosting](/deployment/self-hosting) — Understand operator responsibilities and supported deployment architectures
+
+
+
+
+### Configure and operate
+
+- [Configuration](/deployment/configuration/overview) — configure `probod` with YAML and `PROBOD_` environment variables.
+- [Infrastructure security](/deployment/infrastructure-security) — understand encryption, tenant isolation, backups, and security boundaries.
+- [Egress IP addresses](/deployment/ip-ranges) — allowlist the fixed outbound addresses for each Cloud region.
+
+## Understand the responsibility boundary
+
+With **ZebraByte Cloud**, ZebraByte operates the application, platform updates, backups, monitoring, and the underlying infrastructure. Your organization manages its users, access settings, integrations, and compliance data.
+
+With a **self-hosted deployment**, your team also owns:
+
+- availability and capacity planning;
+- application and infrastructure upgrades;
+- PostgreSQL and object-storage backups;
+- TLS, secrets, and network access;
+- monitoring, logging, and incident response.
+
+Review these responsibilities before exposing a self-hosted deployment to production users.
+
+## Next steps
+
+- For a local evaluation, follow the [self-hosted quickstart](/product/getting-started/quickstart).
+- For a single-host installation, use the [Docker Compose guide](/deployment/self-hosting/docker-compose).
+- For an orchestrated production environment, use the [Kubernetes guide](/deployment/self-hosting/kubernetes).
+- To discuss ZebraByte Cloud onboarding and region selection, [contact ZebraByte](/contact).
